@@ -1,0 +1,76 @@
+{
+  "source_id": "1f17e51c55b668e51b7fc76f8efbe81ced86bcb0e976777a97ec2315b68fffbb",
+  "carousel_version": "eb3ca96c74b6f2fc7e4fa51fc05e74784006236d29e2b008eed9da9b8bffa910",
+  "image_urls": [
+    "https://gamerquestfr.com/wp-content/uploads/2026/11/gamerquest-social-1-slide-01-7.png",
+    "https://gamerquestfr.com/wp-content/uploads/2026/11/gamerquest-social-2-slide-02-7.png",
+    "https://gamerquestfr.com/wp-content/uploads/2026/11/gamerquest-social-3-slide-03-7.png"
+  ],
+  "master_spec_version": "gamerquest-carousel-v3",
+  "master_reference_post": "https://www.instagram.com/p/Dc9goyhFrV7/?img_index=1",
+  "media_ids": [
+    1131,
+    1132,
+    1133
+  ],
+  "prepared_at_utc": "2026-11-28T19:08:00.690869Z",
+  "social_output": {
+    "status": "ready",
+    "fact_checked": true,
+    "source_id": "1f17e51c55b668e51b7fc76f8efbe81ced86bcb0e976777a97ec2315b68fffbb",
+    "source_title": "FINAL FANTASY VII REBIRTH à -85% sur Steam",
+    "score": 80.5,
+    "idea": {
+      "source_id": "1f17e51c55b668e51b7fc76f8efbe81ced86bcb0e976777a97ec2315b68fffbb",
+      "topic": "Réduction massive de FINAL FANTASY VII REBIRTH",
+      "angle": "Promotion exceptionnelle : -85% sur Steam, le jeu passe de 49,99 € à 7,49 €",
+      "format": "deal_alert",
+      "hook": "⚡️ Offre flash : obtenez FINAL FANTASY VII REBIRTH pour moins de 8 € ! ⚡️",
+      "freshness": 9,
+      "click_potential": 9,
+      "curiosity": 7,
+      "shareability": 8,
+      "originality": 6,
+      "gamerquest_relevance": 10,
+      "total_score": 80.5
+    },
+    "carousel": {
+      "topic": "Réduction massive de FINAL FANTASY VII REBIRTH",
+      "angle": "Promotion exceptionnelle : -85% sur Steam, le jeu passe de 49,99 € à 7,49 €",
+      "format": "deal_alert",
+      "hook": "⚡️ Offre flash : obtenez FINAL FANTASY VII REBIRTH pour moins de 8 € ! ⚡️",
+      "score": 80.5,
+      "slides": [
+        {
+          "title": "⚡️ Offre flash : -85 % !",
+          "body": "FINAL FANTASY VII REBIRTH à prix choc ?",
+          "visual_prompt": "Image d'un écran de jeu stylisé avec une ambiance cyber‑fantasy, mettant en avant une ambiance de promotion sans texte."
+        },
+        {
+          "title": "Prix actuel : 7,49 €",
+          "body": "Le jeu passe de 49,99 € à 7,49 € sur Steam, soit une réduction de 85 % selon le deal officiel.",
+          "visual_prompt": "Capture d'ambiance du jeu Final Fantasy VII Rebirth montrant un décor emblématique, avec un effet de mise en avant du prix réduit."
+        },
+        {
+          "title": "Pourquoi attendre ?",
+          "body": "Découvrez le deal complet et achetez sur Steam dès maintenant.",
+          "visual_prompt": "Scène dynamique du protagoniste du jeu dans une pose héroïque, suggérant l'urgence d'agir, sans texte ajouté."
+        }
+      ],
+      "caption": "🔥 -85 % sur FINAL FANTASY VII REBIRTH ! Le titre phare passe à moins de 8 €, une occasion à ne pas manquer. 🔥",
+      "cta": "Lire la suite sur GamerQuest.fr",
+      "hashtags": [
+        "#GamerQuest"
+      ],
+      "website_url": "https://gamerquest.fr",
+      "brand": "GamerQuest",
+      "source_id": "1f17e51c55b668e51b7fc76f8efbe81ced86bcb0e976777a97ec2315b68fffbb"
+    },
+    "caption": "🔥 -85 % sur FINAL FANTASY VII REBIRTH ! Le titre phare passe à moins de 8 €, une occasion à ne pas manquer. 🔥",
+    "hashtags": [
+      "#GamerQuest"
+    ],
+    "cta": "Lire la suite sur GamerQuest.fr",
+    "repair_attempts": 1
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-11-28T10:53:50.520130+00:00",
+  "updated_at": "2026-11-28T21:53:10.422229+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -35166,6 +35166,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "What's the first thing you're gonna do in GTA 6?"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-bank-your-cash-in-gta-6-but-always-keep-a-few-hundred-o-8b5ed95329aa",
+      "topic": "Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it",
+      "detected_at": "2026-11-19T10:45:07.322353+00:00",
+      "analysed_at": "2026-11-28T21:53:10.422074+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/",
+          "title": "Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it",
+          "evidence": "<article> <p>Cash is king in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide\" target=\"_blank\">GTA 6</a>, and Rockstar has come up with some new systems to manage your finances, from a secret stash under the floorboards to an honest-to-goodness interest-bearing savings account.</p><p>But you need to be careful with your money, especially at the start of the game when even a few hundred bucks can make or break you. While wandering around Leonida, strangers might try to rob you (big mistake), but more importantly, if you die or get arrested, you'll be penalized a few hundred dollars. There's also a $20k limit to how much you can keep on your person as you gradually accumulate more and more through play.</p><p>The solution? Stash your cash frequently. During the initial chapters of the game, you won't have a bank account, but you can store your money in your house in Key Lento by simply stashing it under the floorboards in the bedroom. This will mean you have a little money tucked away, and won't lose it when you die or get busted by the cops. . </p><p>Remember, you can also stash stolen goods like jewelry, drugs, and marked bills from robberies in the trunk of your"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it",
+        "secondary_keywords": [
+          "Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it date de sortie",
+          "Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it plateformes",
+          "Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it gameplay",
+          "Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it guide",
+          "Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-not-even-walton-goggins-knows-if-fallout-will-have-a-se-3b9bf9d1eb25",
+      "topic": "Not even Walton Goggins knows if Fallout will have a Season 4: 'if we get the opportunity to come back for season four, that would continue to honor how sacred this is to people'",
+      "detected_at": "2026-11-19T10:45:07.322629+00:00",
+      "analysed_at": "2026-11-28T21:53:10.422129+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/movies-tv/not-even-walton-goggins-knows-if-fallout-will-have-a-season-4-if-we-get-the-opportunity-to-come-back-for-season-four-that-would-continue-to-honor-how-sacred-this-is-to-people/",
+          "title": "Not even Walton Goggins knows if Fallout will have a Season 4: 'if we get the opportunity to come back for season four, that would continue to honor how sacred this is to people'",
+          "evidence": "<article> <p>I'm psyched for Fallout's third season whenever it comes out (Kyle MacLachlan says it could be <a href=\"https://www.gamesradar.com/entertainment/sci-fi-shows/fallout-season-3-could-premiere-in-may-or-june-of-next-year-says-star-kyle-maclachlan/\">May or June next year</a>), but I'd be perfectly happy if it had an ending and the show was done. Better to tell your story and leave it there than drag out a show just because it's popular and end up finishing on a wet fart of a finale when you should have gone out on, er, whatever the opposite of a wet fart is.</p><p>Season 3 has finished filming, but right now not even Walton Goggins, who plays The Ghoul, is sure what the future holds for Fallout's TV incarnation. Talking about how the show's maintaining the \"subversive humor and the satirical kind of elements\" it brought over from the games at an awards screening attended by <a href=\"https://www.gamesradar.com/entertainment/sci-fi-shows/walton-goggins-doesnt-know-if-fallout-will-come-back-for-season-4-but-is-confident-season-3-remains-true-to-the-sacred-nature-of-this-game/\">GamesRadar</a>, he said, \"I feel confident that we've done that in season three, and if we get the o"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Not even Walton Goggins knows if Fallout will have a Season 4: 'if we get the opportunity to come back for season four, that would continue to honor how sacred this is to people'",
+        "secondary_keywords": [
+          "Not even Walton Goggins knows if Fallout will have a Season 4: 'if we get the opportunity to come back for season four, that would continue to honor how sacred this is to people' date de sortie",
+          "Not even Walton Goggins knows if Fallout will have a Season 4: 'if we get the opportunity to come back for season four, that would continue to honor how sacred this is to people' plateformes",
+          "Not even Walton Goggins knows if Fallout will have a Season 4: 'if we get the opportunity to come back for season four, that would continue to honor how sacred this is to people' gameplay",
+          "Not even Walton Goggins knows if Fallout will have a Season 4: 'if we get the opportunity to come back for season four, that would continue to honor how sacred this is to people' guide",
+          "Not even Walton Goggins knows if Fallout will have a Season 4: 'if we get the opportunity to come back for season four, that would continue to honor how sacred this is to people' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Not even Walton Goggins knows if Fallout will have a Season 4: 'if we get the opportunity to come back for season four, that would continue to honor how sacred this is to people'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-over-an-hour-of-new-total-war-warhammer-40-000-campaign-ac40735c209f",
+      "topic": "Over an hour of new Total War: Warhammer 40,000 campaign footage shows gear customization, fleet mechanics, and emphasizes space marines are not always trusted and hard to replace",
+      "detected_at": "2026-11-19T10:45:07.322967+00:00",
+      "analysed_at": "2026-11-28T21:53:10.422152+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/strategy/over-an-hour-of-new-total-war-warhammer-40-000-campaign-footage-shows-gear-customization-fleet-mechanics-and-emphasizes-space-marines-are-not-always-trusted-and-hard-to-replace/",
+          "title": "Over an hour of new Total War: Warhammer 40,000 campaign footage shows gear customization, fleet mechanics, and emphasizes space marines are not always trusted and hard to replace",
+          "evidence": "<article> <div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"high\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/yNKrYi1oz9g\" allowfullscreen=\"\"></iframe></div></div><p>The last time we got a decent look at Total War: Warhammer 40,000 was the Gamescom build, which Fraser Brown called <a href=\"https://www.pcgamer.com/games/strategy/i-played-just-one-hour-of-total-war-warhammer-40-000-and-it-was-the-highlight-of-my-year/\">the highlight of his year</a>. Since then Creative Assembly has continued iterating and a more recent build was subject to a friends-and-family playtest, then shown off in an \"alpha strike\" livestream that lasted a solid hour and 20 minutes.</p><p>Beginning 23 turns into an Ultramarines campaign, we got to see the battle for the Praevoss system, which has three conquerable planets in it—as well as a gas giant and a dead world that can't be fought over. </p><p>Each system in Total War: Warhammer 40,000 gets a separate narrative, a mini-campaign that plays out before you move on to the next system, taking some but not all of what you've built with you. That seems like an interesting way of dealing with the gran"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Over an hour of new Total War: Warhammer 40,000 campaign footage shows gear customization, fleet mechanics, and emphasizes space marines are not always trusted and hard to replace",
+        "secondary_keywords": [
+          "Over an hour of new Total War: Warhammer 40,000 campaign footage shows gear customization, fleet mechanics, and emphasizes space marines are not always trusted and hard to replace date de sortie",
+          "Over an hour of new Total War: Warhammer 40,000 campaign footage shows gear customization, fleet mechanics, and emphasizes space marines are not always trusted and hard to replace plateformes",
+          "Over an hour of new Total War: Warhammer 40,000 campaign footage shows gear customization, fleet mechanics, and emphasizes space marines are not always trusted and hard to replace gameplay",
+          "Over an hour of new Total War: Warhammer 40,000 campaign footage shows gear customization, fleet mechanics, and emphasizes space marines are not always trusted and hard to replace guide",
+          "Over an hour of new Total War: Warhammer 40,000 campaign footage shows gear customization, fleet mechanics, and emphasizes space marines are not always trusted and hard to replace avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Over an hour of new Total War: Warhammer 40,000 campaign footage shows gear customization, fleet mechanics, and emphasizes space marines are not always trusted and hard to replace"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-set-phasers-to-stun-the-contents-of-my-wallet-magic-s-s-61dcb9653e90",
+      "topic": "Set phasers to stun (the contents of my wallet): Magic's Star Trek crossover is one of the good ones",
+      "detected_at": "2026-11-19T10:45:07.323356+00:00",
+      "analysed_at": "2026-11-28T21:53:10.422169+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/card-games/set-phasers-to-stun-the-contents-of-my-wallet-magics-star-trek-crossover-is-one-of-the-good-ones/",
+          "title": "Set phasers to stun (the contents of my wallet): Magic's Star Trek crossover is one of the good ones",
+          "evidence": "<article> <p>I recruited the biggest Star Trek fan I know to help me road test the new Magic: The Gathering set. Right away he was impressed by cards that referenced the Star Trek: Prodigy cartoon and Star Trek Beyond—a third movie in the J. J. Abrams-verse I completely forgot was even made—but if that kind of trainspotting was all it took to make a successful crossover then people would have liked the Spider-Man cards a lot more than they did.</p><p>What makes the better Universes Beyond crossovers work is how they bring out the themes of their source material, turning motifs into mechanics that make a set feel like a genuine expression of the thing being adapted rather than just another property being fed into the content machine. Having played some games with the cards, yeah, I think Star Trek works.</p><p>I built a blue-green deck around <strong>Strange New Worlds</strong>, a mechanic that rewards you for having different lands rather than just stacking Islands and Forests. When I played Deep Space Scan I drew a card for each differently named land I had, and those lands also lowered the cost of powering up my Astute Terraformer. </p><p>Meanwhile, the <strong>Federation</strong"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Set phasers to stun (the contents of my wallet): Magic's Star Trek crossover is one of the good ones",
+        "secondary_keywords": [
+          "Set phasers to stun (the contents of my wallet): Magic's Star Trek crossover is one of the good ones date de sortie",
+          "Set phasers to stun (the contents of my wallet): Magic's Star Trek crossover is one of the good ones plateformes",
+          "Set phasers to stun (the contents of my wallet): Magic's Star Trek crossover is one of the good ones gameplay",
+          "Set phasers to stun (the contents of my wallet): Magic's Star Trek crossover is one of the good ones guide",
+          "Set phasers to stun (the contents of my wallet): Magic's Star Trek crossover is one of the good ones avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Set phasers to stun (the contents of my wallet): Magic's Star Trek crossover is one of the good ones"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-where-to-find-your-first-plane-and-helicopter-rig-397ecf938fed",
+      "topic": "GTA 6: Where to find your first plane and helicopter right away",
+      "detected_at": "2026-11-19T10:45:07.323648+00:00",
+      "analysed_at": "2026-11-28T21:53:10.422184+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+          "title": "GTA 6: Where to find your first plane and helicopter right away",
+          "evidence": "<article> <p>If you've just started <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide\">GTA 6</a> you might be wondering where the nearest airplane and helicopter are located to your starting point. There's a huge new world to explore, and the best way to do it is by air. But first, you've got to find a plane or chopper to steal.</p><p>Luckily, there's a reliable spot to snag your first few aircraft close to your starting safehouse, and you can probably steal them without raising a single alarm.</p><h2 class=\"article-body__section\" id=\"section-where-to-find-your-first-airplane\"><span>Where to find your first airplane</span></h2><p>You'll drive about 2.5 miles southwest from Jason's house in Key Lento. Start the trip by driving <strong>southwest through Key Lento</strong>, then <strong>west through Abismo Key</strong>, and finally <strong>west and then north to Southwind</strong>. </p><p>You'll be <strong>taking Sunbelt Highway (Route 1) the whole way</strong> and you'll know you're close after you <strong>cross two long bridges</strong>. Southwind is a small district located next to the Mile Zero Air Station: GTA 6's military base.</p><figure class=\"van-image-figur"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6: Where to find your first plane and helicopter right away",
+        "secondary_keywords": [
+          "GTA 6: Where to find your first plane and helicopter right away date de sortie",
+          "GTA 6: Where to find your first plane and helicopter right away plateformes",
+          "GTA 6: Where to find your first plane and helicopter right away gameplay",
+          "GTA 6: Where to find your first plane and helicopter right away guide",
+          "GTA 6: Where to find your first plane and helicopter right away avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6: Where to find your first plane and helicopter right away"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-clair-obscur-expedition-33-lead-writer-left-sandfall-in-b46883199886",
+      "topic": "Clair Obscur: Expedition 33 lead writer left Sandfall Interactive last summer: 'We've parted ways'",
+      "detected_at": "2026-11-19T10:45:07.323907+00:00",
+      "analysed_at": "2026-11-28T21:53:10.422200+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/rpg/clair-obscur-expedition-33-lead-writer-left-sandfall-interactive-last-summer-weve-parted-ways/",
+          "title": "Clair Obscur: Expedition 33 lead writer left Sandfall Interactive last summer: 'We've parted ways'",
+          "evidence": "<article> <p>Jennifer Svedberg-Yen, lead writer of the hit 2025 RPG <a href=\"https://www.pcgamer.com/clair-obscur-expedition-33/\" target=\"_blank\">Clair Obscur: Expedition 33</a>, has revealed that she is no longer with developer Sandfall Interactive. In an interview with <a href=\"https://gamesbeat.com/clair-obscur-writer-will-invest-in-next-generation-of-game-storytellers-jennifer-svedberg-yen-interview/?_sp=67c04400-531b-4674-816d-1520a882faea.1795029820458\" target=\"_blank\">Gamesbeat</a>, Svedberg-Yen said she wants to return to her own creative efforts, including stories for film and television, and also aims to set up a new fund specifically to support the advancement of narrative design in games.</p><p>Clair Obscur: Expedition 33 was universally acclaimed and won an astounding list of awards, including just about every narrative-focused prize you can name: Best Storytelling at the Golden Joysticks, Best Narrative at The Game Awards, Outstanding Achievement in Story at DICE, Best Narrative at the GDC Awards, Best Narrative at the BAFTAs, and Hugo and Nebula awards. That makes it particularly interesting that Clair Obscur is Svedberg-Yen's one and only game credit: Prior to joini"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Clair Obscur: Expedition 33 lead writer left Sandfall Interactive last summer: 'We've parted ways'",
+        "secondary_keywords": [
+          "Clair Obscur: Expedition 33 lead writer left Sandfall Interactive last summer: 'We've parted ways' date de sortie",
+          "Clair Obscur: Expedition 33 lead writer left Sandfall Interactive last summer: 'We've parted ways' plateformes",
+          "Clair Obscur: Expedition 33 lead writer left Sandfall Interactive last summer: 'We've parted ways' gameplay",
+          "Clair Obscur: Expedition 33 lead writer left Sandfall Interactive last summer: 'We've parted ways' guide",
+          "Clair Obscur: Expedition 33 lead writer left Sandfall Interactive last summer: 'We've parted ways' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Clair Obscur: Expedition 33 lead writer left Sandfall Interactive last summer: 'We've parted ways'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-it-s-almost-time-to-say-goodbye-to-modding-gta-5-if-the-ef342fd86ad0",
+      "topic": "It's almost time to say goodbye to modding GTA 5, if the game doesn't shatter into a thousand pieces first",
+      "detected_at": "2026-11-19T10:45:07.324238+00:00",
+      "analysed_at": "2026-11-28T21:53:10.422214+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/its-almost-time-to-say-goodbye-to-modding-gta-5-if-the-game-doesnt-shatter-into-a-thousand-pieces-first/",
+          "title": "It's almost time to say goodbye to modding GTA 5, if the game doesn't shatter into a thousand pieces first",
+          "evidence": "<article> <div class=\"fancy-box\"><div class=\"fancy_box-title\">Los Santos Customs</div><div class=\"fancy_box_body\"><p class=\"fancy-box__body-text\">I'm modding GTA 5 every day in a quest to either transform it into a PC version of GTA 6 or break it entirely. Come back tomorrow to find out what new horrible thing I've done to Rockstar's baby, or check out <a data-analytics-id=\"inline-link\" href=\"https://www.pcgamer.com/games/grand-theft-auto/im-modding-gta-5-every-day-until-it-becomes-gta-6-or-breaks-starting-with-a-new-vehicle-and-enough-missiles-to-level-a-city-block/\">what I got up to earlier</a>.</p></div></div><p>Well, it's almost time. The big day is upon us: Grand Theft Auto 6 is here.</p><p>I mean, not <em>here</em>. We don't have it. But over in consoleland my understanding is the masses are—as we speak—building some sort of life-partnership with their new husband/wife. Also, doing crimes. Also, <a href=\"https://www.pcgamer.com/games/grand-theft-auto/100-hours-with-gta-6-a-sprawling-adventure-that-will-be-so-much-better-on-pc/\">shooting kneecaps</a>.</p><p>Which means it's almost time to end this journey. I think we can all agree: my hyper-modded version of GTA 5 is, if anyth"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "It's almost time to say goodbye to modding GTA 5, if the game doesn't shatter into a thousand pieces first",
+        "secondary_keywords": [
+          "It's almost time to say goodbye to modding GTA 5, if the game doesn't shatter into a thousand pieces first date de sortie",
+          "It's almost time to say goodbye to modding GTA 5, if the game doesn't shatter into a thousand pieces first plateformes",
+          "It's almost time to say goodbye to modding GTA 5, if the game doesn't shatter into a thousand pieces first gameplay",
+          "It's almost time to say goodbye to modding GTA 5, if the game doesn't shatter into a thousand pieces first guide",
+          "It's almost time to say goodbye to modding GTA 5, if the game doesn't shatter into a thousand pieces first avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "It's almost time to say goodbye to modding GTA 5, if the game doesn't shatter into a thousand pieces first"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-how-to-reach-6-stars-in-gta-6-2990739cbb20",
+      "topic": "How to reach 6 stars in GTA 6",
+      "detected_at": "2026-11-19T10:45:07.324413+00:00",
+      "analysed_at": "2026-11-28T21:53:10.422227+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/",
+          "title": "How to reach 6 stars in GTA 6",
+          "evidence": "<article> <p>Achieving six stars in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide\" target=\"_blank\">GTA 6</a>'s new wanted system is the most notoriety you can get in the game, and killing enough cops and soldiers to get there will likely have a big impact on your <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-criminal-profile-honor-system-explained\" target=\"_blank\">criminal profile</a>—which is effectively this game's version of Red Dead Redemption 2's karma system.</p><p>As with the previous games, the highest star levels are reserved for trespassing in an airport and stealing a passenger jet, or heading to a military base and hijacking an APC. And, as always, five stars will see a tank dispatched.</p><p>But you can only get to six stars if you cause mass destruction and loss of life. The only way we were able to get a six star wanted level in GTA 6 was by stealing a tank from a <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location\" target=\"_blank\">military base</a> and blowing up other tanks and vehicles. </p><p>Just keep this in mind:</p><ul><li>At six stars, you'll no longer be able to lose heat or wanted level"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "How to reach 6 stars in GTA 6",
+        "secondary_keywords": [
+          "How to reach 6 stars in GTA 6 date de sortie",
+          "How to reach 6 stars in GTA 6 plateformes",
+          "How to reach 6 stars in GTA 6 gameplay",
+          "How to reach 6 stars in GTA 6 guide",
+          "How to reach 6 stars in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "How to reach 6 stars in GTA 6"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

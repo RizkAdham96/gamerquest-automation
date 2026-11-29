@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-11-28T21:53:10.422229+00:00",
+  "updated_at": "2026-11-29T10:59:07.178926+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -35478,6 +35478,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "How to reach 6 stars in GTA 6"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-don-t-stress-about-collectathon-completionism-in-queen--9f075ce7de60",
+      "topic": "Don't stress about collectathon completionism in Queen's Domain: It eventually gives you tools to help find hidden treasures",
+      "detected_at": "2026-11-19T22:27:21.927511+00:00",
+      "analysed_at": "2026-11-29T10:59:07.178764+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/rpg/dont-stress-about-collectathon-completionism-in-queens-domain-it-eventually-gives-you-tools-to-help-find-hidden-treasures/",
+          "title": "Don't stress about collectathon completionism in Queen's Domain: It eventually gives you tools to help find hidden treasures",
+          "evidence": "<article> <p>Queen's Domain has, by my count, four categories of collectible you have to hoover up if you want to see its more hidden endings, and some of them are real bastards to find⁠—I'd resigned myself to queueing up guides on YouTube to get it all done.</p><p>Guides are great, you might still need them for some of the collectibles, and if there's one game that feels like it was designed with Google/Reddit/forum help in mind, it's Queen's Domain. But I was thrilled to discover that, <em>very </em>late in the game, Queen's Domain provides a waypoint tool to guide you to its hidden collectibles. It turned what I worried would be a tedious process into yet another example of this game's boundless capacity for surprise and discovery.</p><p>I know I would have appreciated the heads-up, the <em>permission</em> to not worry about finding them all earlier in my playtime. If that's how you felt, and you aren't looking for spoilers, great: You can stop reading here. Granted, the spoilers in Queen's Domain are so absurd and <em>out there</em> as to be incomprehensible to someone early on in a playthrough.</p><h2 id=\"queen-39-s-domain-collectathon-help\">Queen's Domain collectathon help</h"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Don't stress about collectathon completionism in Queen's Domain: It eventually gives you tools to help find hidden treasures",
+        "secondary_keywords": [
+          "Don't stress about collectathon completionism in Queen's Domain: It eventually gives you tools to help find hidden treasures date de sortie",
+          "Don't stress about collectathon completionism in Queen's Domain: It eventually gives you tools to help find hidden treasures plateformes",
+          "Don't stress about collectathon completionism in Queen's Domain: It eventually gives you tools to help find hidden treasures gameplay",
+          "Don't stress about collectathon completionism in Queen's Domain: It eventually gives you tools to help find hidden treasures guide",
+          "Don't stress about collectathon completionism in Queen's Domain: It eventually gives you tools to help find hidden treasures avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Don't stress about collectathon completionism in Queen's Domain: It eventually gives you tools to help find hidden treasures"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-5-s-steam-concurrents-have-gone-up-rather-than-down-ef31bb681037",
+      "topic": "GTA 5's Steam concurrents have gone up rather than down now that GTA 6 is out, suggesting a lot of PC players are waiting",
+      "detected_at": "2026-11-19T22:27:21.927730+00:00",
+      "analysed_at": "2026-11-29T10:59:07.178812+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-5s-steam-concurrents-have-gone-up-rather-than-down-now-that-gta-6-is-out-suggesting-a-lot-of-pc-players-are-waiting/",
+          "title": "GTA 5's Steam concurrents have gone up rather than down now that GTA 6 is out, suggesting a lot of PC players are waiting",
+          "evidence": "<article> <p>Pour one out for the PC gamers who are now forced to watch everyone frolic in the streets of <a href=\"https://www.pcgamer.com/grand-theft-auto-6/\">Grand Theft Auto 6</a> on consoles this week. The next best thing on PC is GTA 5, and its recent Steam concurrents suggest people are trying their best to fight the FOMO until Rockstar decides to bring the new one over.</p><p>You might assume GTA 5 player counts would tank now that it's old news, but the numbers have actually jumped up a bit in the last month. <a href=\"https://steamdb.info/app/3240220/charts/#1m\" target=\"_blank\">SteamDB</a> shows a peak of around 87,000 concurrent players in the last day, an almost 10% increase from October. There's been a bit of a dip today—which could partially be attributed to GTA 6 finally becoming available in every region—but it's not as sharp of a drop as you'd think it'd be for a 13-year-old game.</p><p>In fact, GTA 5 has steadily kept a good amount of players over the last year, with major spikes happening around the occasional price discount. It usually hovers around 40,000 to 50,000 average concurrent players, and GTA 6's release hasn't broken the pattern. That's the beauty of PC "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 5's Steam concurrents have gone up rather than down now that GTA 6 is out, suggesting a lot of PC players are waiting",
+        "secondary_keywords": [
+          "GTA 5's Steam concurrents have gone up rather than down now that GTA 6 is out, suggesting a lot of PC players are waiting date de sortie",
+          "GTA 5's Steam concurrents have gone up rather than down now that GTA 6 is out, suggesting a lot of PC players are waiting plateformes",
+          "GTA 5's Steam concurrents have gone up rather than down now that GTA 6 is out, suggesting a lot of PC players are waiting gameplay",
+          "GTA 5's Steam concurrents have gone up rather than down now that GTA 6 is out, suggesting a lot of PC players are waiting guide",
+          "GTA 5's Steam concurrents have gone up rather than down now that GTA 6 is out, suggesting a lot of PC players are waiting avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 5's Steam concurrents have gone up rather than down now that GTA 6 is out, suggesting a lot of PC players are waiting"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-should-you-give-the-statue-to-benedict-halifax-in-gta-6-af5ced4d5a4a",
+      "topic": "Should you give the statue to Benedict Halifax in GTA 6?",
+      "detected_at": "2026-11-19T22:27:21.927860+00:00",
+      "analysed_at": "2026-11-29T10:59:07.178832+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-give-statue-to-benedict-halifax-or-not/",
+          "title": "Should you give the statue to Benedict Halifax in GTA 6?",
+          "evidence": "<article> <p>Deciding whether to give the statue to Benedict Halifax is a decision you'll need to make during the fourth <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list\">story mission</a> of Chapter 3 in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a>, called Dubious Provenance. This mission will kick off after Cal visits the Bayside apartment you're borrowing from Boobie to inspect the hard drive.</p><p>Once Cal leaves, you'll see an icon of a statuette at the closet door. Remember, you didn't just acquire a hard drive but a bronze statuette in Chapter 1, and if you interact with it now the mission will begin. First, you need to drive to Capri, a ritzy town on the other side of the map. </p><p>At the antiques store, Evelyn Andrews tells you she isn't interested in the obviously stolen item, but art dealer Benedict Halifax approaches you on the sly and says he can have it appraised for you. Should you give the statue to him?</p><ul><li><strong>Give the statue to Halifax</strong>:<strong> </strong>He'll give you a watch to hold onto as collateral while he appraises the statue. Then he'll vanish for a while, t"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Should you give the statue to Benedict Halifax in GTA 6?",
+        "secondary_keywords": [
+          "Should you give the statue to Benedict Halifax in GTA 6? date de sortie",
+          "Should you give the statue to Benedict Halifax in GTA 6? plateformes",
+          "Should you give the statue to Benedict Halifax in GTA 6? gameplay",
+          "Should you give the statue to Benedict Halifax in GTA 6? guide",
+          "Should you give the statue to Benedict Halifax in GTA 6? avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Should you give the statue to Benedict Halifax in GTA 6?"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-in-the-gta-6-delights-robbery-mission-help-or-don-t-hel-bc47e5e77248",
+      "topic": "In the GTA 6 Delights robbery mission, help or don't help Frankie and Mario?",
+      "detected_at": "2026-11-19T22:27:21.927979+00:00",
+      "analysed_at": "2026-11-29T10:59:07.178852+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-delights-mission-help-or-dont-help/",
+          "title": "In the GTA 6 Delights robbery mission, help or don't help Frankie and Mario?",
+          "evidence": "<article> <p>You'll face a choice in Chapter 2 of <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide\" target=\"_blank\">GTA 6</a>, when you're ready to help Vicky rob her boss, Frankie, at the Delights strip club in Port Gellhorn. Frankie asks you an important question and you've only got a couple seconds to respond:</p><p>\"Can you dance? Yes or no, dude?\" Frankie has caught you (as Jason) coming in the back door of the club as you and Lucia prepare to rob it. It's ladies night and one of the male strippers is out of commission, but Mario, the lead stripper, gets an idea when he meets Jason. Frankie has the same idea, and asks if Jason knows how to dance.</p><p>Yes, they are asking Jason if he can fill in as a male stripper for the show.</p><ul><li><strong>Help</strong>: If you help, Jason becomes a male stripper for the night, and yeah, it's hilarious. You dance, you strip, you grind on ladies in the crowd (including Lucia) while wearing a teeny tiny white thong, and it's just a whole lot of silly fun. And you still get to rob the place!</li><li><strong>Don't help</strong>: If you don't help, Mario walks away and the strip show is cancelled. But Frankie tries, by hi"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "In the GTA 6 Delights robbery mission, help or don't help Frankie and Mario?",
+        "secondary_keywords": [
+          "In the GTA 6 Delights robbery mission, help or don't help Frankie and Mario? date de sortie",
+          "In the GTA 6 Delights robbery mission, help or don't help Frankie and Mario? plateformes",
+          "In the GTA 6 Delights robbery mission, help or don't help Frankie and Mario? gameplay",
+          "In the GTA 6 Delights robbery mission, help or don't help Frankie and Mario? guide",
+          "In the GTA 6 Delights robbery mission, help or don't help Frankie and Mario? avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "In the GTA 6 Delights robbery mission, help or don't help Frankie and Mario?"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-fact-check-does-gta-6-stop-players-from-shooting-inside-10746823a0f5",
+      "topic": "Fact check: Does GTA 6 stop players from shooting inside gay nightclubs and crashing planes into buildings?",
+      "detected_at": "2026-11-19T22:27:21.928133+00:00",
+      "analysed_at": "2026-11-29T10:59:07.178870+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/fact-check-does-gta-6-stop-players-from-shooting-inside-gay-nightclubs-and-crashing-planes-into-buildings/",
+          "title": "Fact check: Does GTA 6 stop players from shooting inside gay nightclubs and crashing planes into buildings?",
+          "evidence": "<article> <p>As players explore Leonida for the first time, misleading claims about Grand Theft Auto 6 have begun circulating on social media as evidence that Rockstar has toned down the series' violence. The two claims I've seen most often are along the lines of:</p><ul><li>\"GTA 6 prevents players from shooting inside of a gay nightclub\"</li><li>\"GTA 6 makes planes bounce off of buildings to avoid 9/11 references\"</li></ul><p>Both of these claims are misleading half-truths.</p><h2 id=\"does-gta-6-prevent-players-from-shooting-inside-of-a-gay-nightclub\">Does GTA 6 prevent players from shooting inside of a gay nightclub?</h2><p><strong>⛔ No, because there is no gay or LGBTQ nightclub in GTA 6.</strong> </p><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"MukEFn4U4SvDfoXt7t2CrJ\" name=\"Elgato Studio (2026-11-19 12-53-35)\" alt=\"Grand Theft Auto 6 nightclub\" src=\"https://cdn.mos.cms.futurecdn.net/MukEFn4U4SvDfoXt7t2CrJ-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1440\" attrib"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Fact check: Does GTA 6 stop players from shooting inside gay nightclubs and crashing planes into buildings?",
+        "secondary_keywords": [
+          "Fact check: Does GTA 6 stop players from shooting inside gay nightclubs and crashing planes into buildings? date de sortie",
+          "Fact check: Does GTA 6 stop players from shooting inside gay nightclubs and crashing planes into buildings? plateformes",
+          "Fact check: Does GTA 6 stop players from shooting inside gay nightclubs and crashing planes into buildings? gameplay",
+          "Fact check: Does GTA 6 stop players from shooting inside gay nightclubs and crashing planes into buildings? guide",
+          "Fact check: Does GTA 6 stop players from shooting inside gay nightclubs and crashing planes into buildings? avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Fact check: Does GTA 6 stop players from shooting inside gay nightclubs and crashing planes into buildings?"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-valve-may-raise-steam-machine-prices-yet-again-memory-a-ce1374332ff8",
+      "topic": "Valve may raise Steam Machine prices yet again: 'Memory and storage costs continue to increase at unprecedented levels'",
+      "detected_at": "2026-11-19T22:27:21.928310+00:00",
+      "analysed_at": "2026-11-29T10:59:07.178889+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/steam-machines/valve-may-raise-steam-machine-prices-yet-again-memory-and-storage-costs-continue-to-increase-at-unprecedented-levels/",
+          "title": "Valve may raise Steam Machine prices yet again: 'Memory and storage costs continue to increase at unprecedented levels'",
+          "evidence": "<article> <p>Valve has good news and bad news for anyone interested in buying a Steam Machine. All current reservations for the 512GB model have been fulfilled and there's stock remaining, so if you want one you can just head over to the <a href=\"https://store.steampowered.com/hardware/steammachine\" target=\"_blank\">purchase page</a> and buy it—but the 2TB model is in shorter supply so signups for the waitlist are no longer being taken. And, sorry to say, there's also worse news: Valve says it won't be able to produce them in the quantities it had planned, and sounds like the price will be going up.</p><p>Despite their high prices, demand for Steam Machines was high enough that Valve implemented a <a href=\"https://www.pcgamer.com/hardware/gaming-pcs/steam-machine-reservations/\" target=\"_blank\">randomized lottery system</a> to buy one: Prospective purchasers signed up for a shot, a randomized selection were put in a reservation queue with a Steam Machine reserved in their name, and everyone else went to the waiting list to be notified when more reservation spots came open.</p><p>Valve said in July that it expected to have the reservation queue <a href=\"https://www.pcgamer.com/hardwar"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Valve may raise Steam Machine prices yet again: 'Memory and storage costs continue to increase at unprecedented levels'",
+        "secondary_keywords": [
+          "Valve may raise Steam Machine prices yet again: 'Memory and storage costs continue to increase at unprecedented levels' date de sortie",
+          "Valve may raise Steam Machine prices yet again: 'Memory and storage costs continue to increase at unprecedented levels' plateformes",
+          "Valve may raise Steam Machine prices yet again: 'Memory and storage costs continue to increase at unprecedented levels' gameplay",
+          "Valve may raise Steam Machine prices yet again: 'Memory and storage costs continue to increase at unprecedented levels' guide",
+          "Valve may raise Steam Machine prices yet again: 'Memory and storage costs continue to increase at unprecedented levels' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Valve may raise Steam Machine prices yet again: 'Memory and storage costs continue to increase at unprecedented levels'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-doom-level-designer-sandy-petersen-on-gabe-newell-with--66aa7aa3e79d",
+      "topic": "Doom level designer Sandy Petersen on Gabe Newell: 'With Steam he is literally guarding the gates of Hell'",
+      "detected_at": "2026-11-19T22:27:21.928412+00:00",
+      "analysed_at": "2026-11-29T10:59:07.178906+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/gaming-industry/doom-level-designer-sandy-petersen-on-gabe-newell-with-steam-he-is-literally-guarding-the-gates-of-hell/",
+          "title": "Doom level designer Sandy Petersen on Gabe Newell: 'With Steam he is literally guarding the gates of Hell'",
+          "evidence": "<article> <p>As reported by <a href=\"https://www.gamesradar.com/games/defending-gabe-newell-doom-and-quake-veteran-sandy-petersen-says-with-steam-he-is-literally-guarding-the-gates-of-hell-and-protecting-us-from-parasites-like-disney-ea-and-microsoft/\">GamesRadar</a>, former id Software developer Sandy Petersen recently <a href=\"https://x.com/SandyofCthulhu/status/2122472002820899129?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E2122472002820899129%7Ctwgr%5E847e933141b86542f89a873812c50c42f1bc54d3%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Fwww.gamesradar.com%2Fgames%2Fdefending-gabe-newell-doom-and-quake-veteran-sandy-petersen-says-with-steam-he-is-literally-guarding-the-gates-of-hell-and-protecting-us-from-parasites-like-disney-ea-and-microsoft%2F\">took to Twitter</a> to make an impassioned defense of Valve founder Gabe Newell. Petersen was responding to discussion of how <a href=\"https://www.pcgamer.com/gaming-industry/gabe-newell-stuns-superyacht-enthusiasts-by-treating-crew-like-human-beings-that-is-something-weve-never-really-seen-before-in-our-industry/\">Newell's apparent good treatment of his crew</a> is a rarity among superyacht enthusiasts. Here's Petersen's full statement"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Doom level designer Sandy Petersen on Gabe Newell: 'With Steam he is literally guarding the gates of Hell'",
+        "secondary_keywords": [
+          "Doom level designer Sandy Petersen on Gabe Newell: 'With Steam he is literally guarding the gates of Hell' date de sortie",
+          "Doom level designer Sandy Petersen on Gabe Newell: 'With Steam he is literally guarding the gates of Hell' plateformes",
+          "Doom level designer Sandy Petersen on Gabe Newell: 'With Steam he is literally guarding the gates of Hell' gameplay",
+          "Doom level designer Sandy Petersen on Gabe Newell: 'With Steam he is literally guarding the gates of Hell' guide",
+          "Doom level designer Sandy Petersen on Gabe Newell: 'With Steam he is literally guarding the gates of Hell' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Doom level designer Sandy Petersen on Gabe Newell: 'With Steam he is literally guarding the gates of Hell'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-where-to-have-a-bona-fide-bigfoot-skunk-ape-sighting-in-46c4c78e1c8e",
+      "topic": "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6",
+      "detected_at": "2026-11-19T22:27:21.928556+00:00",
+      "analysed_at": "2026-11-29T10:59:07.178923+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/",
+          "title": "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6",
+          "evidence": "<article> <p>One of GTA's many gags is back in GTA 6: the ol' bigfoot sighting. Well, technically I think it's a \"<a href=\"https://en.wikipedia.org/wiki/Skunk_ape\">skunk ape</a>,\" real-life Florida's maybe real-life boogeyman \"cousin\" to Bigfoot. Don't get that cryptid family tree twisted. How do I know it's skunk ape? I saw the thing, I swear, and there was a cloud of green stink wafting off of it. Here's exactly where it's at if you want your own smelly primate encounter.</p><h2 id=\"bigfoot-encounter-location-in-gta-6\">Bigfoot encounter location in GTA 6</h2><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"si8GfBmdUJBKXFLBYzMpZd\" name=\"Grand Theft Auto VI_20261119130512\" alt=\"GTA 6 - Bigfoot skunk ape sighting location\" src=\"https://cdn.mos.cms.futurecdn.net/si8GfBmdUJBKXFLBYzMpZd-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"1\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline expandable\" /><a href='https://cdn.mos.cms.futurecdn.net/si8GfBmdUJBKXFLBYzMpZd-1920-80.jpg' t"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6",
+        "secondary_keywords": [
+          "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6 date de sortie",
+          "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6 plateformes",
+          "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6 gameplay",
+          "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6 guide",
+          "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

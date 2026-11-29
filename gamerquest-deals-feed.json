@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T17:09:01.894633+00:00",
-  "count": 4,
+  "generated_at": "2026-11-29T01:34:13.363028+00:00",
+  "count": 5,
   "articles": [
     {
       "source_id": "2cab4425593f72824f6eca56e00aafdd2a23455f5c8206edd5054e1abe3ff754",
@@ -66,6 +66,28 @@
         "alt": "FINAL FANTASY VII REBIRTH -85% sur Steam - GamerQuest",
         "caption": "FINAL FANTASY VII REBIRTH : offre -85% sur Steam.",
         "description": "Image GamerQuest générée automatiquement pour l'offre FINAL FANTASY VII REBIRTH sur Steam."
+      }
+    },
+    {
+      "source_id": "fef6bd77201869329439818b894915a4a294848341480fb46d5778aa22232afd",
+      "title": "SILENT HILL f à -72% sur Steam",
+      "excerpt": "SILENT HILL f bénéficie actuellement d'une réduction de 72% sur Steam, passant de 69,99 € à 19,59 €.",
+      "content": "<p><strong>SILENT HILL f</strong> bénéficie actuellement d'une réduction de <strong>72%</strong> sur <strong>Steam</strong>.</p><h2>Prix de l'offre</h2><ul><li>Prix habituel : <strong>69,99 €</strong></li><li>Prix actuel : <strong>19,59 €</strong></li><li>Réduction : <strong>72%</strong></li></ul><h2>Comment profiter de l'offre ?</h2><p>Rendez-vous directement sur <strong>Steam</strong> pour consulter l'offre et vérifier sa disponibilité.</p><p><a href=\"https://store.steampowered.com/app/2947440/\" rel=\"nofollow noopener\" target=\"_blank\">Voir l’offre sur Steam</a></p><p><em>Les prix et disponibilités peuvent évoluer. GamerQuest vous recommande de vérifier les conditions directement sur la boutique avant toute acquisition.</em></p>",
+      "source_url": "https://store.steampowered.com/app/2947440/",
+      "deal": {
+        "game": "SILENT HILL f",
+        "store": "Steam",
+        "original_price": 69.99,
+        "current_price": 19.59,
+        "discount_percent": 72,
+        "expires_at": null
+      },
+      "featured_image": {
+        "url": "https://raw.githubusercontent.com/RizkAdham96/gamerquest-automation/main/generated_images/fef6bd77201869329439818b894915a4a294848341480fb46d5778aa22232afd.jpg",
+        "filename": "fef6bd77201869329439818b894915a4a294848341480fb46d5778aa22232afd.jpg",
+        "alt": "SILENT HILL f -72% sur Steam - GamerQuest",
+        "caption": "SILENT HILL f : offre -72% sur Steam.",
+        "description": "Image GamerQuest générée automatiquement pour l'offre SILENT HILL f sur Steam."
       }
     },
     {

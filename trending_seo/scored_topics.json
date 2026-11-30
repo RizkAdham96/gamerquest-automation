@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-11-29T21:55:56.547550+00:00",
+  "updated_at": "2026-11-30T12:19:50.092967+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -36102,6 +36102,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "It's time for GTA 5's last challenge: 20 more mods aimed at finally breaking it completely"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-i-just-found-a-verrrry-familiar-looking-hat-in-gta-6-an-880bf2ff4520",
+      "topic": "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected",
+      "detected_at": "2026-11-20T10:29:55.320350+00:00",
+      "analysed_at": "2026-11-30T12:19:50.092736+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/arthur-morgan-hat-location-rdr2/",
+          "title": "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected",
+          "evidence": "<article> <p>I just found a curious artifact of the Old West in GTA 6, and the best part is I stumbled across it completely by accident.</p><p>That's right, partner: <strong>Arthur Morgan's cowboy hat</strong> is in Grand Theft Auto 6, and you won't find it in some trendy Western fashion shop or in a McMansion as part of a wealthy crypto bro's collection. </p><p>If you want to wear it yourself, I'll tell you below where you can find it.</p><h2 id=\"how-to-find-arthur-morgan-39-s-cowboy-hat\">How to find Arthur Morgan's cowboy hat</h2><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"Ta3RE2kYKSQX2P9QMvvA4U\" name=\"hat2\" alt=\"Jason wearing Arthur Morgan's hat from RDR2\" src=\"https://cdn.mos.cms.futurecdn.net/Ta3RE2kYKSQX2P9QMvvA4U-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"1\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline expandable\" /><a href='https://cdn.mos.cms.futurecdn.net/Ta3RE2kYKSQX2P9QMvvA4U-1920-80.jpg' target='_blank' class='expand-button icon-expand-image icon'"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected",
+        "secondary_keywords": [
+          "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected date de sortie",
+          "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected plateformes",
+          "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected gameplay",
+          "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected guide",
+          "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-corsair-sabre-v3-pro-purevector-ergo-review-7b9eda1d9bfd",
+      "topic": "Corsair Sabre V3 Pro PureVector Ergo review",
+      "detected_at": "2026-11-20T10:29:55.321038+00:00",
+      "analysed_at": "2026-11-30T12:19:50.092788+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/gaming-mice/corsair-sabre-v3-pro-purevector-ergo-review/",
+          "title": "Corsair Sabre V3 Pro PureVector Ergo review",
+          "evidence": "<article> <div data-widget-type=\"review\" data-model-name=\"Corsair Sabre V3 Pro Ultralight Wireless\" data-widget-title=\"\"></div><p>Corsair is continuing the 2026 trend of <a href=\"https://www.pcgamer.com/hardware/gaming-mice/2026-is-the-year-big-brands-have-finally-pushed-gaming-mouse-technology-forwards/\" target=\"_blank\">brands pushing out new and innovative mouse technologies</a>. In this case, it's all in the 'PureVector' part of the name. In partnership with AimLabs, Corsair has made a mouse that can adjust sensitivity in different directions to tailor it to your movements and help you aim better.</p><p>That's the claim, anyway. In practice, I've found that PureVector hasn't improved my aim, both subjectively while gaming and objectively based on multiple AimLabs tests. Some pro players that Corsair highlights claim it's helped them, so your mileage may vary.</p><p>Apart from PureVector, though, the mouse itself deserves some attention, as it's still a very performant, lightweight mouse for competitive gaming. It has some upgrades compared to its predecessor, the <a href=\"https://www.pcgamer.com/hardware/gaming-mice/corsair-sabre-v2-pro-ultralight-wireless-gaming-mouse-review/\" "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Corsair Sabre V3 Pro PureVector Ergo review",
+        "secondary_keywords": [
+          "Corsair Sabre V3 Pro PureVector Ergo review date de sortie",
+          "Corsair Sabre V3 Pro PureVector Ergo review plateformes",
+          "Corsair Sabre V3 Pro PureVector Ergo review gameplay",
+          "Corsair Sabre V3 Pro PureVector Ergo review guide",
+          "Corsair Sabre V3 Pro PureVector Ergo review avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Corsair Sabre V3 Pro PureVector Ergo review"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-try-this-gta-6-movement-speed-setting-to-make-jason-and-6f296647480e",
+      "topic": "Try this GTA 6 movement speed setting to make Jason and Lucia walk faster",
+      "detected_at": "2026-11-20T21:58:14.227833+00:00",
+      "analysed_at": "2026-11-30T12:19:50.092817+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-movement-speed-setting-walk-faster/",
+          "title": "Try this GTA 6 movement speed setting to make Jason and Lucia walk faster",
+          "evidence": "<article> <p>If you want to move faster in Grand Theft Auto 6, I can't blame you: There's a lot I've enjoyed about the opening hours I've spent in Jason's shoes. He's handy with a nailgun. He's a good sport when I make him wear the dumbest graphic tees I can find. For a gunslinging drug runner, he's a gentle soul. I just have one complaint.</p><p>The man's got a <em>leisurely </em>gait. Which is fine! But there are plenty of times while roaming Leonida when you might wish he and Lucia were moving just a <em>bit </em>faster—just not so fast that you want to force them into a run. Luckily, Rockstar's got our back: There's a setting to bump up your basic movement speed without pushing a button.</p><h2 id=\"how-to-increase-your-movement-speed-in-gta-6\">How to increase your movement speed in GTA 6</h2><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"rQNzX6dGiDY9JgXbwC2DFM\" name=\"Grand Theft Auto VI_20261120164131\" alt=\"The GTA 6 settings menu, showing the Movement Speed setting under the gameplay tab"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Try this GTA 6 movement speed setting to make Jason and Lucia walk faster",
+        "secondary_keywords": [
+          "Try this GTA 6 movement speed setting to make Jason and Lucia walk faster date de sortie",
+          "Try this GTA 6 movement speed setting to make Jason and Lucia walk faster plateformes",
+          "Try this GTA 6 movement speed setting to make Jason and Lucia walk faster gameplay",
+          "Try this GTA 6 movement speed setting to make Jason and Lucia walk faster guide",
+          "Try this GTA 6 movement speed setting to make Jason and Lucia walk faster avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Try this GTA 6 movement speed setting to make Jason and Lucia walk faster"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-21-of-rockstar-staff-have-been-employed-by-the-company--e63e04fa8835",
+      "topic": "21% of Rockstar staff have been employed by the company for over 10 years, which explains a lot about GTA 6's record-breaking launch",
+      "detected_at": "2026-11-20T21:58:14.228062+00:00",
+      "analysed_at": "2026-11-30T12:19:50.092846+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/21-percent-of-rockstar-staff-have-been-employed-by-the-company-for-over-10-years-which-explains-a-lot-about-gta-6s-record-breaking-launch/",
+          "title": "21% of Rockstar staff have been employed by the company for over 10 years, which explains a lot about GTA 6's record-breaking launch",
+          "evidence": "<article> <p>If we're using Metacritic as a metric, Grand Theft Auto 6 is currently the <a href=\"https://www.metacritic.com/browse/game/\" target=\"_blank\">best-reviewed game of all time</a>. Between preorders and launch-day sales, it's already made <a href=\"https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-earned-usd3-79-billion-on-launch-day/\" target=\"_blank\">over $3.7 billion</a> in sales revenue. It's being lauded as a landmark achievement in game design, storytelling, and engineering. So how, exactly, did Rockstar pull it off?</p><p>Well, the <a href=\"https://www.bloomberg.com/news/articles/2026-11-12/the-1-billion-video-game-about-to-swallow-the-world-whole\" target=\"_blank\">billion-dollar production budget</a> certainly helped. But a <a href=\"https://www.bloomberg.com/news/newsletters/2026-11-20/one-secret-to-the-success-of-grand-theft-auto-vi-veteran-staff\" target=\"_blank\">Bloomberg</a> report offers an important insight into how GTA 6 was able to deliver on its promises: According to a spokesperson, 21% of Rockstar's staff—roughly 1,000 people—have been employed by the company for over 10 years. For many of its development leads and directors, that figure is c"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "21% of Rockstar staff have been employed by the company for over 10 years, which explains a lot about GTA 6's record-breaking launch",
+        "secondary_keywords": [
+          "21% of Rockstar staff have been employed by the company for over 10 years, which explains a lot about GTA 6's record-breaking launch date de sortie",
+          "21% of Rockstar staff have been employed by the company for over 10 years, which explains a lot about GTA 6's record-breaking launch plateformes",
+          "21% of Rockstar staff have been employed by the company for over 10 years, which explains a lot about GTA 6's record-breaking launch gameplay",
+          "21% of Rockstar staff have been employed by the company for over 10 years, which explains a lot about GTA 6's record-breaking launch guide",
+          "21% of Rockstar staff have been employed by the company for over 10 years, which explains a lot about GTA 6's record-breaking launch avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "21% of Rockstar staff have been employed by the company for over 10 years, which explains a lot about GTA 6's record-breaking launch"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-grand-theft-auto-6-earned-3-79-billion-on-launch-day-73a0572c8a94",
+      "topic": "Grand Theft Auto 6 earned $3.79 billion on launch day",
+      "detected_at": "2026-11-20T21:58:14.228247+00:00",
+      "analysed_at": "2026-11-30T12:19:50.092870+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-earned-usd3-79-billion-on-launch-day/",
+          "title": "Grand Theft Auto 6 earned $3.79 billion on launch day",
+          "evidence": "<article> <p>Some very rough napkin math led to estimates that Take-Two Interactive expected to make as much as<a href=\"https://www.pcgamer.com/games/grand-theft-auto/take-two-expects-to-make-as-much-as-usd3-5-billion-during-the-gta-6-launch-period/\" target=\"_blank\"> $3.5 billion</a> during the Grand Theft Auto 6 launch period. It actually made more than that on the GTA 6 launch <em>day: </em>Rockstar says the game pulled in <a href=\"https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records\" target=\"_blank\">$3.79 billion in \"day one retail sales,\"</a> making it \"the biggest entertainment launch in history.\"</p><p>By way of comparison, Avengers: Endgame, ranked on <a href=\"https://en.wikipedia.org/wiki/List_of_highest-grossing_films\" target=\"_blank\">Wikipedia</a> as the highest grossing movie of all time, earned a little more than $2.9 billion over its entire theatrical run. GTA 6 crushed that by nearly $1 billion <em>in a day</em>.</p><p>\"It is with immense gratitude that we enter a new chapter of Rockstar Games with the release of Grand Theft Auto 6,\" Rockstar Games president and co-founder Sam Houser said. \"We are incredibly humbled by the r"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Grand Theft Auto 6 earned $3.79 billion on launch day",
+        "secondary_keywords": [
+          "Grand Theft Auto 6 earned $3.79 billion on launch day date de sortie",
+          "Grand Theft Auto 6 earned $3.79 billion on launch day plateformes",
+          "Grand Theft Auto 6 earned $3.79 billion on launch day gameplay",
+          "Grand Theft Auto 6 earned $3.79 billion on launch day guide",
+          "Grand Theft Auto 6 earned $3.79 billion on launch day avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Grand Theft Auto 6 earned $3.79 billion on launch day"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-etsy-sellers-are-closing-their-stores-in-response-to-th-0d2212afc366",
+      "topic": "Etsy sellers are closing their stores in response to the platform's new AI training policy",
+      "detected_at": "2026-11-20T21:58:14.228476+00:00",
+      "analysed_at": "2026-11-30T12:19:50.092902+00:00",
+      "scores": {
+        "durability": 12,
+        "search_intent": 15,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 65,
+      "decision": "REVIEW",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/software/ai/etsy-sellers-are-closing-their-stores-in-response-to-the-platforms-new-ai-training-policy/",
+          "title": "Etsy sellers are closing their stores in response to the platform's new AI training policy",
+          "evidence": "<article> <p>Online marketplace Etsy is facing backlash from users over a recent change to its policies that allow it and other companies to use content created by sellers to train AI models. In response, numerous vendors have closed their online shops, and are encouraging others to do the same. Etsy, however, says the new policy isn't meant to \"replace your creativity,\" but simply to improve storefront operations.</p><p>The offending bit is found in part 5, section C of <a href=\"https://www.etsy.com/legal/terms-of-use\" target=\"_blank\">Etsy's terms of use</a>, effective as of December 16:</p><p><em>You agree not to assert any moral rights or rights of publicity against us for using Your Content. You also recognise our legitimate interest in using it, in accordance with the scope of this license, to the extent Your Content contains any personal information. </em><em><strong>This also includes the right for us and our third party partners and vendors to use Your Content to develop, train, test and improve artificial intelligence and machine learning technologies, including to improve the Services and/or help keep them safe, subject to any applicable opt-out rights described in our Pr"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Etsy sellers are closing their stores in response to the platform's new AI training policy",
+        "secondary_keywords": [
+          "Etsy sellers are closing their stores in response to the platform's new AI training policy date de sortie",
+          "Etsy sellers are closing their stores in response to the platform's new AI training policy plateformes",
+          "Etsy sellers are closing their stores in response to the platform's new AI training policy gameplay",
+          "Etsy sellers are closing their stores in response to the platform's new AI training policy guide",
+          "Etsy sellers are closing their stores in response to the platform's new AI training policy avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Etsy sellers are closing their stores in response to the platform's new AI training policy"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-nyt-report-documents-ex-nvidia-ceo-jensen-huang-s-decad-a611f37a36cd",
+      "topic": "NYT report documents ex-Nvidia CEO Jensen Huang's decades of berating employees: 'He said he would rip both arms off a subordinate and beat the person over the head to death with them'",
+      "detected_at": "2026-11-20T21:58:14.228669+00:00",
+      "analysed_at": "2026-11-30T12:19:50.092937+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/nyt-report-documents-ex-nvidia-ceo-jensen-huangs-decades-of-berating-employees-he-said-he-would-rip-both-arms-off-a-subordinate-and-beat-the-person-over-the-head-to-death-with-them/",
+          "title": "NYT report documents ex-Nvidia CEO Jensen Huang's decades of berating employees: 'He said he would rip both arms off a subordinate and beat the person over the head to death with them'",
+          "evidence": "<article> <p>It's been a strange couple of weeks for former Nvidia CEO, Jensen Huang. The once tech leader <a href=\"https://www.pcgamer.com/gaming-industry/nvidia-ceo-jensen-huang-admits-to-affair-with-alleged-chinese-spy-as-company-board-launches-investigation/\">admitted to an affair,</a> only for <a href=\"https://www.google.com/search?q=huang+affair+site%3Apcgamer.com\">multiple affair</a> allegations <a href=\"https://www.pcgamer.com/hardware/ex-nvidia-ceo-jensen-huang-allegedly-had-an-intimate-relationship-with-a-second-nvidia-employee-according-to-reports/\">to surface</a>, and he was then <a href=\"https://www.pcgamer.com/hardware/after-jensen-huangs-resignation-from-nvidia-its-all-praise-or-political-finger-wagging-about-the-ex-ceo-with-little-in-between/\">ousted from the company</a>. Now, as he reportedly mounts a comeback, <a href=\"https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html\">The New York Times</a> has published a report detailing an alleged decades-long philosophy of getting more work out of employees \"through humiliation\". </p><p>Reportedly, Huang told employees that they had become so rich that \"he couldn’t motivate them simply with money\""
+        }
+      ],
+      "seo": {
+        "primary_keyword": "NYT report documents ex-Nvidia CEO Jensen Huang's decades of berating employees: 'He said he would rip both arms off a subordinate and beat the person over the head to death with them'",
+        "secondary_keywords": [
+          "NYT report documents ex-Nvidia CEO Jensen Huang's decades of berating employees: 'He said he would rip both arms off a subordinate and beat the person over the head to death with them' date de sortie",
+          "NYT report documents ex-Nvidia CEO Jensen Huang's decades of berating employees: 'He said he would rip both arms off a subordinate and beat the person over the head to death with them' plateformes",
+          "NYT report documents ex-Nvidia CEO Jensen Huang's decades of berating employees: 'He said he would rip both arms off a subordinate and beat the person over the head to death with them' gameplay",
+          "NYT report documents ex-Nvidia CEO Jensen Huang's decades of berating employees: 'He said he would rip both arms off a subordinate and beat the person over the head to death with them' guide",
+          "NYT report documents ex-Nvidia CEO Jensen Huang's decades of berating employees: 'He said he would rip both arms off a subordinate and beat the person over the head to death with them' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "NYT report documents ex-Nvidia CEO Jensen Huang's decades of berating employees: 'He said he would rip both arms off a subordinate and beat the person over the head to death with them'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gamestop-boss-calls-for-return-of-physical-discs-just-a-d97c3da87aaf",
+      "topic": "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters",
+      "detected_at": "2026-11-20T21:58:14.228863+00:00",
+      "analysed_at": "2026-11-30T12:19:50.092962+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/gaming-industry/gamestop-boss-calls-for-return-of-physical-discs-just-as-gta-6-does-digital-gangbusters/",
+          "title": "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters",
+          "evidence": "<article> <p>GameStop boss Ryan Cohen (last seen <a href=\"https://www.pcgamer.com/gaming-industry/gamestop-ceo-baffles-cnbc-anchors-in-bizarre-interview/\">attempting to buy eBay</a>) has called for the return of physical game discs, lamenting the lack of control players have over digital purchases in a chat with <a href=\"https://www.bloomberg.com/news/articles/2026-11-19/gamestop-ceo-criticizes-digital-game-releases-on-gta-vi-eve\" target=\"_blank\">Bloomberg</a> held on the eve of Grand Theft Auto 6's release.</p><p>In case you missed it, a media meteor impacted yesterday and blasted our landscape free of life. Grand Theft Auto 6 is here and—despite our Ted Litchfield's noble attempts to get you all <a href=\"https://www.pcgamer.com/games/rpg/dont-stress-about-collectathon-completionism-in-queens-domain-it-eventually-gives-you-tools-to-help-find-hidden-treasures/\">thinking about Queen's Domain</a> instead (you should play Queen's Domain)—it's all the world can talk about. It's also only available digitally.</p><p>\"Unquestionably, the decision to move to all digital has hurt consumers, and it’s also hurt GameStop\", said Cohen, remarking that players ought to be able to do with their pu"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters",
+        "secondary_keywords": [
+          "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters date de sortie",
+          "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters plateformes",
+          "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters gameplay",
+          "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters guide",
+          "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

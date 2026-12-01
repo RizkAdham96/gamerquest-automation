@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-11-30T12:19:50.092967+00:00",
+  "updated_at": "2026-12-01T05:05:45.425635+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -36414,6 +36414,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-want-to-stay-anonymous-when-doing-crimes-in-gta-6-grab--b2932330adb6",
+      "topic": "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask",
+      "detected_at": "2026-11-20T21:58:14.229023+00:00",
+      "analysed_at": "2026-12-01T05:05:45.425402+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
+          "title": "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask",
+          "evidence": "<article> <figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"kdDCiNAoqe6nKdiaV6u7RC\" name=\"gta-6-mask-location-1\" alt=\"GTA 6 mask location\" src=\"https://cdn.mos.cms.futurecdn.net/kdDCiNAoqe6nKdiaV6u7RC-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"1\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline expandable\" /><a href='https://cdn.mos.cms.futurecdn.net/kdDCiNAoqe6nKdiaV6u7RC-1920-80.jpg' target='_blank' class='expand-button icon-expand-image icon' ></a></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Rockstar)</span></figcaption></figure><p>The <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide\" target=\"_blank\">GTA 6</a> mask neckwear lets you commit crimes with a bit more anonymity. As you might have noticed, cops are a lot more savvy in this new entry, pursuing you based on even your physical appearance. One way to hinder them identifying you is a mask.</p><p"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask",
+        "secondary_keywords": [
+          "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask date de sortie",
+          "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask plateformes",
+          "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask gameplay",
+          "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask guide",
+          "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-the-5-year-long-mystery-of-the-ufo-house-has-finally-be-6cd7ab41e124",
+      "topic": "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much",
+      "detected_at": "2026-11-20T21:58:14.229208+00:00",
+      "analysed_at": "2026-12-01T05:05:45.425454+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/the-5-year-long-mystery-of-the-ufo-house-has-finally-been-solved-in-gta-6-but-one-npc-knows-too-much/",
+          "title": "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much",
+          "evidence": "<article> <p>Back in 2021—which feels like an age ago now—Rockstar added a weird picture to a house in San Andreas in its <a href=\"https://www.pcgamer.com/grand-theft-auto-the-trilogy-the-definitive-edition-is-a-stupid-name-but-it-releases-november/\">Grand Theft Auto: The Trilogy—The Definitive Edition</a>. It captured a small UFO hovering over a cream coloured bungalow with two palm trees in its front garden. It stood out because unlike some of the other pictures, players weren't really sure where it came from, but now we have an answer: It came from the future—bet you didn't see that one coming. </p><p>Well, actually some people did see it coming as they took it to be a tiny easter egg for a future GTA's Florida-setting, which we now know is correct. The picture wasn't just hinting at the location of Grand Theft Auto 6, though, it actually depicts a real location that players can go visit. </p><iframe src=\"https://content.jwplatform.com/players/NYq6wtXR.html\" id=\"NYq6wtXR\" title=\"Meta Garage\" width=\"1920\" height=\"1080\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>I saw this thanks to <a href=\"https://www.youtube.com/shorts/vsPFEyMl5aw\" target=\"_blank\">xGarbett'"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much",
+        "secondary_keywords": [
+          "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much date de sortie",
+          "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much plateformes",
+          "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much gameplay",
+          "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much guide",
+          "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-a-gta-6-pc-scam-kit-using-a-fake-pc-port-as-bait-is-ava-b2104ae514dd",
+      "topic": "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click",
+      "detected_at": "2026-11-20T21:58:14.229393+00:00",
+      "analysed_at": "2026-12-01T05:05:45.425486+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/a-gta-6-pc-scam-kit-using-a-fake-pc-port-as-bait-is-available-for-usd200-on-the-dark-web-says-nordvpn-so-watch-what-you-click/",
+          "title": "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click",
+          "evidence": "<article> <p>The console release of GTA 6 is here, in case you hadn't noticed. And us PC gamers are desperate to get hold of a version of our own, particularly as <a href=\"https://www.pcgamer.com/games/grand-theft-auto/modders-reckon-gta-6-will-be-playable-on-pc-within-a-week/\" target=\"_blank\">modders say it'll be playable on god's own platform within a week</a>. Be careful what you click on, though, as NordVPN's threat intelligence team has discovered a nasty-sounding scam package on the dark web.</p><p>The company has <a href=\"https://x.com/NordVPN/status/2123356308417966158\" target=\"_blank\">posted a warning on X</a> of a \"GTA 6 PC scam kit\" doing the rounds on the more dubious parts of the internet, using a fake GTA 6 PC port as bait.</p><div class=\"see-more see-more--clipped\"><figure><blockquote class=\"twitter-tweet hawk-ignore\" data-lang=\"en\" cite=\"https://twitter.com/cantworkitout/status/2123356308417966158\"><p lang=\"en\" dir=\"ltr\">A “GTA 6 PC scam kit” — yours for just $200.That’s what our Threat Intelligence team found on the dark web: a crypto wallet drainer, a fake “GTA6 Keygen.exe” that steals accounts, a YouTube Shorts bot to spread it, and a hidden crypto miner.The bait"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click",
+        "secondary_keywords": [
+          "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click date de sortie",
+          "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click plateformes",
+          "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click gameplay",
+          "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click guide",
+          "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-is-niko-bellic-in-gta-6-53914bfab009",
+      "topic": "Is Niko Bellic in GTA 6?",
+      "detected_at": "2026-11-20T21:58:14.229528+00:00",
+      "analysed_at": "2026-12-01T05:05:45.425510+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/",
+          "title": "Is Niko Bellic in GTA 6?",
+          "evidence": "<article> <p>Niko Bellic is one of my favorite GTA protagonists, a down-to-earth immigrant looking for a better life in Liberty City, though admittedly with a few anger issues and skeletons in his closet. </p><p>Still, when people spotted that Niko's voice actor, Michael Hollick, was listed in the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide\">GTA 6</a> credits as \"The Hitman\", the rumour mill really kicked into overdrive around whether he was playing the same character. </p><p>Everyone knows how much GTA games love their callbacks and cameos, though I'm sure no one would want him to meet the same fate as Johnny from the Lost and Damned in GTA 5. Again, if you don't want to know who Hollick plays in GTA 6, then leave now.</p><h2 id=\"is-niko-bellic-in-gta-6\">Is Niko Bellic in GTA 6?</h2><p>The straight answer is, yes, Niko does appear in GTA 6 during <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/\" target=\"_blank\">Chapter 5: Top of the World, Ma</a>, near the very end of the game, specifically, in the Taking Liberties mission. Obviously, he's a lot older and more grizzled considering GTA 4 was released *checks watch* 18 years ago (I "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Is Niko Bellic in GTA 6?",
+        "secondary_keywords": [
+          "Is Niko Bellic in GTA 6? date de sortie",
+          "Is Niko Bellic in GTA 6? plateformes",
+          "Is Niko Bellic in GTA 6? gameplay",
+          "Is Niko Bellic in GTA 6? guide",
+          "Is Niko Bellic in GTA 6? avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Is Niko Bellic in GTA 6?"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-openai-says-it-redesigned-an-amd-gpu-and-amd-is-using-s-907f5acbaf71",
+      "topic": "OpenAI says it redesigned an AMD GPU and AMD is using some of those tweaks ‘for use in future products’",
+      "detected_at": "2026-11-20T21:58:14.229662+00:00",
+      "analysed_at": "2026-12-01T05:05:45.425552+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/openai-says-it-redesigned-an-amd-gpu-and-amd-is-using-some-of-those-tweaks-for-use-in-future-products/",
+          "title": "OpenAI says it redesigned an AMD GPU and AMD is using some of those tweaks ‘for use in future products’",
+          "evidence": "<article> <p>OpenAI has recently reported that its frontier models attempted to rewrite AMD circuits and received an up-to 14% PPA (Power, Performance and Area) boost. <a href=\"https://openai.com/index/advancing-chip-design-with-our-models/\" target=\"_blank\">OpenAI says</a> these rewrites are \"production-viable\" too (via <a href=\"https://finance.biggo.com/news/9170f179-a444-43c9-a22d-ef4c400ff268\" target=\"_blank\">BigGo Finance</a>).</p><p>The claim is not that humans couldn't make these same optimisations, but instead that it did around a year's worth of design optimisations in less than 5 months, an optimisation of optimisation, if you will. (Okay, I'll stop writing optimisation now.) </p><p>Apparently, AMD has even incorporated some of these findings into chip designs that have recently gone to manufacturing. The model worked on an in-house \"Jalapeño\" chip, as well as an AMD \"flagship GPU IP\" and \"AMD next-gen flagship CPU key modules.\" Each one of these saw different gains. </p><div style=\"min-height: 250px;\"> <div class=\"kwizly-quiz kwizly-ePmVlW\"></div> </div> <script src=\"https://kwizly.com/embed/ePmVlW.js\" async=\"\"></script><p>For the Jalapeño vector compute unit, the model's"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "OpenAI says it redesigned an AMD GPU and AMD is using some of those tweaks ‘for use in future products’",
+        "secondary_keywords": [
+          "OpenAI says it redesigned an AMD GPU and AMD is using some of those tweaks ‘for use in future products’ date de sortie",
+          "OpenAI says it redesigned an AMD GPU and AMD is using some of those tweaks ‘for use in future products’ plateformes",
+          "OpenAI says it redesigned an AMD GPU and AMD is using some of those tweaks ‘for use in future products’ gameplay",
+          "OpenAI says it redesigned an AMD GPU and AMD is using some of those tweaks ‘for use in future products’ guide",
+          "OpenAI says it redesigned an AMD GPU and AMD is using some of those tweaks ‘for use in future products’ avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "OpenAI says it redesigned an AMD GPU and AMD is using some of those tweaks ‘for use in future products’"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-the-actress-who-plays-mandy-in-gta-6-has-revealed-herse-1538ea6af065",
+      "topic": "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me'",
+      "detected_at": "2026-11-20T21:58:14.229821+00:00",
+      "analysed_at": "2026-12-01T05:05:45.425577+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/the-actress-who-plays-mandy-in-gta-6-has-revealed-herself-if-you-play-the-game-let-me-know-if-you-find-me/",
+          "title": "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me'",
+          "evidence": "<article> <p>You'd think that everyone's favourite character in GTA 6 would be either Jason or Lucia—one of the main characters—but no, another front-runner has emerged for fans: Mandy. She's so much of a favourite, in fact, that we've had to <a href=\"https://www.pcgamer.com/uk/games/grand-theft-auto/you-cant-cheat-on-lucia-in-gta-6-with-mandy-or-strippers-because-rockstar-doesnt-believe-thats-complementary-to-the-feeling-and-motivations-of-jason-and-lucias-story/\">confirm that you can't cheat on Lucia with her.</a> </p><p>You meet Mandy early on in GTA 6 when Jason visits her home to collect the rent she owes to her landlord Brian Heder and also fix her blocked sink. It's pretty apparent that she has a thing for Jason, she is his ex after all, but the feeling isn't reciprocated, no matter how much players want it to be. </p><div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"high\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/LryFsVdxwB8\" allowfullscreen=\"\"></iframe></div></div><p>Things also get a little weird with her as she pushes just a little too far and suggests she's been stalking him, not a great look Mandy. But the "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me'",
+        "secondary_keywords": [
+          "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me' date de sortie",
+          "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me' plateformes",
+          "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me' gameplay",
+          "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me' guide",
+          "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-has-secret-playlists-and-all-you-have-to-do-is-sc-1662d4b7e3da",
+      "topic": "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them",
+      "detected_at": "2026-11-21T10:13:29.145945+00:00",
+      "analysed_at": "2026-12-01T05:05:45.425606+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/",
+          "title": "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them",
+          "evidence": "<article> <p>Rockstar's lengthy credits reveal just how massive the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-radio-songs/\">GTA 6 song list</a> truly is, but you don't start the game with every radio station unlocked. Leonida has two secret playlists (both needed for 100% completion), and neither is particularly hard to unlock once you know where to look.</p><p><strong>The Sniper of La Perle</strong>, Kodak Black's 22-track playlist, becomes available as soon as you scan four posters around La Perle at TWA Ponya Tattoo, Drip Drops, Aunt Zola's Soul Food, and the Jack of Hearts nightclub. Then there's <strong>The Vault Radio</strong>, which only requires you to scan a single poster at the nightclub of the same name.</p><h2 class=\"article-body__section\" id=\"section-the-sniper-of-la-perle-poster-locations\"><span>The Sniper of La Perle poster locations</span></h2><section class=\"howto-block\"> <h3>Head to La Perle and Crosstown to scan posters</h3> <figure> <p class=\"bordeaux-image-check\"> <img src=\"https://cdn.mos.cms.futurecdn.net/LRx6s54kVPdSQte3oEP8EW.jpg\" alt=\"A map of Grand Theft Auto 6's La Perle and Crosstown areas. There are arrows pointing to all four place"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them",
+        "secondary_keywords": [
+          "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them date de sortie",
+          "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them plateformes",
+          "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them gameplay",
+          "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them guide",
+          "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-i-didn-t-realize-etsy-was-selling-bridges-now-b6b755d4f0fc",
+      "topic": "I didn't realize Etsy was selling bridges now",
+      "detected_at": "2026-11-21T10:13:29.146177+00:00",
+      "analysed_at": "2026-12-01T05:05:45.425631+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/software/ai/i-didnt-realize-etsy-was-selling-bridges-now/",
+          "title": "I didn't realize Etsy was selling bridges now",
+          "evidence": "<article> <p>Online marketplace Etsy, best known as a platform for selling handmade goods, recently <a href=\"https://www.pcgamer.com/software/ai/etsy-sellers-are-closing-their-stores-in-response-to-the-platforms-new-ai-training-policy/\">updated its user agreement</a> to allow itself to \"develop, train, test and improve artificial intelligence and machine learning technologies\" using content uploaded by sellers.</p><p>This has not gone over well, with some closing their Etsy shops in protest. In response, <a href=\"https://community.etsy.com/forum/announcements-290/topic/our-recent-terms-of-use-update-192097/\" target=\"_blank\">Etsy has assured</a> users that it doesn't plan to train AI systems designed to copy their work or replace their creativity. Instead, the company said that the change is about improving the platform and providing \"services and tools that can help you run your business.\"</p><p>I am sometimes sympathetic toward companies that get yelled at for normal terms of service agreements. If a company hosts user-submitted content on the web, for instance, it needs a license to distribute that content globally, and sometimes users misunderstand that. This is not one of those"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "I didn't realize Etsy was selling bridges now",
+        "secondary_keywords": [
+          "I didn't realize Etsy was selling bridges now date de sortie",
+          "I didn't realize Etsy was selling bridges now plateformes",
+          "I didn't realize Etsy was selling bridges now gameplay",
+          "I didn't realize Etsy was selling bridges now guide",
+          "I didn't realize Etsy was selling bridges now avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "I didn't realize Etsy was selling bridges now"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

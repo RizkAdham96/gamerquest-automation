@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-01T05:05:45.425635+00:00",
+  "updated_at": "2026-12-02T12:40:35.888227+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -36726,6 +36726,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "I didn't realize Etsy was selling bridges now"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-how-to-fix-the-railing-in-gta-6-e8b60c547acb",
+      "topic": "How to fix the railing in GTA 6",
+      "detected_at": "2026-11-21T10:13:29.147476+00:00",
+      "analysed_at": "2026-12-02T12:40:35.887971+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fix-railing-house-repairs/",
+          "title": "How to fix the railing in GTA 6",
+          "evidence": "<article> <iframe src=\"https://content.jwplatform.com/players/ygnEfb4a.html\" id=\"ygnEfb4a\" title=\"GTA 6 - Fix Railing\" width=\"1920\" height=\"1080\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>One of the last tasks in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide\">GTA 6</a>'s home repair mission for Jason is to fix the railing. These tasks are important if you want Lucia to have a positive welcome when she gets out of jail, so they're well worth doing if you plan to foster a <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia\" target=\"_blank\">romance</a> between the two criminal lovers.</p><p>You have to fix the rooftiles, put up the panels in Jason's bedroom and paint them, repair the stairs up to the decking at the front, and finally, fix the railing. This one is slightly less obvious, but you just need to:</p><ol start=\"1\"><li>Open the sliding door and head out onto Jason's back decking.</li><li>Go down the stairs into the area with the BBQ and workout equipment.</li><li>You'll spot the paintbrush interact icon on the gap in the railings just between where the ladder and weights are.</li></ol><p>You can also ju"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "How to fix the railing in GTA 6",
+        "secondary_keywords": [
+          "How to fix the railing in GTA 6 date de sortie",
+          "How to fix the railing in GTA 6 plateformes",
+          "How to fix the railing in GTA 6 gameplay",
+          "How to fix the railing in GTA 6 guide",
+          "How to fix the railing in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "How to fix the railing in GTA 6"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-amd-s-next-gen-zen-6-desktop-cpus-are-rumoured-to-be-de-0d5521d744d9",
+      "topic": "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027",
+      "detected_at": "2026-11-21T10:13:29.147665+00:00",
+      "analysed_at": "2026-12-02T12:40:35.888030+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/processors/amds-next-gen-zen-6-desktop-cpus-are-rumoured-to-be-delayed-may-be-pushed-back-to-second-half-of-2027/",
+          "title": "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027",
+          "evidence": "<article> <p>We got our first technical deep dive into AMD's next-generation <a href=\"https://www.pcgamer.com/hardware/processors/amds-zen-6-gaming-cpus-might-be-absolute-monsters-by-the-looks-of-the-server-chips-and-theres-a-3d-v-cache-variant-to-keep-an-eye-on/\">Zen 6 CPU architecture</a> last week, in the form of the company's new Venice range of server chips. Now there's a rumour that the consumer Ryzen chip launch may have been pushed back to the second half of 2027.</p><p>The new Ryzen offerings were originally thought to be launching in the first half, but Chiphell leaker Zhang Zhonghao says otherwise. In a post spotted by <a href=\"https://videocardz.com/newz/amd-zen-6-desktop-ryzen-cpus-reportedly-delayed-until-after-computex-2027\" target=\"_blank\">Videocardz</a>, Zhang Zhonghao claims that the desktop chips, codenamed Olympic Ridge, have been switched to TSMC's N2X manufacturing process, and as a result the \"timeline has been pushed back\" (via machine translation).</p><p>Zhang Zhonghao makes mention of Computex in their post, which <a href=\"https://wccftech.com/amd-zen-6-olympic-ridge-desktop-cpus-reportedly-slip-past-computex-2027-after-a-switch-to-tsmcs-performance-focuse"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027",
+        "secondary_keywords": [
+          "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027 date de sortie",
+          "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027 plateformes",
+          "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027 gameplay",
+          "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027 guide",
+          "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-pc-gamers-notice-nvidia-s-drivers-hammering-their-ssds--7e8f46aff196",
+      "topic": "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP",
+      "detected_at": "2026-11-21T10:13:29.147950+00:00",
+      "analysed_at": "2026-12-02T12:40:35.888081+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamers-notice-nvidias-drivers-hammering-their-ssds-with-tens-of-gb-hr-of-unnecessary-writes-revert-to-621-01-asap/",
+          "title": "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP",
+          "evidence": "<article> <p>Another day, another dodgy driver: Nvidia's latest driver package (621.24) is needlessly writing to users' SSDs, in some cases by 30 GB every hour. And if that sounds familiar, it's because an <a href=\"https://www.pcgamer.com/hardware/graphics-cards/amd-has-patched-its-ssd-eating-gpu-driver-bug-with-an-optional-adrenalin-update-for-rx-7000-series-graphics-cards-and-above/\" target=\"_blank\">issue with Radeon Adrenalin drivers</a> did a similar thing a week ago.</p><p>The issue appears to be fairly widespread going from reports on the <a href=\"https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/592907/continuous-writing-of-gigabytes-to-ssd-to-nvtopps-/#!%2Fpageconstruction\" target=\"_blank\">Nvidia GeForce forum</a>, <a href=\"https://www.dell.com/community/en/conversations/xps/excessive-nvidia-log-or-dump-nvlognvlgstg/6798edb55571a9437f10ad83\" target=\"_blank\">Dell forum</a>, <a href=\"https://superuser.com/questions/1876697/nvdisplay-container-exe-is-doing-many-disk-writes-about-100gb-day-why-and-is\" target=\"_blank\">Super User forum</a>, and many, many threads on <a href=\"https://www.reddit.com/r/pcgaming/comments/1xzfj2a/psa_nvidia_driver_62114_and_up_continuo"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP",
+        "secondary_keywords": [
+          "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP date de sortie",
+          "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP plateformes",
+          "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP gameplay",
+          "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP guide",
+          "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-modders-reckon-gta-6-will-be-playable-on-pc-within-a-we-94cb41a9caf7",
+      "topic": "Modders reckon GTA 6 will be playable on PC within a week",
+      "detected_at": "2026-11-21T10:13:29.148226+00:00",
+      "analysed_at": "2026-12-02T12:40:35.888106+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/modders-reckon-gta-6-will-be-playable-on-pc-within-a-week/",
+          "title": "Modders reckon GTA 6 will be playable on PC within a week",
+          "evidence": "<article> <p>You remember when The <a href=\"https://www.pcgamer.com/software/zelda-ocarina-of-time-remake-reportedly-running-at-60-fps-on-pc-just-hours-after-games-official-nintendo-switch-2-release/\" target=\"_blank\">Legend of Zelda: Ocarina of Time Remake</a> launched earlier this month on Nintendo Switch 2, and it was running on PC in hours? Well, modders are claiming essentially the same will be happening for Grand Theft Auto 6, a much bigger and more complicated game. </p><p>If you're wondering how these games are getting ported so quickly, it's a mixture of people dumping the game files for the public to access and, oftentimes, generative AI coding doing a lot of the grunt work of recompiling. </p><p>Just yesterday, Cyberleek (<a href=\"https://www.pcgamer.com/games/grand-theft-auto/who-is-cyberleek-what-we-know-about-the-gta-6-leaker/\" target=\"_blank\">the hacking team or person who leaked GTA 6 files earlier this year)</a> <a href=\"https://www.pcgamer.com/games/grand-theft-auto/cyberleek-drops-what-they-claim-is-a-near-complete-gta-6-xbox-build-online/\" target=\"_blank\">reportedly leaked the GTA 6 Xbox build</a>, giving modders access to the game's release files. That's one imp"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Modders reckon GTA 6 will be playable on PC within a week",
+        "secondary_keywords": [
+          "Modders reckon GTA 6 will be playable on PC within a week date de sortie",
+          "Modders reckon GTA 6 will be playable on PC within a week plateformes",
+          "Modders reckon GTA 6 will be playable on PC within a week gameplay",
+          "Modders reckon GTA 6 will be playable on PC within a week guide",
+          "Modders reckon GTA 6 will be playable on PC within a week avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Modders reckon GTA 6 will be playable on PC within a week"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-as-a-pc-gamer-of-course-the-first-thing-i-did-in-gta-6--f0fb088f8a08",
+      "topic": "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard",
+      "detected_at": "2026-11-21T10:13:29.148717+00:00",
+      "analysed_at": "2026-12-02T12:40:35.888137+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/as-a-pc-gamer-of-course-the-first-thing-i-did-in-gta-6-was-try-a-mouse-and-keyboard/",
+          "title": "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard",
+          "evidence": "<article> <p>I am nothing if not entirely predictable. I've waited 13 years to play a new Grand Theft Auto game and the first thing I do when I finally get around to booting <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a>—and definitely not spoofing my home address to access it early—is jam a mouse and keyboard into my Xbox Series X <em>just to see.</em></p><p>GTA 5, once it made its way to PC, was always a game I played both with a keyboard and mouse and with a controller plugged in. Keeb and rodent for shooting, especially in the first-person mode, and the controller for just getting about in the game world. It was a real best of both worlds kinda thing that the PC does so well.</p><p>It was the same with Red Dead Redemption 2, a game I completely avoided until it finally came to the PC. Keyboard and mouse for runnin' and gunnin' and a controller for horsin' around. Yeehaw.</p><div style=\"min-height: 250px;\"> <div class=\"kwizly-quiz kwizly-ePmVlW\"></div> </div> <script src=\"https://kwizly.com/embed/ePmVlW.js\" async=\"\"></script><p>So, I was hoping—hoping against hope, really—that I could just do the same with GTA 6. I was hoping that"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard",
+        "secondary_keywords": [
+          "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard date de sortie",
+          "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard plateformes",
+          "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard gameplay",
+          "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard guide",
+          "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-football-manager-27-review-back-on-form-but-not-without-746dd0948790",
+      "topic": "Football Manager 27 review: Back on form, but not without its wayward touches",
+      "detected_at": "2026-11-21T10:13:29.149251+00:00",
+      "analysed_at": "2026-12-02T12:40:35.888170+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/sports/football-manager-27-review/",
+          "title": "Football Manager 27 review: Back on form, but not without its wayward touches",
+          "evidence": "<article> <div class=\"fancy-box\"><div class=\"fancy_box-title\">Need to Know</div><div class=\"fancy_box_body\"><p class=\"fancy-box__body-text\"><strong>What is it?</strong> The latest in a long line of life-absorbing sports management sims.<br /><strong>Release date</strong> November 10, 2026<br /><strong>Expect to pay</strong> $60/£50<br /><strong>Developer</strong> Sports Interactive<br /><strong>Publisher</strong> Sega<br /><strong>Reviewed on</strong> Ryzen 7 9800X3D, Radeon RX 9070XT, 16GB RAM<br /><strong>Steam Deck</strong> TBA<br /><strong>Link</strong> <a data-analytics-id=\"inline-link\" href=\"https://www.footballmanager.com/\">Official site</a></p></div></div><p>It's difficult to convey to non-players how deeply Football Manager gets under your skin. It's the kind of game that becomes your mental screensaver, the fallback topic whenever your brain isn't explicitly required to think about something else. A Slack DM came in this morning and for a second I interpreted 'DM – [Name]' as Slack assigning my colleague the defensive midfielder position. <em>When did they add that feature?</em> I caught myself thinking for a second.</p><p>That in itself doesn't mean Football Manager 27 i"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Football Manager 27 review: Back on form, but not without its wayward touches",
+        "secondary_keywords": [
+          "Football Manager 27 review: Back on form, but not without its wayward touches date de sortie",
+          "Football Manager 27 review: Back on form, but not without its wayward touches plateformes",
+          "Football Manager 27 review: Back on form, but not without its wayward touches gameplay",
+          "Football Manager 27 review: Back on form, but not without its wayward touches guide",
+          "Football Manager 27 review: Back on form, but not without its wayward touches avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Football Manager 27 review: Back on form, but not without its wayward touches"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-should-you-proceed-or-postpone-when-you-meet-abe-in-the-8ad5255cf197",
+      "topic": "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6?",
+      "detected_at": "2026-11-21T20:40:01.719856+00:00",
+      "analysed_at": "2026-12-02T12:40:35.888195+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/",
+          "title": "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6?",
+          "evidence": "<article> <p>Deciding whether to proceed or postpone the Protective Custody <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/\">story mission</a> is a big choice you'll need to make in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\">GTA 6</a>. The mission appears on your map as \"Meet Abe\" in Chapter 5, once you've completed the mission Operation Savage Glory. </p><p>Once you get to Abe's office, Jason will warn Lucia that everything will change after this mission. Lucia will hesitate at the door as you make your choice to \"Proceed\" or \"Postpone.\"</p><p>This is a pretty big decision, because Protective Custody kicks off the final mission of the game which takes about an hour to play. And even though it's a binary choice between \"Proceed\" (which starts the mission) and \"Postpone\" (which delays the mission)\" there's actually <strong>a third possible outcome</strong> based on <strong>when</strong> you make the choice.</p><h2 id=\"proceed-or-postpone\">Proceed or Postpone</h2><ul><li><strong>Proceed</strong>:<strong> </strong>Jason and Lucia will enter Abe's office and the final mission of the game will begin.</li></ul><p>It's a long mission "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6?",
+        "secondary_keywords": [
+          "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6? date de sortie",
+          "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6? plateformes",
+          "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6? gameplay",
+          "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6? guide",
+          "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6? avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6?"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-skyrim-lead-chats-about-the-fallout-diehards-who-hated--a72f169a6305",
+      "topic": "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did'",
+      "detected_at": "2026-11-21T20:40:01.720149+00:00",
+      "analysed_at": "2026-12-02T12:40:35.888222+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/fallout/skyrim-lead-chats-about-the-fallout-diehards-who-hated-that-bethesda-got-the-series-we-had-to-prove-them-wrong-and-fortunately-we-did/",
+          "title": "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did'",
+          "evidence": "<article> <p>When Bethesda got its hands on the Fallout licence way back in 2004, the naysayers were many and vocal. In fairness, the naysayers are still many and vocal, but they were back then too, and it turns out Bethesda saw at least a few of their posts. In a chat with <a href=\"https://www.youtube.com/watch?v=10mvuCMbc9Y\" target=\"_blank\">The Examined Game</a>, Skyrim lead Bruce Nesmith reflected on the reaction some Fallout old-heads had to Bethesda's acquisition of the series.</p><p>\"There was huge pushback when Bethesda got the Fallout licence to do Fallout 3. There was a lot of people who were Obsidian fans, who were like 'Bethesda's gonna screw it up, they're just gonna make it Skyrim, we want Fallout the way we remember Fallout', and there was a strong, vocal community that just hated that we were gonna make that game\".</p><p>For clarity's sake, the angry fans at the time were likely Black Isle and Interplay fans rather than Obsidian fans—the latter studio hadn't ever made a Fallout game in 2004 (though it had Fallout alumni on staff), and they were prophesying (after 2006) that Bethesda's take on Fallout would be like Oblivion, not Skyrim, since the latter released in 20"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did'",
+        "secondary_keywords": [
+          "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did' date de sortie",
+          "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did' plateformes",
+          "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did' gameplay",
+          "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did' guide",
+          "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did'"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

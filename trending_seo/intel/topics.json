@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "updated_at": "2026-12-02T12:40:35.388885+00:00",
+  "updated_at": "2026-12-03T16:53:16.891695+00:00",
   "evergreen_checked_games": [
     "agent a casse tête d espions",
     "bad cheese",
@@ -66,294 +66,6 @@
     "warhammer 40 000 space marine 2"
   ],
   "topics": [
-    {
-      "id": "rss-how-to-fix-the-railing-in-gta-6-e8b60c547acb",
-      "topic": "How to fix the railing in GTA 6",
-      "detected_at": "2026-11-21T10:13:29.147476+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fix-railing-house-repairs/",
-          "title": "How to fix the railing in GTA 6",
-          "evidence": "<article> <iframe src=\"https://content.jwplatform.com/players/ygnEfb4a.html\" id=\"ygnEfb4a\" title=\"GTA 6 - Fix Railing\" width=\"1920\" height=\"1080\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>One of the last tasks in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide\">GTA 6</a>'s home repair mission for Jason is to fix the railing. These tasks are important if you want Lucia to have a positive welcome when she gets out of jail, so they're well worth doing if you plan to foster a <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia\" target=\"_blank\">romance</a> between the two criminal lovers.</p><p>You have to fix the rooftiles, put up the panels in Jason's bedroom and paint them, repair the stairs up to the decking at the front, and finally, fix the railing. This one is slightly less obvious, but you just need to:</p><ol start=\"1\"><li>Open the sliding door and head out onto Jason's back decking.</li><li>Go down the stairs into the area with the BBQ and workout equipment.</li><li>You'll spot the paintbrush interact icon on the gap in the railings just between where the ladder and weights are.</li></ol><p>You can also ju"
-        }
-      ],
-      "keywords": [
-        "How to fix the railing in GTA 6",
-        "How to fix the railing in GTA 6 date de sortie",
-        "How to fix the railing in GTA 6 plateformes",
-        "How to fix the railing in GTA 6 gameplay",
-        "How to fix the railing in GTA 6 guide",
-        "How to fix the railing in GTA 6 avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-amd-s-next-gen-zen-6-desktop-cpus-are-rumoured-to-be-de-0d5521d744d9",
-      "topic": "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027",
-      "detected_at": "2026-11-21T10:13:29.147665+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/hardware/processors/amds-next-gen-zen-6-desktop-cpus-are-rumoured-to-be-delayed-may-be-pushed-back-to-second-half-of-2027/",
-          "title": "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027",
-          "evidence": "<article> <p>We got our first technical deep dive into AMD's next-generation <a href=\"https://www.pcgamer.com/hardware/processors/amds-zen-6-gaming-cpus-might-be-absolute-monsters-by-the-looks-of-the-server-chips-and-theres-a-3d-v-cache-variant-to-keep-an-eye-on/\">Zen 6 CPU architecture</a> last week, in the form of the company's new Venice range of server chips. Now there's a rumour that the consumer Ryzen chip launch may have been pushed back to the second half of 2027.</p><p>The new Ryzen offerings were originally thought to be launching in the first half, but Chiphell leaker Zhang Zhonghao says otherwise. In a post spotted by <a href=\"https://videocardz.com/newz/amd-zen-6-desktop-ryzen-cpus-reportedly-delayed-until-after-computex-2027\" target=\"_blank\">Videocardz</a>, Zhang Zhonghao claims that the desktop chips, codenamed Olympic Ridge, have been switched to TSMC's N2X manufacturing process, and as a result the \"timeline has been pushed back\" (via machine translation).</p><p>Zhang Zhonghao makes mention of Computex in their post, which <a href=\"https://wccftech.com/amd-zen-6-olympic-ridge-desktop-cpus-reportedly-slip-past-computex-2027-after-a-switch-to-tsmcs-performance-focuse"
-        }
-      ],
-      "keywords": [
-        "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027",
-        "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027 date de sortie",
-        "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027 plateformes",
-        "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027 gameplay",
-        "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027 guide",
-        "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027 avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-pc-gamers-notice-nvidia-s-drivers-hammering-their-ssds--7e8f46aff196",
-      "topic": "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP",
-      "detected_at": "2026-11-21T10:13:29.147950+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamers-notice-nvidias-drivers-hammering-their-ssds-with-tens-of-gb-hr-of-unnecessary-writes-revert-to-621-01-asap/",
-          "title": "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP",
-          "evidence": "<article> <p>Another day, another dodgy driver: Nvidia's latest driver package (621.24) is needlessly writing to users' SSDs, in some cases by 30 GB every hour. And if that sounds familiar, it's because an <a href=\"https://www.pcgamer.com/hardware/graphics-cards/amd-has-patched-its-ssd-eating-gpu-driver-bug-with-an-optional-adrenalin-update-for-rx-7000-series-graphics-cards-and-above/\" target=\"_blank\">issue with Radeon Adrenalin drivers</a> did a similar thing a week ago.</p><p>The issue appears to be fairly widespread going from reports on the <a href=\"https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/592907/continuous-writing-of-gigabytes-to-ssd-to-nvtopps-/#!%2Fpageconstruction\" target=\"_blank\">Nvidia GeForce forum</a>, <a href=\"https://www.dell.com/community/en/conversations/xps/excessive-nvidia-log-or-dump-nvlognvlgstg/6798edb55571a9437f10ad83\" target=\"_blank\">Dell forum</a>, <a href=\"https://superuser.com/questions/1876697/nvdisplay-container-exe-is-doing-many-disk-writes-about-100gb-day-why-and-is\" target=\"_blank\">Super User forum</a>, and many, many threads on <a href=\"https://www.reddit.com/r/pcgaming/comments/1xzfj2a/psa_nvidia_driver_62114_and_up_continuo"
-        }
-      ],
-      "keywords": [
-        "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP",
-        "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP date de sortie",
-        "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP plateformes",
-        "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP gameplay",
-        "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP guide",
-        "PC gamers notice Nvidia's drivers hammering their SSDs with tens of GB/hr of unnecessary writes – revert to 621.01 ASAP avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-modders-reckon-gta-6-will-be-playable-on-pc-within-a-we-94cb41a9caf7",
-      "topic": "Modders reckon GTA 6 will be playable on PC within a week",
-      "detected_at": "2026-11-21T10:13:29.148226+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/modders-reckon-gta-6-will-be-playable-on-pc-within-a-week/",
-          "title": "Modders reckon GTA 6 will be playable on PC within a week",
-          "evidence": "<article> <p>You remember when The <a href=\"https://www.pcgamer.com/software/zelda-ocarina-of-time-remake-reportedly-running-at-60-fps-on-pc-just-hours-after-games-official-nintendo-switch-2-release/\" target=\"_blank\">Legend of Zelda: Ocarina of Time Remake</a> launched earlier this month on Nintendo Switch 2, and it was running on PC in hours? Well, modders are claiming essentially the same will be happening for Grand Theft Auto 6, a much bigger and more complicated game. </p><p>If you're wondering how these games are getting ported so quickly, it's a mixture of people dumping the game files for the public to access and, oftentimes, generative AI coding doing a lot of the grunt work of recompiling. </p><p>Just yesterday, Cyberleek (<a href=\"https://www.pcgamer.com/games/grand-theft-auto/who-is-cyberleek-what-we-know-about-the-gta-6-leaker/\" target=\"_blank\">the hacking team or person who leaked GTA 6 files earlier this year)</a> <a href=\"https://www.pcgamer.com/games/grand-theft-auto/cyberleek-drops-what-they-claim-is-a-near-complete-gta-6-xbox-build-online/\" target=\"_blank\">reportedly leaked the GTA 6 Xbox build</a>, giving modders access to the game's release files. That's one imp"
-        }
-      ],
-      "keywords": [
-        "Modders reckon GTA 6 will be playable on PC within a week",
-        "Modders reckon GTA 6 will be playable on PC within a week date de sortie",
-        "Modders reckon GTA 6 will be playable on PC within a week plateformes",
-        "Modders reckon GTA 6 will be playable on PC within a week gameplay",
-        "Modders reckon GTA 6 will be playable on PC within a week guide",
-        "Modders reckon GTA 6 will be playable on PC within a week avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-as-a-pc-gamer-of-course-the-first-thing-i-did-in-gta-6--f0fb088f8a08",
-      "topic": "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard",
-      "detected_at": "2026-11-21T10:13:29.148717+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/hardware/as-a-pc-gamer-of-course-the-first-thing-i-did-in-gta-6-was-try-a-mouse-and-keyboard/",
-          "title": "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard",
-          "evidence": "<article> <p>I am nothing if not entirely predictable. I've waited 13 years to play a new Grand Theft Auto game and the first thing I do when I finally get around to booting <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a>—and definitely not spoofing my home address to access it early—is jam a mouse and keyboard into my Xbox Series X <em>just to see.</em></p><p>GTA 5, once it made its way to PC, was always a game I played both with a keyboard and mouse and with a controller plugged in. Keeb and rodent for shooting, especially in the first-person mode, and the controller for just getting about in the game world. It was a real best of both worlds kinda thing that the PC does so well.</p><p>It was the same with Red Dead Redemption 2, a game I completely avoided until it finally came to the PC. Keyboard and mouse for runnin' and gunnin' and a controller for horsin' around. Yeehaw.</p><div style=\"min-height: 250px;\"> <div class=\"kwizly-quiz kwizly-ePmVlW\"></div> </div> <script src=\"https://kwizly.com/embed/ePmVlW.js\" async=\"\"></script><p>So, I was hoping—hoping against hope, really—that I could just do the same with GTA 6. I was hoping that"
-        }
-      ],
-      "keywords": [
-        "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard",
-        "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard date de sortie",
-        "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard plateformes",
-        "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard gameplay",
-        "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard guide",
-        "As a PC gamer, of course the first thing I did in GTA 6 was try a mouse and keyboard avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-football-manager-27-review-back-on-form-but-not-without-746dd0948790",
-      "topic": "Football Manager 27 review: Back on form, but not without its wayward touches",
-      "detected_at": "2026-11-21T10:13:29.149251+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/games/sports/football-manager-27-review/",
-          "title": "Football Manager 27 review: Back on form, but not without its wayward touches",
-          "evidence": "<article> <div class=\"fancy-box\"><div class=\"fancy_box-title\">Need to Know</div><div class=\"fancy_box_body\"><p class=\"fancy-box__body-text\"><strong>What is it?</strong> The latest in a long line of life-absorbing sports management sims.<br /><strong>Release date</strong> November 10, 2026<br /><strong>Expect to pay</strong> $60/£50<br /><strong>Developer</strong> Sports Interactive<br /><strong>Publisher</strong> Sega<br /><strong>Reviewed on</strong> Ryzen 7 9800X3D, Radeon RX 9070XT, 16GB RAM<br /><strong>Steam Deck</strong> TBA<br /><strong>Link</strong> <a data-analytics-id=\"inline-link\" href=\"https://www.footballmanager.com/\">Official site</a></p></div></div><p>It's difficult to convey to non-players how deeply Football Manager gets under your skin. It's the kind of game that becomes your mental screensaver, the fallback topic whenever your brain isn't explicitly required to think about something else. A Slack DM came in this morning and for a second I interpreted 'DM – [Name]' as Slack assigning my colleague the defensive midfielder position. <em>When did they add that feature?</em> I caught myself thinking for a second.</p><p>That in itself doesn't mean Football Manager 27 i"
-        }
-      ],
-      "keywords": [
-        "Football Manager 27 review: Back on form, but not without its wayward touches",
-        "Football Manager 27 review: Back on form, but not without its wayward touches date de sortie",
-        "Football Manager 27 review: Back on form, but not without its wayward touches plateformes",
-        "Football Manager 27 review: Back on form, but not without its wayward touches gameplay",
-        "Football Manager 27 review: Back on form, but not without its wayward touches guide",
-        "Football Manager 27 review: Back on form, but not without its wayward touches avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-should-you-proceed-or-postpone-when-you-meet-abe-in-the-8ad5255cf197",
-      "topic": "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6?",
-      "detected_at": "2026-11-21T20:40:01.719856+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/",
-          "title": "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6?",
-          "evidence": "<article> <p>Deciding whether to proceed or postpone the Protective Custody <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/\">story mission</a> is a big choice you'll need to make in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\">GTA 6</a>. The mission appears on your map as \"Meet Abe\" in Chapter 5, once you've completed the mission Operation Savage Glory. </p><p>Once you get to Abe's office, Jason will warn Lucia that everything will change after this mission. Lucia will hesitate at the door as you make your choice to \"Proceed\" or \"Postpone.\"</p><p>This is a pretty big decision, because Protective Custody kicks off the final mission of the game which takes about an hour to play. And even though it's a binary choice between \"Proceed\" (which starts the mission) and \"Postpone\" (which delays the mission)\" there's actually <strong>a third possible outcome</strong> based on <strong>when</strong> you make the choice.</p><h2 id=\"proceed-or-postpone\">Proceed or Postpone</h2><ul><li><strong>Proceed</strong>:<strong> </strong>Jason and Lucia will enter Abe's office and the final mission of the game will begin.</li></ul><p>It's a long mission "
-        }
-      ],
-      "keywords": [
-        "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6?",
-        "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6? date de sortie",
-        "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6? plateformes",
-        "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6? gameplay",
-        "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6? guide",
-        "Should you proceed or postpone when you meet Abe in the Protective Custody mission in GTA 6? avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-skyrim-lead-chats-about-the-fallout-diehards-who-hated--a72f169a6305",
-      "topic": "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did'",
-      "detected_at": "2026-11-21T20:40:01.720149+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/games/fallout/skyrim-lead-chats-about-the-fallout-diehards-who-hated-that-bethesda-got-the-series-we-had-to-prove-them-wrong-and-fortunately-we-did/",
-          "title": "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did'",
-          "evidence": "<article> <p>When Bethesda got its hands on the Fallout licence way back in 2004, the naysayers were many and vocal. In fairness, the naysayers are still many and vocal, but they were back then too, and it turns out Bethesda saw at least a few of their posts. In a chat with <a href=\"https://www.youtube.com/watch?v=10mvuCMbc9Y\" target=\"_blank\">The Examined Game</a>, Skyrim lead Bruce Nesmith reflected on the reaction some Fallout old-heads had to Bethesda's acquisition of the series.</p><p>\"There was huge pushback when Bethesda got the Fallout licence to do Fallout 3. There was a lot of people who were Obsidian fans, who were like 'Bethesda's gonna screw it up, they're just gonna make it Skyrim, we want Fallout the way we remember Fallout', and there was a strong, vocal community that just hated that we were gonna make that game\".</p><p>For clarity's sake, the angry fans at the time were likely Black Isle and Interplay fans rather than Obsidian fans—the latter studio hadn't ever made a Fallout game in 2004 (though it had Fallout alumni on staff), and they were prophesying (after 2006) that Bethesda's take on Fallout would be like Oblivion, not Skyrim, since the latter released in 20"
-        }
-      ],
-      "keywords": [
-        "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did'",
-        "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did' date de sortie",
-        "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did' plateformes",
-        "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did' gameplay",
-        "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did' guide",
-        "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did' avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-how-to-steal-the-bf-bandito-in-gta-6-2b20e765aa6e",
-      "topic": "How to steal the BF Bandito in GTA 6",
-      "detected_at": "2026-11-21T20:40:01.720336+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bf-bandito-location/",
-          "title": "How to steal the BF Bandito in GTA 6",
-          "evidence": "<article> <iframe src=\"https://content.jwplatform.com/players/SGiZI1ku.html\" id=\"SGiZI1ku\" title=\"GTA 6 - BF Bandito\" width=\"1920\" height=\"1080\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>The BF Bandito is one of the many cars in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a> that Moses asks you to steal and bring to him for cold, hard cash. This one has a search area out in Buskin Swamp, but when you arrive it's not immediately clear where or how to steal the car.</p><p>The owner of this white offroad racer will drive around the map marked search area in a circle, as shown in the clip above. To get him to stop, simply park your car blocking the track and stand next to it. When he reaches you, he'll slow down and call out, at which point you should press L2 to focus on him and use the \"Mislead\" dialogue option to ask for help.</p><p>In my version, Lucia was wearing a ski-mask and had a baseball bat, which quickly convinced them all to run away (after a few swings), but either way, once he stops it's easy to steal the car. The baseball bat probably wasn't necessary, but hey, it's still non-lethal.</p><p>As you exi"
-        }
-      ],
-      "keywords": [
-        "How to steal the BF Bandito in GTA 6",
-        "How to steal the BF Bandito in GTA 6 date de sortie",
-        "How to steal the BF Bandito in GTA 6 plateformes",
-        "How to steal the BF Bandito in GTA 6 gameplay",
-        "How to steal the BF Bandito in GTA 6 guide",
-        "How to steal the BF Bandito in GTA 6 avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-fake-figures-seized-from-dishonest-dealer-in-shanghai-s-c6f0720f10fb",
-      "topic": "Fake figures seized from dishonest dealer in Shanghai sting spurred by tacky Tifa tchotchke",
-      "detected_at": "2026-11-21T20:40:01.720532+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/games/final-fantasy/fake-figures-seized-from-dishonest-dealer-in-shanghai-sting-spurred-by-tacky-tifa-tchotchke/",
-          "title": "Fake figures seized from dishonest dealer in Shanghai sting spurred by tacky Tifa tchotchke",
-          "evidence": "<article> <p>As reported by <a href=\"https://www.shobserver.com/staticsg/res/html/web/newsDetail.html?id=1212590\" target=\"_blank\">The Shanghai Observer</a> and <a href=\"https://automaton-media.com/en/news/final-fantasy-vii-tifa-lockhart-bootleg-figures-lead-to-13-arrests-in-crackdown-on-counterfeit-operation/\" target=\"_blank\">Automaton</a>, authorities in Shanghai have arrested 13 people and seized an untold number of unauthorized model kits and figures based on pop culture properties like Final Fantasy. The cops were reportedly put on the trail by a suspect Tifa Lockheart figurine.</p><p>Police in Fengxian, a district of Shanghai, began receiving complaints in June. The Shanghai Observer showed pictures comparing a <a href=\"https://na.store.square-enix-games.com/final-fantasy-vii-remake-play-arts-kai-action-figure-tifa-lockhart-dress-ver_?srsltid=AYCX9vIlrwGo1JsO7rllOpDCWdqNiYN5p3ksHMlZHgSJeRrqLKg-svfe\" target=\"_blank\">Play Arts Kai</a> (Square Enix's premium figure line) Tifa with a seemingly less articulated counterpart in the same outfit. Reading through machine translation, it sounds like customers in the area bought these figures online expecting the genuine article.</p><p>Th"
-        }
-      ],
-      "keywords": [
-        "Fake figures seized from dishonest dealer in Shanghai sting spurred by tacky Tifa tchotchke",
-        "Fake figures seized from dishonest dealer in Shanghai sting spurred by tacky Tifa tchotchke date de sortie",
-        "Fake figures seized from dishonest dealer in Shanghai sting spurred by tacky Tifa tchotchke plateformes",
-        "Fake figures seized from dishonest dealer in Shanghai sting spurred by tacky Tifa tchotchke gameplay",
-        "Fake figures seized from dishonest dealer in Shanghai sting spurred by tacky Tifa tchotchke guide",
-        "Fake figures seized from dishonest dealer in Shanghai sting spurred by tacky Tifa tchotchke avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-world-of-warcraft-forever-has-turned-me-into-a-big-frie-4b9910a54db3",
-      "topic": "World of Warcraft: Forever has turned me into a big, friendly golden retriever that says hello to everybody",
-      "detected_at": "2026-11-21T20:40:01.720887+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-has-turned-me-into-a-big-friendly-golden-retriever-that-says-hello-to-everybody/",
-          "title": "World of Warcraft: Forever has turned me into a big, friendly golden retriever that says hello to everybody",
-          "evidence": "<article> <div class=\"fancy-box\"><div class=\"fancy_box-title\">Terminally Online</div><div class=\"fancy_box_body\"><figure class=\"van-image-figure \" ><div class='image-full-width-wrapper'><div class='image-widthsetter' ><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"PgGhmt5pTtxusaQQX3dHPF\" name=\"logo_terminally\" caption=\"\" alt=\"The Terminally Online logo.\" src=\"https://cdn.mos.cms.futurecdn.net/PgGhmt5pTtxusaQQX3dHPF-1920-80.png\" mos=\"\" link=\"\" align=\"\" fullscreen=\"\" width=\"\" height=\"\" attribution=\"\" endorsement=\"\" class=\"pinterest-pin-exclude\" /></p></div></div><figcaption itemprop=\"caption description\" class=\"\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Future)</span></figcaption></figure><p class=\"fancy-box__body-text\">This is <a data-analytics-id=\"inline-link\" href=\"https://www.pcgamer.com/tag/terminally-online/\" target=\"_blank\">Terminally Online</a>:<strong> </strong>PC Gamer's very own MMO column. Every other week, I'll be sharing my thoughts on the genre, interviewing fellow MMO-heads like me, taking a deep-dive into mechanics we've all taken for granted, and, occasionally, bringing in guest writers to talk about their MMO of choice.</p"
-        }
-      ],
-      "keywords": [
-        "World of Warcraft: Forever has turned me into a big, friendly golden retriever that says hello to everybody",
-        "World of Warcraft: Forever has turned me into a big, friendly golden retriever that says hello to everybody date de sortie",
-        "World of Warcraft: Forever has turned me into a big, friendly golden retriever that says hello to everybody plateformes",
-        "World of Warcraft: Forever has turned me into a big, friendly golden retriever that says hello to everybody gameplay",
-        "World of Warcraft: Forever has turned me into a big, friendly golden retriever that says hello to everybody guide",
-        "World of Warcraft: Forever has turned me into a big, friendly golden retriever that says hello to everybody avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
-    {
-      "id": "rss-gta-6-la-cascara-motel-safe-code-98a12ec440bc",
-      "topic": "GTA 6 La Cascara Motel safe code",
-      "detected_at": "2026-11-21T20:40:01.721085+00:00",
-      "region": "FR",
-      "sources": [
-        {
-          "type": "publisher",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-la-cascara-motel-safe-code/",
-          "title": "GTA 6 La Cascara Motel safe code",
-          "evidence": "<article> <p>You'll need the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a> La Cascara <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/\" target=\"_blank\">safe code</a> if you decide to rob this tempting-looking ruined motel in Port Gellhorn. This is probably the most lucrative robbery in the town with an LMG, grenade launcher, and a unique weapon, plus a unique vehicle and a <em>whole </em>lot of drugs.</p><p>Thankfully, though, the safe code, which is 6969 (nice) is fixed for this robbery. As with the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-brooks-boatworks-safe-code/\" target=\"_blank\">Brooks Boatworks safe code</a> and the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code-location/\" target=\"_blank\">Bowling Alley safe code</a>, you can actually find all three of these on a board in the Brooks Boatworks robbery in northwest Port Gellhorn. To find it:</p><ol start=\"1\"><li>Go to the east side of the compound.</li><li>Go up the set of stairs into the grey building.</li><li>Look at the map on the wall next to the whiteboard.</li></ol><p>Make sur"
-        }
-      ],
-      "keywords": [
-        "GTA 6 La Cascara Motel safe code",
-        "GTA 6 La Cascara Motel safe code date de sortie",
-        "GTA 6 La Cascara Motel safe code plateformes",
-        "GTA 6 La Cascara Motel safe code gameplay",
-        "GTA 6 La Cascara Motel safe code guide",
-        "GTA 6 La Cascara Motel safe code avis"
-      ],
-      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
-      "status": "new"
-    },
     {
       "id": "rss-how-to-find-the-avery-pawn-shop-safe-code-in-gta-6-fe36ef309c05",
       "topic": "How to find the Avery Pawn Shop safe code in GTA 6",
@@ -6058,6 +5770,294 @@
         "Michael Caine was Christopher Nolan's \"lucky charm\" who suggested he finally make a film without him gameplay",
         "Michael Caine was Christopher Nolan's \"lucky charm\" who suggested he finally make a film without him guide",
         "Michael Caine was Christopher Nolan's \"lucky charm\" who suggested he finally make a film without him avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-gog-wants-photos-of-your-big-box-pc-games-daedcbebae94",
+      "topic": "GOG wants photos of your big box PC games",
+      "detected_at": "2026-12-03T16:53:16.886043+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/software/platforms/gog-wants-photos-of-your-big-box-pc-games/",
+          "title": "GOG wants photos of your big box PC games",
+          "evidence": "<article> <p>It was just a month ago that the old-game retailers and preservationists at GOG were saying how neat it'd be to <a href=\"https://www.pcgamer.com/games/gog-wants-to-bring-back-physical-games-but-its-a-very-very-complicated-thing/\">bring back PC games</a> in their most perfect, hallowed form: the big boxes you used to get in the '90s. Now, the storefront is once again here to remind us how cool it was when Thief came in a big trapezoid.</p><p>GOG has launched <a href=\"https://www.gog.com/drops/boxes-of-the-world\" target=\"_blank\">Boxes Of The World</a>, a three-week project to get users of the site (or anyone willing to make an account, I suppose) to snap some photos of the game boxes they still have taking up space in a closet somewhere—or displayed proudly on a shelf—and send them in. GOG will then pin the photos they receive to a big ol' world map for the old and nostalgic, like you and me, to peruse at their leisure.</p><p>It's not a forever thing; GOG will stop taking submissions on the 24th of December 2026, or three weeks from now. If you want to immortalise your game box on GOG's map, you've got until then. There's already a pretty strong showing—the map only open"
+        }
+      ],
+      "keywords": [
+        "GOG wants photos of your big box PC games",
+        "GOG wants photos of your big box PC games date de sortie",
+        "GOG wants photos of your big box PC games plateformes",
+        "GOG wants photos of your big box PC games gameplay",
+        "GOG wants photos of your big box PC games guide",
+        "GOG wants photos of your big box PC games avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-live-jensen-huang-is-under-question-at-us-congress-righ-a9945409a967",
+      "topic": "Live: Jensen Huang is under question at US Congress right now",
+      "detected_at": "2026-12-03T16:53:16.887436+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/",
+          "title": "Live: Jensen Huang is under question at US Congress right now",
+          "evidence": "<article> <div class=\"live-content\"><p>Jensen Huang is the only witness before the US Senate Committee on Banking, Housing, and Urban Affairs today, in a full committee hearing titled: <strong>Protecting America’s AI Advantage: Oversight of U.S. Export Controls</strong>. This public hearing is being <a href=\"https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\" target=\"_blank\"><strong>broadcast live</strong></a> at <em>7am PT / 10am EST / 3 PM GMT</em>, and we'll be following along to see what comes out of this latest set of interviews.</p><p>The public hearing follows on from a behind-closed-doors interview on Tuesday December 1, where Huang appeared before the Select Committees on China and Foreign Affairs. It is also happening after Nvidia general counsel, Tim Teter, appeared for his own closed-door Congressional interview, after which the head of the House Foreign Affairs Committee stated there were \"absolutely\" contradictory statements between Huang and Teter.</p><p>The chairman of the Select Committee on China, John Moolenaar, also noted that Huang was <a href=\"https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-ver"
+        }
+      ],
+      "keywords": [
+        "Live: Jensen Huang is under question at US Congress right now",
+        "Live: Jensen Huang is under question at US Congress right now date de sortie",
+        "Live: Jensen Huang is under question at US Congress right now plateformes",
+        "Live: Jensen Huang is under question at US Congress right now gameplay",
+        "Live: Jensen Huang is under question at US Congress right now guide",
+        "Live: Jensen Huang is under question at US Congress right now avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-gta-6-is-just-as-controversial-as-it-s-always-been-but--ad0717b893d6",
+      "topic": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
+      "detected_at": "2026-12-03T16:53:16.887760+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
+          "title": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
+          "evidence": "<article> <p>It's rather telling that a good deal of <a href=\"https://www.pcgamer.com/uk/grand-theft-auto-6/\">Grand Theft Auto 6</a> players are upset about the fact that you need to put a shred of effort into maintaining a relationship between the two protagonists in a crime story based on Bonnie and Clyde. </p><p>It isn't even that hard. I've spent most of my time crawling around swamps looking for critters, and I've got the highest relationship score you can get. Seriously, just give your partner a smoothie or something; they absolutely love it. But there are some very vocal players who still think that maintaining a shell of a healthy relationship is too much work. They want to rewind the clock to Trevor and Michael's shenanigans back in GTA 5, but unlike them, Rockstar isn't stuck in the past. </p><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"Kwv64ampTr6jcqMUaQVBJF\" name=\"Jason_and_Lucia_15.0m-_zb~mcy2zr\" alt=\"Grand Theft Auto 6 launch gallery: Jason and Lucia rob a bank while covering "
+        }
+      ],
+      "keywords": [
+        "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
+        "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do' date de sortie",
+        "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do' plateformes",
+        "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do' gameplay",
+        "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do' guide",
+        "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do' avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-the-rtx-5070-is-the-most-popular-graphics-card-right-no-aee021d8664b",
+      "topic": "The RTX 5070 is the most popular graphics card right now, for really reals this time",
+      "detected_at": "2026-12-03T16:53:16.888008+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time/",
+          "title": "The RTX 5070 is the most popular graphics card right now, for really reals this time",
+          "evidence": "<article> <p>The new <a href=\"https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam\" target=\"_blank\">Steam Hardware Survey</a> results are out for November and they make for some interesting reading in GPU land. Primarily for the fact that the <a href=\"https://www.pcgamer.com/hardware/graphics-cards/nvidia-rtx-5070-founders-edition-review/\" target=\"_blank\">Nvidia RTX 5070</a> is now taking pride of place as the most popular graphics card on Steam.</p><p>Which, honestly, feels a little odd because that is an expensive ol' GPU and for the past few years that top honour has been split between either the RTX 3060 or the RTX 4060. Those are two (very similar) affordable graphics cards, and it's no surprise that both could be sat at the top of Valve's charts given they will have been picked up by a whole bunch of PC gamers. The RTX 5070, however, now retails <a href=\"https://www.newegg.com/asus-prime-rtx5070-o12g-geforce-rtx-5070-12gb-graphics-card-triple-fans/p/N82E16814126760\" target=\"_blank\">for $950 at its cheapest</a> and wasn't a particularly well received card at launch.</p><p>All that being said, when you look at the percentages, such is the vari"
+        }
+      ],
+      "keywords": [
+        "The RTX 5070 is the most popular graphics card right now, for really reals this time",
+        "The RTX 5070 is the most popular graphics card right now, for really reals this time date de sortie",
+        "The RTX 5070 is the most popular graphics card right now, for really reals this time plateformes",
+        "The RTX 5070 is the most popular graphics card right now, for really reals this time gameplay",
+        "The RTX 5070 is the most popular graphics card right now, for really reals this time guide",
+        "The RTX 5070 is the most popular graphics card right now, for really reals this time avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-how-to-steal-the-piccia-furia-in-gta-6-d7f8f26d526e",
+      "topic": "How to steal the Piccia Furia in GTA 6",
+      "detected_at": "2026-12-03T16:53:16.888185+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-piccia-furia-location/",
+          "title": "How to steal the Piccia Furia in GTA 6",
+          "evidence": "<article> <iframe src=\"https://content.jwplatform.com/players/rkhpbXki.html\" id=\"rkhpbXki\" title=\"GTA 6 - Piccia Furia\" width=\"1920\" height=\"1080\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>The Piccia Furia in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\">GTA 6</a> is one of the cars you have to collect for Randy's giant list, and though it isn't quite as involved as Andrew Node's Truffade Thrax, you'll still have to track it down.</p><p>The best place to find a Piccia Furia (similar to the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/\">Grotti Itali RSX</a>) is at NINE1NINE, the club next door to The Vault in Downtown Vice City. As in the video, I found mine just to the right of the club's entrance in the row of cars parked there. Simply clone the key and make off with it.</p><p>If one doesn't spawn there, or you're willing to wait, you'll randomly encounter one in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/\">Chapter 4</a> at the main story's Y Hotel. When exiting the front entrance (which you'll do frequently), you'll see a Piccia Furia covered in a bunch of Japa"
+        }
+      ],
+      "keywords": [
+        "How to steal the Piccia Furia in GTA 6",
+        "How to steal the Piccia Furia in GTA 6 date de sortie",
+        "How to steal the Piccia Furia in GTA 6 plateformes",
+        "How to steal the Piccia Furia in GTA 6 gameplay",
+        "How to steal the Piccia Furia in GTA 6 guide",
+        "How to steal the Piccia Furia in GTA 6 avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-pc-gamer-magazine-s-new-issue-is-on-sale-now-runescape--251b5285637f",
+      "topic": "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar",
+      "detected_at": "2026-12-03T16:53:16.888665+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/pc-gamer-magazines-new-issue-is-on-sale-now-runescape-coming-with-a-huge-a1-poster-and-a-glossy-2027-calendar/",
+          "title": "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar",
+          "evidence": "<article> <p>This month, PC Gamer celebrates the landmark 25th anniversary of RuneScape, the long-running fantasy MMO with one of gaming's most passionate fan bases. And, with unprecedented behind-the-scenes access to RuneScape's key developers, this is a fantastic celebration of RuneScape's past, present, and exciting future. This issue also comes with a huge A1-size RuneScape poster, too.</p><div class=\"product star-deal\"><a data-dimension112=\"807dc38e-eef5-11f1-8ad4-21677a2c43f6\" data-action=\"Star Deal Block\" data-label=\"PC Gamer magazine\" data-dimension48=\"PC Gamer magazine\" data-dimension25=\"$4.99\" href=\"https://www.magazinesdirect.com/pcg-brandsite\" target=\"_blank\" rel=\"nofollow\"><figure class=\"van-image-figure \" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1903px;\"><p class=\"vanilla-image-block\" style=\"padding-top:131.37%;\"><img id=\"hUSnHPkahJsAAq7gvWgdu9\" name=\"RuneScape issue of PC Gamer magazine\" caption=\"\" alt=\"\" src=\"https://cdn.mos.cms.futurecdn.net/hUSnHPkahJsAAq7gvWgdu9-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1903\" height=\"2500\" attribution=\"\" endorsement=\"\" credit=\"\" class=\"\" /></p></div></div></figure></a><d"
+        }
+      ],
+      "keywords": [
+        "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar",
+        "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar date de sortie",
+        "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar plateformes",
+        "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar gameplay",
+        "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar guide",
+        "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-how-to-get-the-benefactor-dubsta-in-gta-6-332978ecd479",
+      "topic": "How to get the Benefactor Dubsta in GTA 6",
+      "detected_at": "2026-12-03T16:53:16.888908+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/",
+          "title": "How to get the Benefactor Dubsta in GTA 6",
+          "evidence": "<article> <figure role=\"gallery\"><figure><img src=\"https://cdn.mos.cms.futurecdn.net/Fp9PKP4J4vBE98tbVuonya-1920-80.jpg\" alt=\"Maps of GTA 6's Leonida, highlighting locations for the Benefactor Dubsta.\" /><figcaption><small role=\"credit\">Rockstar</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/DY5XFSktJcAdxhvdbdc92b-1920-80.jpg\" alt=\"Maps of GTA 6's Leonida, highlighting locations for the Benefactor Dubsta.\" /><figcaption><small role=\"credit\">Rockstar</small></figcaption></figure></figure><p>Randy often calls with tips on where to find the expensive cars on his wishlist, but he won't say much to help you get the Benefactor Dubsta in GTA 6. Unlike the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/\">Infernus</a> at the police station, it doesn't have a guaranteed spawn location triggered by a conversation with him, but it's an easy car to find if you're in the right area.</p><p><strong>Look for the Benefactor Dubsta in rich areas like Capri, Vice Beach, or Peacock Bay. </strong>The Dubsta is one of the few hulking SUVs on the list, and hard to miss with its long and boxy three-window body. Randy offers you<stro"
+        }
+      ],
+      "keywords": [
+        "How to get the Benefactor Dubsta in GTA 6",
+        "How to get the Benefactor Dubsta in GTA 6 date de sortie",
+        "How to get the Benefactor Dubsta in GTA 6 plateformes",
+        "How to get the Benefactor Dubsta in GTA 6 gameplay",
+        "How to get the Benefactor Dubsta in GTA 6 guide",
+        "How to get the Benefactor Dubsta in GTA 6 avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-rockstar-employees-who-rejected-union-say-they-re-happy-efc55c8cdb0c",
+      "topic": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
+      "detected_at": "2026-12-03T16:53:16.889188+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/",
+          "title": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
+          "evidence": "<article> <p>Last week, Rockstar staff voted against unionizing with the Independent Workers' Union of Great Britain. 75% of the nearly 1,600 workers who voted opted against IWGB representation. </p><p>Citing anonymous sources within the company, <a href=\"https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI0Mjg2NiwiZXhwIjoxNzk2ODQ3NjY2LCJhcnRpY2xlSWQiOiJUUEZQVVRWVFRDWlAwMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQTJBRkI4MjI1MzgyQTJFQSJ9.xFKOAUp0zKEf4CijMDIJ1v3bVqu2d_qEdhOdMxrre6Q\" target=\"_blank\">a new report</a> by Bloomberg's Jason Schreier outlines some of the reasons the vote went the way it did, describing both staunch anti-union sentiment among some senior staff members as well as concerns from more amenable workers about the IWGB's ability to meet their needs.</p><p>One point of contention was Rockstar's firing of 34 staff members who had been involved in union organizing. Rockstar said they were fired for leaking confidential information, while the IWGB has accused the company of union busti"
+        }
+      ],
+      "keywords": [
+        "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
+        "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging date de sortie",
+        "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging plateformes",
+        "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging gameplay",
+        "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging guide",
+        "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-gamestop-is-auctioning-off-a-game-informer-vault-with-1-cdfde62e2941",
+      "topic": "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'",
+      "detected_at": "2026-12-03T16:53:16.889425+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/gaming-industry/gamestop-is-auctioning-off-a-game-informer-vault-with-14-889-items-of-videogame-memorabilia-hardware-and-games-collected-by-the-long-running-magazine-and-former-staff-arent-happy-donate-it-or-give-it-back-to-us-so-we-can/",
+          "title": "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'",
+          "evidence": "<article> <p>In 2024, after a historic 33-year run, Game Informer magazine was <a href=\"https://www.pcgamer.com/gaming-industry/game-informer-the-longest-running-us-gaming-magazine-shuts-down-after-33-years/\">closed down by its owner GameStop</a>. While Game Informer was subsequently acquired and <a href=\"https://www.pcgamer.com/gaming-industry/game-informer-is-back-from-the-dead-the-whole-team-has-returned/\">relaunched by Gunzilla Games</a>, GameStop still had access to a valuable part of the magazine's history: the Game Informer Vault, a collection of videogames, hardware, collectibles, strategy guides, posters, and other promotional material as well as an archive of the magazine itself. GameStop has now put the entire vault up as a single listing on <a href=\"https://www.ebay.com/itm/800994909685\">eBay</a>, and the bidding is currently over $100,000 and rising.</p><p>Andy McNamara, former editor-in-chief of Game Informer, has spoken out against the collection being sold to a private bidder. </p><p>\"When GameStop shuttered Game Informer, I asked that the collection that WE started (because we loved video games) and had administered for decades was given back to us,\" McNamara <a hr"
+        }
+      ],
+      "keywords": [
+        "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'",
+        "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can' date de sortie",
+        "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can' plateformes",
+        "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can' gameplay",
+        "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can' guide",
+        "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can' avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-the-pc-gamer-holiday-gift-guide-ideas-to-help-you-win-t-382bb0277d5e",
+      "topic": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
+      "detected_at": "2026-12-03T16:53:16.891030+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season/",
+          "title": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
+          "evidence": "<article> <p>Gamers are famously passionate, multi-hobby individuals. We don't just half-watch a show and forget about it. We pour our hearts and souls into the games we love, and anything that helps us enjoy them more, or lets us remember them, can quickly grow precious.</p><p>That makes gamers easy to shop for if you know what they like, but on the other hand, there's just <em>so much stuff</em>. You could be stuck scrolling Amazon for hours, looking for inspiration, and we're here to help you out of that pickle.</p><ul><li><a href=\"https://www.pcgamer.com/black-friday-pc-gaming-deals\" target=\"_blank\"><strong>Check out all the latest Black Friday PC gaming deals right here.</strong></a></li></ul><div class=\"fancy-box\"><div class=\"fancy_box-title\">Our favorite hardware is thoroughly reviewed</div><div class=\"fancy_box_body\"><p class=\"fancy-box__body-text\"><strong>All of our favorite hardware in this guide was tested by PC Gamer experts. </strong>We put hardware and peripherals through their paces to find what works and what doesn't. You can trust our judgment, because it's based on many hours spent with the product.</p></div></div><p>The sheer number of gifts to consider for gamer"
+        }
+      ],
+      "keywords": [
+        "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
+        "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season date de sortie",
+        "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season plateformes",
+        "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season gameplay",
+        "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season guide",
+        "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-rockstar-co-founder-dan-houser-s-new-gta-like-game-is-i-cc074434249c",
+      "topic": "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
+      "detected_at": "2026-12-03T16:53:16.891260+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
+          "title": "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
+          "evidence": "<article> <p>Absurd Ventures, a multimedia studio founded by Rockstar co-founder Dan Houser, has announced that Smilegate (best known for MMO Lost Ark) will be publishing another one of its forthcoming \"untitled open-world action-adventure\" games.</p><p>Houser founded Rockstar with his brother, Sam Houser, in the '90s, and was a key creative force behind the Grand Theft Auto games and Rockstar's other series until his departure in 2020. He founded Absurd Ventures the next year, and among other things has been producing comic book series American Caper alongside GTA series veteran Lazlow Jones.</p><p>Absurd Ventures is also making two open world videogames. One of them, set in \"the mind-bending science-fiction A Better Paradise universe,\" had already been picked up by Smilegate. The other, which was just taken up by Smilegate as well, is set in the company's \"Absurdaverse,\" a satirical universe that's also the setting for animated shorts screened at a Netflix comedy festival earlier this year.</p><p>\"The untitled open world video game set within the Absurdaverse is in full-scale development at Absurd Ventures studios,\" <a href=\"https://www.absurdventures.com/feed/posts/001000024\" ta"
+        }
+      ],
+      "keywords": [
+        "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
+        "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development' date de sortie",
+        "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development' plateformes",
+        "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development' gameplay",
+        "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development' guide",
+        "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development' avis"
+      ],
+      "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
+      "status": "new"
+    },
+    {
+      "id": "rss-bungie-finally-adds-safe-pockets-to-marathon-s-extracti-aabf6c4d14e0",
+      "topic": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
+      "detected_at": "2026-12-03T16:53:16.891602+00:00",
+      "region": "FR",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
+          "title": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
+          "evidence": "<article> <p>The first part of Marathon's big transformation plans start next week with the Symbiosis update, introducing a permanent PvE mode and social space aimed at less hardcore players. Ever since Bungie laid out these ambitious plans to make Marathon a bigger deal to more people, the medium-sized elephant in the room has been the fate of its marquee extraction mode—the basis of the shooter as it exists now.</p><p><a href=\"https://www.bungie.net/7/en/News/Article/future_of_extraction_mode\">\"The Future of Extraction Mode\"</a> is the focus of a follow-up blog published today. Penned by senior combat designer Danny Nanni, the post laid out a handful of significant changes coming to PvPvE and reinforced Bungie's commitment to extraction as not only a core pillar of Marathon, but the \"fastest way to get rich\" within its loot economy.</p><p>That's good news to me as someone who <a href=\"https://www.pcgamer.com/games/fps/marathon-review/\">loves Marathon as an extraction shooter</a> but would like less sweaty ways to enjoy it. Here are the highlights:</p><h2 id=\"safe-pockets\">Safe pockets</h2><p>Bungie is introducing its own version of safe pockets that allow players to maintain some"
+        }
+      ],
+      "keywords": [
+        "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
+        "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook date de sortie",
+        "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook plateformes",
+        "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook gameplay",
+        "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook guide",
+        "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook avis"
       ],
       "notes": "Automatically discovered from a current gaming publisher feed. Treat the source as a lead: verify material claims and choose a specific French search intent before publishing.",
       "status": "new"

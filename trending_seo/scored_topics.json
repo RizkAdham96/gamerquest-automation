@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-04T13:43:45.936275+00:00",
+  "updated_at": "2026-12-04T22:11:13.498252+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -37660,6 +37660,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "GTA 6 needed a dedicated team to make sure all its different body types could share animations: 'It was a huge team effort'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-former-rockstar-environment-artist-breaks-silence-gta-6-0fca345a8426",
+      "topic": "Former Rockstar environment artist breaks silence: GTA 6 is 'generally stunning,' but Red Dead 2 might have had better rivers",
+      "detected_at": "2026-11-22T20:49:51.122505+00:00",
+      "analysed_at": "2026-12-04T22:11:13.498063+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/former-rockstar-environment-artist-breaks-silence-gta-6-is-generally-stunning-but-red-dead-2-might-have-had-better-rivers/",
+          "title": "Former Rockstar environment artist breaks silence: GTA 6 is 'generally stunning,' but Red Dead 2 might have had better rivers",
+          "evidence": "<article> <div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"low\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/Mixw2i2trJw\" allowfullscreen=\"\"></iframe></div></div><p>David O'Reilly, an environment artist who worked at Rockstar for 12 years on games like Red Dead Redemption 2, Grand Theft Auto 5, and the just-released GTA 6, recently started a YouTube channel called <a href=\"https://www.youtube.com/@Game-World-Art/videos\" target=\"_blank\">Game World Art</a> where he explores videogame environments. For the last year and a half or so, he's chatted about those games and others from his point of view, sharing tidbits about the tech involved in making them—and now that GTA 6 is out, he's showing off his work and offering some impressions.</p><p>\"To set expectations, this is not a Rockstar insider-type channel, it's not telling you exactly how Rockstar makes their worlds, this is more about seeing these kinds of open world games—and this one in particular—through my eyes and my perspective as an environment artist,\" he said in the video. </p><p>In his impressions video, he cruises around for a while and talks about his changing r"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Former Rockstar environment artist breaks silence: GTA 6 is 'generally stunning,' but Red Dead 2 might have had better rivers",
+        "secondary_keywords": [
+          "Former Rockstar environment artist breaks silence: GTA 6 is 'generally stunning,' but Red Dead 2 might have had better rivers date de sortie",
+          "Former Rockstar environment artist breaks silence: GTA 6 is 'generally stunning,' but Red Dead 2 might have had better rivers plateformes",
+          "Former Rockstar environment artist breaks silence: GTA 6 is 'generally stunning,' but Red Dead 2 might have had better rivers gameplay",
+          "Former Rockstar environment artist breaks silence: GTA 6 is 'generally stunning,' but Red Dead 2 might have had better rivers guide",
+          "Former Rockstar environment artist breaks silence: GTA 6 is 'generally stunning,' but Red Dead 2 might have had better rivers avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Former Rockstar environment artist breaks silence: GTA 6 is 'generally stunning,' but Red Dead 2 might have had better rivers"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-this-90s-inspired-horror-game-has-one-of-the-coolest-po-22fd5f590852",
+      "topic": "This '90s-inspired horror game has one of the coolest post-apocalyptic worlds I've ever seen",
+      "detected_at": "2026-11-22T20:49:51.122701+00:00",
+      "analysed_at": "2026-12-04T22:11:13.498117+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/horror/this-90s-inspired-horror-game-has-one-of-the-coolest-post-apocalyptic-worlds-ive-ever-seen/",
+          "title": "This '90s-inspired horror game has one of the coolest post-apocalyptic worlds I've ever seen",
+          "evidence": "<article> <p>I often find myself thinking where the best place to survive a zombie apocalypse would be. A walled-off stone house would certainly make for some good defenses, a boat would be great—but only if the zombies didn't pull a Fear the Walking Dead—or you could spend the end of the world in a camper van. That would certainly be whimsical. </p><p>You do just this in <a href=\"https://store.steampowered.com/app/3895110/The_Road_of_Dust_and_Sorrow/\">The Road of Dust and Sorrow's demo</a>, although it's certainly not as whimsical as I first imagined it to be. You see, in this 2D horror game you have bigger responsibilities than just keeping yourself alive, you also have a young daughter to look out for as well. </p><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"3qj4tCVwdCkQLD7cj9zESc\" name=\"The Road of Dust and Sorrow screenshots\" alt=\"The Road of Dust and Sorrow screenshots\" src=\"https://cdn.mos.cms.futurecdn.net/3qj4tCVwdCkQLD7cj9zESc-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "This '90s-inspired horror game has one of the coolest post-apocalyptic worlds I've ever seen",
+        "secondary_keywords": [
+          "This '90s-inspired horror game has one of the coolest post-apocalyptic worlds I've ever seen date de sortie",
+          "This '90s-inspired horror game has one of the coolest post-apocalyptic worlds I've ever seen plateformes",
+          "This '90s-inspired horror game has one of the coolest post-apocalyptic worlds I've ever seen gameplay",
+          "This '90s-inspired horror game has one of the coolest post-apocalyptic worlds I've ever seen guide",
+          "This '90s-inspired horror game has one of the coolest post-apocalyptic worlds I've ever seen avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "This '90s-inspired horror game has one of the coolest post-apocalyptic worlds I've ever seen"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-the-gtas-that-are-still-worth-playing-while-you-wait-fo-68200bc846d1",
+      "topic": "The GTAs that are still worth playing while you wait for GTA 6 on PC",
+      "detected_at": "2026-11-22T20:49:51.123012+00:00",
+      "analysed_at": "2026-12-04T22:11:13.498137+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/the-gtas-that-are-still-worth-playing-while-you-wait-for-gta-6-on-pc/",
+          "title": "The GTAs that are still worth playing while you wait for GTA 6 on PC",
+          "evidence": "<article> <div class=\"fancy-box\"><div class=\"fancy_box-title\">Play This Right Now</div><div class=\"fancy_box_body\"><p class=\"fancy-box__body-text\">Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can <a data-analytics-id=\"inline-link\" href=\"https://www.pcgamer.com/newsletter/\" target=\"_blank\">subscribe to the newsletter</a> at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday.</p></div></div><p>The big day has been and gone, but you and me? We're locked out in the cold. <a href=\"https://r.smartbrief.com/resp/wincCPsazqDIxydYCigLapBWcNUkka\" target=\"_blank\">Grand Theft Auto 6</a> is enthralling a gazillion console owners across the globe, but those of us loyal to our desktops (or, perhaps, without the means to buy a console to play the thing on) are waiting for its practically certain PC port, may it come sooner rather than later.<br /><br />But you know what? Who cares! If you want a GTA fix on PC, you've still got plenty of options to choose from. Here are PC Gamer's three biggest criminals to tell you wha"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "The GTAs that are still worth playing while you wait for GTA 6 on PC",
+        "secondary_keywords": [
+          "The GTAs that are still worth playing while you wait for GTA 6 on PC date de sortie",
+          "The GTAs that are still worth playing while you wait for GTA 6 on PC plateformes",
+          "The GTAs that are still worth playing while you wait for GTA 6 on PC gameplay",
+          "The GTAs that are still worth playing while you wait for GTA 6 on PC guide",
+          "The GTAs that are still worth playing while you wait for GTA 6 on PC avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "The GTAs that are still worth playing while you wait for GTA 6 on PC"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-mamba-gt-locations-how-to-restore-the-third-car-f-dee106c930ff",
+      "topic": "GTA 6 Mamba GT locations: How to restore the third car for Wyman",
+      "detected_at": "2026-11-22T20:49:51.123207+00:00",
+      "analysed_at": "2026-12-04T22:11:13.498155+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mamba-gt-locations/",
+          "title": "GTA 6 Mamba GT locations: How to restore the third car for Wyman",
+          "evidence": "<article> <p>Tracking down the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a> Mamba GT locations is how you restore the third classic car Wyman asks you to help with. After completing the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/\" target=\"_blank\">Transgressor</a> and then the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-riata-locations/\" target=\"_blank\">Riata</a>, he'll send you a text with details about fixing this classic 60s roadster.</p><p>There are four Mambas to scan with the WAiNK It app in the counties around Port Gellhorn, so this one is a little more involved than the previous cars. </p><h2 class=\"article-body__section\" id=\"section-in-a-farmhouse-garage-north-of-leonida-state-prison\"><span>In a farmhouse garage north of Leonida State Prison</span></h2><iframe src=\"https://content.jwplatform.com/players/DrWhFyhR.html\" id=\"DrWhFyhR\" title=\"GTA 6 Mamba - Near The Prison\" width=\"1920\" height=\"1080\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>The first Mamba GT is in the garage of a farmhouse to the north of Leonida State Prison, which is southeast "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 Mamba GT locations: How to restore the third car for Wyman",
+        "secondary_keywords": [
+          "GTA 6 Mamba GT locations: How to restore the third car for Wyman date de sortie",
+          "GTA 6 Mamba GT locations: How to restore the third car for Wyman plateformes",
+          "GTA 6 Mamba GT locations: How to restore the third car for Wyman gameplay",
+          "GTA 6 Mamba GT locations: How to restore the third car for Wyman guide",
+          "GTA 6 Mamba GT locations: How to restore the third car for Wyman avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 Mamba GT locations: How to restore the third car for Wyman"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-binding-of-isaac-dlc-adds-ai-music-in-gta-6-parodying-u-30bb3bec6929",
+      "topic": "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled",
+      "detected_at": "2026-11-23T11:17:13.871138+00:00",
+      "analysed_at": "2026-12-04T22:11:13.498176+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/roguelike/binding-of-isaac-dlc-adds-ai-music-in-gta-6-parodying-update-despite-not-having-an-ai-disclosure-steam-reviews-drop-to-overwhelmingly-negative-music-gets-pulled/",
+          "title": "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled",
+          "evidence": "<article> <p>While most videogames got out of the way of Grand Theft Auto 6, on the day of its release The Binding of Isaac: Rebirth's free online DLC Repentance+ released an update. It included an easter egg daily challenge called Crime Mode (the seed is V1CE BSMT) with references to GTA like a wanted rating, guns, cops, and cars. Well, driveable minecarts. </p><p>What should have been an easy PR win for publisher Nicalis quickly turned sour as players pointed out that the <a href=\"https://www.reddit.com/r/bindingofisaac/comments/1y150zr/the_music_in_the_crime_mode_is_ai_generated/\">music in Crime Mode sure sounds AI-generated</a>. \"It has that 'tinniness' that something like Suno generated music has\", user ShweetStuff noted before looking at the music files and finding that, yep, there was <a href=\"https://www.reddit.com/r/bindingofisaac/comments/1y1qqut/reps_gtavi_runs_music_is_100_generated_by_suno_ai/\">Suno metadata in the file comments</a>. Yet there was no AI disclosure on the DLC's Steam page.</p><p>Players were not thrilled by this development. Steam user reviews on The Binding of Isaac: Repentance+ dropped to Overwhelmingly Negative, with only 8% positive recent reviews. "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled",
+        "secondary_keywords": [
+          "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled date de sortie",
+          "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled plateformes",
+          "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled gameplay",
+          "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled guide",
+          "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-sneg-has-re-released-three-more-venerable-pc-strategy-g-ae77a03817b2",
+      "topic": "SNEG has re-released three more venerable PC strategy games including Warlords 4: Heroes of Etheria",
+      "detected_at": "2026-11-23T11:17:13.871350+00:00",
+      "analysed_at": "2026-12-04T22:11:13.498194+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/strategy/sneg-has-re-released-three-more-venerable-pc-strategy-games-including-warlords-4-heroes-of-etheria/",
+          "title": "SNEG has re-released three more venerable PC strategy games including Warlords 4: Heroes of Etheria",
+          "evidence": "<article> <div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"high\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/kIz6_7rKsyw\" allowfullscreen=\"\"></iframe></div></div><p>As well as giving a spit-and-polish digital release to various <a href=\"https://www.pcgamer.com/games/nearly-20-classic-warhammer-and-wh40k-games-just-came-to-steam-7-of-them-for-the-first-time-ever/\">Warhammer classics</a>, antique <a href=\"https://www.pcgamer.com/games/rpg/the-only-crpg-using-d-and-ds-original-setting-is-finally-on-steam-with-fan-patches-and-quality-of-life-fixes-pre-installed/\">D&D games</a>, and the cult ellipsoid horror games in the <a href=\"https://www.pcgamer.com/games/horror/two-utterly-unique-and-long-lost-90s-pc-horror-classics-have-been-exhumed-and-theyre-coming-to-steam-soon/\">Ecstatica series</a>, SNEG has been bug-fixing a bunch of strategy games from years gone by and getting them up on Steam and GOG. The latest trio to appear on digital platforms are Theocracy, Soldiers at War, and Warlords 4: Heroes of Etheria.</p><p>Warlords 4 was the final turn-based game in the beloved series, with the RTS spin-off series Warlords Battlecr"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "SNEG has re-released three more venerable PC strategy games including Warlords 4: Heroes of Etheria",
+        "secondary_keywords": [
+          "SNEG has re-released three more venerable PC strategy games including Warlords 4: Heroes of Etheria date de sortie",
+          "SNEG has re-released three more venerable PC strategy games including Warlords 4: Heroes of Etheria plateformes",
+          "SNEG has re-released three more venerable PC strategy games including Warlords 4: Heroes of Etheria gameplay",
+          "SNEG has re-released three more venerable PC strategy games including Warlords 4: Heroes of Etheria guide",
+          "SNEG has re-released three more venerable PC strategy games including Warlords 4: Heroes of Etheria avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "SNEG has re-released three more venerable PC strategy games including Warlords 4: Heroes of Etheria"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-nvidia-released-a-hotfix-for-its-driver-hammering-your--5711e859af5e",
+      "topic": "Nvidia released a hotfix for its driver hammering your SSD, but it doesn't actually work",
+      "detected_at": "2026-11-23T11:17:13.871460+00:00",
+      "analysed_at": "2026-12-04T22:11:13.498231+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-released-a-hotfix-for-its-driver-hammering-your-ssd-but-it-doesnt-actually-work/",
+          "title": "Nvidia released a hotfix for its driver hammering your SSD, but it doesn't actually work",
+          "evidence": "<article> <p>Over the last couple of weeks, some Nvidia users noticed <a href=\"https://www.pcgamer.com/hardware/graphics-cards/pc-gamers-notice-nvidias-drivers-hammering-their-ssds-with-tens-of-gb-hr-of-unnecessary-writes-revert-to-621-01-asap/\">their SSDs were taking a hammering</a>, reporting their driver's log file was being overwritten constantly, sometimes to the tune of 30 GB every hour. Which obviously isn't great for the lifespan of the valuable SSD you've got it installed on.</p><p>Given the problem was caused by recent driver updates, rolling back to version <a href=\"https://www.nvidia.com/en-us/drivers/details/282412/\">621.01</a> was the best solution until Nvidia could do something about it. Which they did, releasing a hotfix as version <a href=\"https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593169/announcing-geforce-hotfix-driver-62135-released-11/\">621.35</a>. It's not available in the GeForce app yet, but you can download it directly from Nvidia's site. Not that you should.</p><p>As users on the <a href=\"https://www.reddit.com/r/nvidia/comments/1y1gw1s/comment/19syx69n42dj4/\">Nvidia subreddit</a> are reporting, the problem persists. While the hotfi"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Nvidia released a hotfix for its driver hammering your SSD, but it doesn't actually work",
+        "secondary_keywords": [
+          "Nvidia released a hotfix for its driver hammering your SSD, but it doesn't actually work date de sortie",
+          "Nvidia released a hotfix for its driver hammering your SSD, but it doesn't actually work plateformes",
+          "Nvidia released a hotfix for its driver hammering your SSD, but it doesn't actually work gameplay",
+          "Nvidia released a hotfix for its driver hammering your SSD, but it doesn't actually work guide",
+          "Nvidia released a hotfix for its driver hammering your SSD, but it doesn't actually work avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Nvidia released a hotfix for its driver hammering your SSD, but it doesn't actually work"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-the-end-of-the-road-should-you-swim-for-it-or-cho-f44035b81f8d",
+      "topic": "GTA 6 The End of the Road: Should you swim for it, or choose no surrender?",
+      "detected_at": "2026-11-23T11:17:13.871636+00:00",
+      "analysed_at": "2026-12-04T22:11:13.498248+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings-end-of-the-road-swim-for-it-no-surrender/",
+          "title": "GTA 6 The End of the Road: Should you swim for it, or choose no surrender?",
+          "evidence": "<article> <p><strong>Please note, this guide contains massive spoilers for some of the endings of Grand Theft Auto 6</strong>. If you don't want to know what happens, please stop reading!</p><p>There are multiple endings to GTA 6, and not all the endings take place in the same location. One of the potential final scenes during the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/\">GTA 6 story mission</a>, The End of the Road, takes place on a bridge in the Leonida Keys.</p><p>After discovering the cops are onto them, Jason and Lucia drive away from Cal's house and head to Brian's marina to find an airplane. The police quickly trap them on a bridge with a roadblock ahead and multiple cars behind them. Lucia wants to keep going but Jason thinks it's all over for them. The player is then given a choice, \"Swim for it\" or \"No Surrender.\"</p><p><strong>AGAIN, MASSIVE SPOILERS BELOW! STOP NOW IF YOU DON'T WANT TO KNOW THE ENDINGS</strong>!</p><h2 id=\"no-surrender\">No Surrender</h2><p>Jason and Lucia decide Tomas is better off without them in his life. They drive through the roadblock, shooting at the cops. They're both shot to death and we see them dead in the fr"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 The End of the Road: Should you swim for it, or choose no surrender?",
+        "secondary_keywords": [
+          "GTA 6 The End of the Road: Should you swim for it, or choose no surrender? date de sortie",
+          "GTA 6 The End of the Road: Should you swim for it, or choose no surrender? plateformes",
+          "GTA 6 The End of the Road: Should you swim for it, or choose no surrender? gameplay",
+          "GTA 6 The End of the Road: Should you swim for it, or choose no surrender? guide",
+          "GTA 6 The End of the Road: Should you swim for it, or choose no surrender? avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 The End of the Road: Should you swim for it, or choose no surrender?"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

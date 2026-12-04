@@ -1,0 +1,84 @@
+{
+  "source_id": "ef8deb7084573d48cbd10e474d662aa1d9c66f71f44491694989bc16e4963ada",
+  "carousel_version": "f23eb12cab90bd2fd4bf713c39f81ab8b369e7932df6d507ce3d217c33824612",
+  "image_urls": [
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-1-slide-01.png",
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-2-slide-02.png",
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-3-slide-03.png"
+  ],
+  "master_spec_version": "gamerquest-carousel-v3",
+  "master_reference_post": "https://www.instagram.com/p/Dc9goyhFrV7/?img_index=1",
+  "media_ids": [
+    1163,
+    1164,
+    1165
+  ],
+  "prepared_at_utc": "2026-12-04T09:18:00.904601Z",
+  "social_output": {
+    "status": "ready",
+    "fact_checked": true,
+    "source_id": "ef8deb7084573d48cbd10e474d662aa1d9c66f71f44491694989bc16e4963ada",
+    "source_title": "Strange Antiquities est gratuit sur Epic Games Store pendant une durée limitée",
+    "score": 75.5,
+    "idea": {
+      "source_id": "ef8deb7084573d48cbd10e474d662aa1d9c66f71f44491694989bc16e4963ada",
+      "topic": "Strange Antiquities gratuit sur Epic Games Store",
+      "angle": "Annonce du jeu gratuit avec mise en avant du prix habituel",
+      "format": "deal_alert",
+      "hook": "⚡️ Grab ! Strange Antiquities, habituellement à 16,19 €, est offert GRATUITEMENT pendant une durée limitée sur Epic Games Store. Ne manquez pas cette occasion de l’ajouter à votre collection !",
+      "freshness": 9,
+      "click_potential": 9,
+      "curiosity": 6,
+      "shareability": 7,
+      "originality": 5,
+      "gamerquest_relevance": 10,
+      "total_score": 75.5
+    },
+    "carousel": {
+      "topic": "Strange Antiquities gratuit sur Epic Games Store",
+      "angle": "Annonce du jeu gratuit avec mise en avant du prix habituel",
+      "format": "deal_alert",
+      "hook": "⚡️ Grab ! Strange Antiquities, habituellement à 16,19 €, est offert GRATUITEMENT pendant une durée limitée sur Epic Games Store. Ne manquez pas cette occasion de l’ajouter à votre collection !",
+      "score": 75.5,
+      "slides": [
+        {
+          "title": "⚡️ Offre éclair !",
+          "body": "Strange Antiquities, habituellement à 16,19 €, est gratuit maintenant.",
+          "visual_prompt": "Capture d'écran du jeu Strange Antiquities montrant un décor fantastique avec des artefacts lumineux, ambiance mystérieuse."
+        },
+        {
+          "title": "Prix habituel affiché",
+          "body": "Le jeu coûte normalement 16,19 €, mais il est offert gratuitement sur l'Epic Games Store pendant une durée limitée.",
+          "visual_prompt": "Vue du magasin Epic Games affichant le titre Strange Antiquities avec le prix barré et l'option \"Gratuit\" mise en avant."
+        },
+        {
+          "title": "Temps limité ?",
+          "body": "L'offre gratuite ne dure pas éternellement. Découvrez les détails et téléchargez‑le avant qu'il ne revienne à son prix habituel.",
+          "visual_prompt": "Horloge stylisée indiquant le compte à rebours, entourée d'icônes de jeux vidéo et du logo Epic Games Store."
+        }
+      ],
+      "caption": "Ne laissez pas passer cette chance d'ajouter Strange Antiquities à votre collection sans dépenser un centime ! 🎮",
+      "cta": "Lire la suite sur GamerQuest.fr",
+      "hashtags": [
+        "#GamerQuest",
+        "#DealGaming",
+        "#EpicGames",
+        "#JeuxGratuits",
+        "#StrangeAntiquities"
+      ],
+      "website_url": "https://gamerquest.fr",
+      "brand": "GamerQuest",
+      "source_id": "ef8deb7084573d48cbd10e474d662aa1d9c66f71f44491694989bc16e4963ada"
+    },
+    "caption": "Ne laissez pas passer cette chance d'ajouter Strange Antiquities à votre collection sans dépenser un centime ! 🎮",
+    "hashtags": [
+      "#GamerQuest",
+      "#DealGaming",
+      "#EpicGames",
+      "#JeuxGratuits",
+      "#StrangeAntiquities"
+    ],
+    "cta": "Lire la suite sur GamerQuest.fr",
+    "repair_attempts": 0
+  }
+}

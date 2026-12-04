@@ -1,19 +1,18 @@
 {
-  "date_utc": "2026-12-03",
-  "global_reserved": 5498,
+  "date_utc": "2026-12-04",
+  "global_reserved": 11000,
   "lanes": {
-    "news": 0,
-    "seo": 5498,
+    "news": 11000,
+    "seo": 0,
     "social": 0,
     "manual": 0
   },
   "reservations": [
     {
-      "id": "47155887988-1-seo",
-      "lane": "seo",
-      "tokens": 5498,
-      "reserved_at": "2026-12-03T16:53:14.225370+00:00",
-      "reconciled_at": "2026-12-03T16:53:25.878003+00:00"
+      "id": "47242477734-1-news",
+      "lane": "news",
+      "tokens": 11000,
+      "reserved_at": "2026-12-04T01:19:59.890740+00:00"
     }
   ]
 }

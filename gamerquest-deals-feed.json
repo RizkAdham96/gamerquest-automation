@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:58:26.292584+00:00",
+  "generated_at": "2026-12-04T01:25:11.231694+00:00",
   "count": 3,
   "articles": [
     {
@@ -47,25 +47,25 @@
       }
     },
     {
-      "source_id": "a60e51bbd068d6f22cf96e06faebc0ce1e6934c36129c455b80bbf5548b07e78",
-      "title": "Bread and Fred est gratuit sur Epic Games Store pendant une durée limitée",
-      "excerpt": "Bread and Fred, habituellement proposé à 13,49 €, est actuellement disponible gratuitement sur Epic Games Store.",
-      "content": "<p><strong>Bread and Fred</strong> est actuellement disponible gratuitement sur <strong>Epic Games Store</strong>. Le jeu est habituellement vendu 13,49 €.</p><h2>Prix de l'offre</h2><ul><li>Prix habituel : <strong>13,49 €</strong></li><li>Prix actuel : <strong>GRATUIT</strong></li><li>Réduction : <strong>100%</strong></li></ul><h2>Jusqu'à quand l'offre est-elle disponible ?</h2><p>L'offre est annoncée jusqu'au <strong>3 décembre 2026</strong>. Elle peut être modifiée ou retirée par la plateforme.</p><h2>Comment profiter de l'offre ?</h2><p>Rendez-vous directement sur <strong>Epic Games Store</strong> pour consulter l'offre et vérifier sa disponibilité.</p><p><a href=\"https://store.epicgames.com/fr/p/bread-and-fred-1db362\" rel=\"nofollow noopener\" target=\"_blank\">Voir l’offre sur Epic Games Store</a></p><p><em>Les prix et disponibilités peuvent évoluer. GamerQuest vous recommande de vérifier les conditions directement sur la boutique avant toute acquisition.</em></p>",
-      "source_url": "https://store.epicgames.com/fr/p/bread-and-fred-1db362",
+      "source_id": "ef8deb7084573d48cbd10e474d662aa1d9c66f71f44491694989bc16e4963ada",
+      "title": "Strange Antiquities est gratuit sur Epic Games Store pendant une durée limitée",
+      "excerpt": "Strange Antiquities, habituellement proposé à 16,19 €, est actuellement disponible gratuitement sur Epic Games Store.",
+      "content": "<p><strong>Strange Antiquities</strong> est actuellement disponible gratuitement sur <strong>Epic Games Store</strong>. Le jeu est habituellement vendu 16,19 €.</p><h2>Prix de l'offre</h2><ul><li>Prix habituel : <strong>16,19 €</strong></li><li>Prix actuel : <strong>GRATUIT</strong></li><li>Réduction : <strong>100%</strong></li></ul><h2>Jusqu'à quand l'offre est-elle disponible ?</h2><p>L'offre est annoncée jusqu'au <strong>10 décembre 2026</strong>. Elle peut être modifiée ou retirée par la plateforme.</p><h2>Comment profiter de l'offre ?</h2><p>Rendez-vous directement sur <strong>Epic Games Store</strong> pour consulter l'offre et vérifier sa disponibilité.</p><p><a href=\"https://store.epicgames.com/fr/p/strange-antiquities-e37660\" rel=\"nofollow noopener\" target=\"_blank\">Voir l’offre sur Epic Games Store</a></p><p><em>Les prix et disponibilités peuvent évoluer. GamerQuest vous recommande de vérifier les conditions directement sur la boutique avant toute acquisition.</em></p>",
+      "source_url": "https://store.epicgames.com/fr/p/strange-antiquities-e37660",
       "deal": {
-        "game": "Bread and Fred",
+        "game": "Strange Antiquities",
         "store": "Epic Games Store",
-        "original_price": 13.49,
+        "original_price": 16.19,
         "current_price": 0.0,
         "discount_percent": 100,
-        "expires_at": "2026-12-03T16:00:00.000Z"
+        "expires_at": "2026-12-10T16:00:00.000Z"
       },
       "featured_image": {
-        "url": "https://raw.githubusercontent.com/RizkAdham96/gamerquest-automation/main/generated_images/a60e51bbd068d6f22cf96e06faebc0ce1e6934c36129c455b80bbf5548b07e78.jpg",
-        "filename": "a60e51bbd068d6f22cf96e06faebc0ce1e6934c36129c455b80bbf5548b07e78.jpg",
-        "alt": "Bread and Fred gratuit sur Epic Games Store - GamerQuest",
-        "caption": "Bread and Fred : offre gratuit sur Epic Games Store.",
-        "description": "Image GamerQuest générée automatiquement pour l'offre Bread and Fred sur Epic Games Store."
+        "url": "https://raw.githubusercontent.com/RizkAdham96/gamerquest-automation/main/generated_images/ef8deb7084573d48cbd10e474d662aa1d9c66f71f44491694989bc16e4963ada.jpg",
+        "filename": "ef8deb7084573d48cbd10e474d662aa1d9c66f71f44491694989bc16e4963ada.jpg",
+        "alt": "Strange Antiquities gratuit sur Epic Games Store - GamerQuest",
+        "caption": "Strange Antiquities : offre gratuit sur Epic Games Store.",
+        "description": "Image GamerQuest générée automatiquement pour l'offre Strange Antiquities sur Epic Games Store."
       }
     }
   ]

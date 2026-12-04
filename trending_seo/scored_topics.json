@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T16:53:17.359861+00:00",
+  "updated_at": "2026-12-04T13:43:45.936275+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -37350,6 +37350,316 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "Wizards of the Coast to pass full AI copyright payout to D&D writers"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "evg-config-2885870",
+      "topic": "Configuration PC Strange Antiquities : minimale, recommandée et conseils",
+      "detected_at": "2026-12-04T13:43:45.364630+00:00",
+      "analysed_at": "2026-12-04T13:43:45.936037+00:00",
+      "scores": {
+        "durability": 25,
+        "search_intent": 25,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 5,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 94,
+      "decision": "WRITE",
+      "sources": [
+        {
+          "type": "store",
+          "url": "https://store.steampowered.com/app/2885870/",
+          "title": "Strange Antiquities sur Steam",
+          "evidence": "Données officielles de la fiche Steam de Strange Antiquities, consultée le 2026-12-04. Développeur : Bad Viking. Éditeur : Iceberg Interactive. Date de sortie sur Steam : 17 sept. 2025. Genres : Aventure, Occasionnel, Indépendant, Simulation. Systèmes pris en charge sur Steam : Windows, macOS. Configuration PC Minimale : ; Système d'exploitation : Windows 10 or above ; Processeur : Quad core processor ; Mémoire vive : 4 GB de mémoire ; Graphiques : DX11 compatible ; DirectX : Version 11 ; Espace disque : 3 GB d'espace disque disponible. Configuration PC Recommandée : ; Système d'exploitation : Windows 10 or above ; Processeur : i3 10100 ; Mémoire vive : 16 GB de mémoire ; Graphiques : GTX 1060 ; DirectX : Version 11.",
+          "evidence_origin": "steam_store_api",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/97e01678e90e067e1442528b7b70b195f7e7ce6e/ss_97e01678e90e067e1442528b7b70b195f7e7ce6e.1920x1080.jpg?t=1794848784"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "configuration pc Strange Antiquities",
+        "secondary_keywords": [
+          "Strange Antiquities PC",
+          "Strange Antiquities Steam"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Réponse evergreen fondée sur les sources vérifiées",
+        "suggested_title": "Configuration PC Strange Antiquities : minimale, recommandée et conseils"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "evg-multi-2885870",
+      "topic": "Strange Antiquities multijoueur : coop, en ligne et modes de jeu",
+      "detected_at": "2026-12-04T13:43:45.364692+00:00",
+      "analysed_at": "2026-12-04T13:43:45.936087+00:00",
+      "scores": {
+        "durability": 25,
+        "search_intent": 25,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 5,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 94,
+      "decision": "WRITE",
+      "sources": [
+        {
+          "type": "store",
+          "url": "https://store.steampowered.com/app/2885870/",
+          "title": "Strange Antiquities sur Steam",
+          "evidence": "Données officielles de la fiche Steam de Strange Antiquities, consultée le 2026-12-04. Développeur : Bad Viking. Éditeur : Iceberg Interactive. Date de sortie sur Steam : 17 sept. 2025. Genres : Aventure, Occasionnel, Indépendant, Simulation. Systèmes pris en charge sur Steam : Windows, macOS. Modes et fonctionnalités déclarés sur Steam : Solo, Succès Steam, Compat. contrôleurs complète, Cartes à échanger Steam, Taille de texte réglable, Caméra et confort de vue, Alternatives de couleurs, Contrôle du volume différencié, Option souris uniquement, Jouable sans saisie en temps imparti, Prise en charge des manettes DUALSHOCK 4, Prise en charge des manettes DUALSHOCK 4, Prise en charge des manettes DualSense, Prise en charge des manettes DualSense, Sauvegarde à tout moment, Option tactile uniquement, Steam Cloud, Partage familial. Seuls les modes de cette liste sont confirmés ; un mode absent de la liste n'est pas annoncé sur la fiche Steam. Prise en charge des manettes : complète. Présentation officielle : Devenez gardien d'une boutique d'antiquités occultes. Explorez Undermere, pittoresque et lugubre, aux mille sombres mystères. Trouvez et identifiez des artefacts occultes, utilisez votre collection pour aider les citadins avec leurs étranges problèmes et caressez votre chat.",
+          "evidence_origin": "steam_store_api",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/97e01678e90e067e1442528b7b70b195f7e7ce6e/ss_97e01678e90e067e1442528b7b70b195f7e7ce6e.1920x1080.jpg?t=1794848784"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Strange Antiquities multijoueur",
+        "secondary_keywords": [
+          "Strange Antiquities PC",
+          "Strange Antiquities Steam"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Réponse evergreen fondée sur les sources vérifiées",
+        "suggested_title": "Strange Antiquities multijoueur : coop, en ligne et modes de jeu"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-expedition-33-lead-writer-says-grand-theft-auto-6-layof-eaccdcd25f31",
+      "topic": "Expedition 33 lead writer says Grand Theft Auto 6 layoff concerns show that 'people creating the value do not receive a proportionate amount of that value'",
+      "detected_at": "2026-11-22T10:18:40.119517+00:00",
+      "analysed_at": "2026-12-04T13:43:45.936123+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/expedition-33-lead-writer-says-grand-theft-auto-6-layoff-concerns-show-that-people-creating-the-value-do-not-receive-a-proportionate-amount-of-that-value/",
+          "title": "Expedition 33 lead writer says Grand Theft Auto 6 layoff concerns show that 'people creating the value do not receive a proportionate amount of that value'",
+          "evidence": "<article> <p><a href=\"https://www.pcgamer.com/uk/grand-theft-auto-6/\">Grand Theft Auto 6</a> is already enormously successful, having enjoyed<a href=\"https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-earned-usd3-79-billion-on-launch-day/\"> \"the biggest entertainment launch in history\"</a>. But the current games industry is such that some Rockstar developers are still concerned about being laid off in the wake of its release. Writing for the Guardian prior to GTA 6's launch, Rockstar animation programmer Nestor Uriarte<a href=\"https://www.theguardian.com/commentisfree/2026/nov/18/gta-6-grand-theft-auto-vi-rockstar-employees-union-recognition\" target=\"_blank\"> explained</a> that although there is \"no indication that layoffs are coming\" it nonetheless \"says a lot about the industry that even my colleagues and I, working on the biggest game of all time, are worried about getting laid off.\"</p><p>It might sound odd for the developers of such a hugely successful game to be worried about losing their jobs, but layoffs don't just occur when games or companies struggle commercially. A common cause of layoffs in the games industry is companies trying to reduce overheads after"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Expedition 33 lead writer says Grand Theft Auto 6 layoff concerns show that 'people creating the value do not receive a proportionate amount of that value'",
+        "secondary_keywords": [
+          "Expedition 33 lead writer says Grand Theft Auto 6 layoff concerns show that 'people creating the value do not receive a proportionate amount of that value' date de sortie",
+          "Expedition 33 lead writer says Grand Theft Auto 6 layoff concerns show that 'people creating the value do not receive a proportionate amount of that value' plateformes",
+          "Expedition 33 lead writer says Grand Theft Auto 6 layoff concerns show that 'people creating the value do not receive a proportionate amount of that value' gameplay",
+          "Expedition 33 lead writer says Grand Theft Auto 6 layoff concerns show that 'people creating the value do not receive a proportionate amount of that value' guide",
+          "Expedition 33 lead writer says Grand Theft Auto 6 layoff concerns show that 'people creating the value do not receive a proportionate amount of that value' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Expedition 33 lead writer says Grand Theft Auto 6 layoff concerns show that 'people creating the value do not receive a proportionate amount of that value'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-the-final-flush-mission-walkthrough-4f2d6fe215da",
+      "topic": "GTA 6 The Final Flush mission walkthrough",
+      "detected_at": "2026-11-22T10:18:40.682578+00:00",
+      "analysed_at": "2026-12-04T13:43:45.936149+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-final-flush-increase-maximum-stamina/",
+          "title": "GTA 6 The Final Flush mission walkthrough",
+          "evidence": "<article> <p>The Big Flush in GTA 6 is an optional mission, but it's well worth your time for a permanent stamina upgrade. You can start this <a href=\"https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/\"><u>GTA 6 mission</u></a> from <a href=\"https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/\"><u>Chapter 1</u></a> onwards, and once it's done it's incredibly useful reward will allow you to do energy-draining activities, like running and swimming, for longer. It's also just a fun side mission to do. After finding an odd poster in a men's bathroom stall, you are enlisted to help oddball Dr. Merle to prove his bizarre conspiracy theory that the government is stealing DNA from poop (which is seemingly based on a <a href=\"https://www.parismatch.com/poutine-malade-rumeur-ou-tumeur-2hmAUFDRVyJfJ6GdTJY5cX\"><u>real report about Putin</u></a>) and things only get stranger from there.</p><h2 class=\"article-body__section\" id=\"section-how-to-start-the-final-flush-mission-in-gta-6\"><span>How to start The Final Flush mission in GTA 6</span></h2><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wra"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 The Final Flush mission walkthrough",
+        "secondary_keywords": [
+          "GTA 6 The Final Flush mission walkthrough date de sortie",
+          "GTA 6 The Final Flush mission walkthrough plateformes",
+          "GTA 6 The Final Flush mission walkthrough gameplay",
+          "GTA 6 The Final Flush mission walkthrough guide",
+          "GTA 6 The Final Flush mission walkthrough avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 The Final Flush mission walkthrough"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-let-s-do-with-witches-what-i-did-with-assassins-ac-pion-655a8b7f4316",
+      "topic": "\"Let's do with witches what I did with Assassins!\": AC pioneer on making 1666: Amsterdam",
+      "detected_at": "2026-11-22T10:18:40.683034+00:00",
+      "analysed_at": "2026-12-04T13:43:45.936174+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/rpg/lets-do-with-witches-what-i-did-with-assassins-patrice-desilets-assassins-creed-pioneer-on-ongoing-making-of-1666-amsterdam/",
+          "title": "\"Let's do with witches what I did with Assassins!\": AC pioneer on making 1666: Amsterdam",
+          "evidence": "<article> <p>Patrice Désilets is known as the father of Assassin's Creed, but his newest baby is his entire world. Panache Digital Games' 1666 Amsterdam finally launched into Early Access in August 2026, the spoils of a <a href=\"https://www.gamesradar.com/patrice-desilets-sues-ubisoft-400k/\"><u>hard-won IP battle</u></a> between Désilets and former employer Ubisoft after he left the studio <a href=\"https://www.gamesradar.com/patrice-desilets-leaves-ubisoft-once-more/\"><u>for the last time</u></a> in 2013. The timing of its launch seems eerily prescient now that <a href=\"https://www.gamesradar.com/uk/assassins-creed-codename-hexe-guide/\"><u>Assassin's Creed Codename Hexe</u></a> – rumored to be Ubisoft's own witch trials-themed action-adventure – has been reportedly <a href=\"https://www.gamesradar.com/games/assassin-s-creed/assassins-creed-hexe-reportedly-delayed-by-a-year-while-ubisoft-is-apparently-making-another-ac-game-set-in-ancient-rome/\"><u>delayed by a year</u></a>. Having launched into Early Access before Hexe was given a proper reveal, 1666 Amsterdam feels like a bold statement, a flag on the moon of this particular space race: We were here first.</p><p>Speaking to me at G"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "\"Let's do with witches what I did with Assassins!\": AC pioneer on making 1666: Amsterdam",
+        "secondary_keywords": [
+          "\"Let's do with witches what I did with Assassins!\": AC pioneer on making 1666: Amsterdam date de sortie",
+          "\"Let's do with witches what I did with Assassins!\": AC pioneer on making 1666: Amsterdam plateformes",
+          "\"Let's do with witches what I did with Assassins!\": AC pioneer on making 1666: Amsterdam gameplay",
+          "\"Let's do with witches what I did with Assassins!\": AC pioneer on making 1666: Amsterdam guide",
+          "\"Let's do with witches what I did with Assassins!\": AC pioneer on making 1666: Amsterdam avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "\"Let's do with witches what I did with Assassins!\": AC pioneer on making 1666: Amsterdam"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-equipment-all-12-pieces-of-equipment-explained-an-fa0cf0e0bc2e",
+      "topic": "GTA 6 Equipment: All 12 pieces of equipment explained and how to unlock them",
+      "detected_at": "2026-11-22T10:18:40.683623+00:00",
+      "analysed_at": "2026-12-04T13:43:45.936215+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/all-gta-6-equipment-explained/",
+          "title": "GTA 6 Equipment: All 12 pieces of equipment explained and how to unlock them",
+          "evidence": "<article> <p>If you've been having a look around in the Progress section of the <a href=\"https://www.gamesradar.com/games/grand-theft-auto/gta-6-index-how-to-find-your-missions-objectives/\">GTA 6 Index</a>, you've most likely spotted the Equipment tab. There are 12 unique pieces of Equipment in GTA 6, all of it essential for finding new ways to explore the map and generally being a better criminal. </p><p>While all of the GTA 6 Equipment unlocks progressively throughout the main <a href=\"https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/\"><u>GTA 6 missions list</u></a>, if you're feeling a little impatient I'm here to help you understand what's coming later down the line. I'm going to detail what each piece of equipment does in GTA 6, how it can be used, and where it can be unlocked. </p><h2 class=\"article-body__section\" id=\"section-all-gta-6-equipment\"><span>All GTA 6 Equipment</span></h2><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"pTdNkh2uBj8pTUrQkDk67Y\" name=\"Grand Th"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 Equipment: All 12 pieces of equipment explained and how to unlock them",
+        "secondary_keywords": [
+          "GTA 6 Equipment: All 12 pieces of equipment explained and how to unlock them date de sortie",
+          "GTA 6 Equipment: All 12 pieces of equipment explained and how to unlock them plateformes",
+          "GTA 6 Equipment: All 12 pieces of equipment explained and how to unlock them gameplay",
+          "GTA 6 Equipment: All 12 pieces of equipment explained and how to unlock them guide",
+          "GTA 6 Equipment: All 12 pieces of equipment explained and how to unlock them avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 Equipment: All 12 pieces of equipment explained and how to unlock them"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-unreal-engine-6-to-jettison-key-scripting-feature-earli-6c4855dd97a8",
+      "topic": "Unreal Engine 6 to jettison key scripting feature earlier than planned in favor of AI coding",
+      "detected_at": "2026-11-22T20:49:51.120854+00:00",
+      "analysed_at": "2026-12-04T13:43:45.936239+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/gaming-industry/unreal-engine-6-to-jettison-key-scripting-feature-earlier-than-planned-in-favor-of-ai-coding/",
+          "title": "Unreal Engine 6 to jettison key scripting feature earlier than planned in favor of AI coding",
+          "evidence": "<article> <p>Unreal Engine 6 will not launch with the engine's long-standard Blueprints scripting system. The news came in a Friday, November 19 post on the <a href=\"https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6\" target=\"_blank\">Unreal Engine website</a>, written by Epic Games executive vice president of development, Marcus Wassmer. Here's Wassmer's top-level summary from the post:</p><p>Blueprints have not (and it appears, will not) be deprecated in Unreal Engine 5, and the company maintains that projects will still be easy to convert from UE5 to UE6. Wassmer cited a declining cost in AI task completion as one reason for this belief, as well as the team's ongoing, but apparently successful conversion of Fortnite's Blueprint library to UE6's Verse programming language through an AI-assisted process.</p><p>Blueprints are a widely-used feature of Unreal. Former Valve developer Chet Faliszek, an AI skeptic, has put out a <a href=\"https://youtu.be/-EPL0AxfHuc?si=iy2mcesNdpolt5rh\" target=\"_blank\">vlog on the subject</a>. Essentially, Faliszek argues that Blueprints (and features like them in other game engines) represent a middle ground between artistic a"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Unreal Engine 6 to jettison key scripting feature earlier than planned in favor of AI coding",
+        "secondary_keywords": [
+          "Unreal Engine 6 to jettison key scripting feature earlier than planned in favor of AI coding date de sortie",
+          "Unreal Engine 6 to jettison key scripting feature earlier than planned in favor of AI coding plateformes",
+          "Unreal Engine 6 to jettison key scripting feature earlier than planned in favor of AI coding gameplay",
+          "Unreal Engine 6 to jettison key scripting feature earlier than planned in favor of AI coding guide",
+          "Unreal Engine 6 to jettison key scripting feature earlier than planned in favor of AI coding avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Unreal Engine 6 to jettison key scripting feature earlier than planned in favor of AI coding"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-needed-a-dedicated-team-to-make-sure-all-its-diff-6a019cb3d961",
+      "topic": "GTA 6 needed a dedicated team to make sure all its different body types could share animations: 'It was a huge team effort'",
+      "detected_at": "2026-11-22T20:49:51.121037+00:00",
+      "analysed_at": "2026-12-04T13:43:45.936270+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-needed-a-dedicated-team-to-make-sure-all-its-different-body-types-could-share-animations-it-was-a-huge-team-effort/",
+          "title": "GTA 6 needed a dedicated team to make sure all its different body types could share animations: 'It was a huge team effort'",
+          "evidence": "<article> <p>We don't know precisely how big GTA 6's <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6s-multi-billion-dollar-budget-is-a-high-stakes-game-for-big-boys-only-take-two-boss-says-but-hes-cool-with-it/\" target=\"_blank\">\"big boy\" budget</a> was, but let's put aside the alarming excess of contemporary mass-consumption entertainment for a moment and talk about the real big boy: bulked up Jason. </p><p>While GTA 6's body morphing <a href=\"https://www.ign.com/articles/some-gta-6-players-think-max-weight-jason-and-lucia-arent-big-enough\" target=\"_blank\">might not go quite as far</a> (in terms of waistband measurements) as its predecessor San Andreas—or even a game like Fable 2—it does boast extensive variety of different body shapes among its cast, and making that work at such a high level of visual fidelity took an entire dedicated team.</p><p>In an interview <a href=\"https://www.ign.com/articles/how-rockstar-made-every-npc-feel-alive-in-gta-6\" target=\"_blank\">with IGN</a>, Rockstar vice president of animation Mark Tennant said it was an early decision in development to \"push the variation in character sizes and body types … This required us to establish a very ro"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 needed a dedicated team to make sure all its different body types could share animations: 'It was a huge team effort'",
+        "secondary_keywords": [
+          "GTA 6 needed a dedicated team to make sure all its different body types could share animations: 'It was a huge team effort' date de sortie",
+          "GTA 6 needed a dedicated team to make sure all its different body types could share animations: 'It was a huge team effort' plateformes",
+          "GTA 6 needed a dedicated team to make sure all its different body types could share animations: 'It was a huge team effort' gameplay",
+          "GTA 6 needed a dedicated team to make sure all its different body types could share animations: 'It was a huge team effort' guide",
+          "GTA 6 needed a dedicated team to make sure all its different body types could share animations: 'It was a huge team effort' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 needed a dedicated team to make sure all its different body types could share animations: 'It was a huge team effort'"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-05T11:11:11.322381+00:00",
+  "updated_at": "2026-12-05T22:00:30.773752+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -38284,6 +38284,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-players-swore-the-weather-system-was-broken-and-t-1e2e853f9cdb",
+      "topic": "GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions",
+      "detected_at": "2026-11-24T01:53:50.861808+00:00",
+      "analysed_at": "2026-12-05T22:00:30.773529+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-players-swore-the-weather-system-was-broken-and-the-latest-patch-has-confirmed-those-suspicions/",
+          "title": "GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions",
+          "evidence": "<article> <p>In my first 30 hours of <a href=\"https://www.pcgamer.com/grand-theft-auto-6/\">Grand Theft Auto 6</a>, I think I saw it rain once. And that was during a particularly gloomy main story mission where it felt like it was intentionally flipped on and not a serendipitous moment created by the game's weather system.</p><p>I was not alone in wondering what was up with the weather in Leonida. GTA 6 players have been <a href=\"https://www.reddit.com/r/GTA6/comments/1y1tigu/is_rain_bugged_in_gta_6_spoiler/\">confused by the lack of rain</a> and fog since day one, especially after Rockstar boasted about the kind of storms and hurricanes it can create to <a href=\"https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-features-tropical-storms-and-hurricanes\">Game Informer</a> in September.</p><p>Apparently, the questioning was justified: The weather system was broken and should now be fixed in a <a href=\"https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s\">new patch</a> that went out today.</p><p>\"Fixed an issue that resulted in weather not changing for extended periods,\" the patch notes say, c"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions",
+        "secondary_keywords": [
+          "GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions date de sortie",
+          "GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions plateformes",
+          "GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions gameplay",
+          "GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions guide",
+          "GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-former-dragon-age-boss-questions-whether-bioware-should-5c70bb6169cd",
+      "topic": "Former Dragon Age boss questions whether BioWare should have become 'a one project studio' dropping either Mass Effect or Dragon Age to survive EA",
+      "detected_at": "2026-11-24T01:53:50.862057+00:00",
+      "analysed_at": "2026-12-05T22:00:30.773595+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/gaming-industry/former-dragon-age-boss-questions-whether-bioware-should-have-become-a-one-project-studio-dropping-either-mass-effect-or-dragon-age-to-survive-ea/",
+          "title": "Former Dragon Age boss questions whether BioWare should have become 'a one project studio' dropping either Mass Effect or Dragon Age to survive EA",
+          "evidence": "<article> <p>Many are asking themselves how a legendary studio like BioWare, which is responsible for staples of the PC gaming genre like <a href=\"https://www.pcgamer.com/neverwinter-nights/\">Neverwinter Nights</a>, <a href=\"https://www.pcgamer.com/uk/star-wars-knights-of-the-old-republic/\">Star Wars: Knights of the Old Republic</a>, and the OG <a href=\"https://www.pcgamer.com/uk/games/rpg/baldurs-gate/\">Baldur's Gate</a>, alongside <a href=\"https://www.pcgamer.com/uk/games/action/mass-effect/\">Mass Effect</a> and <a href=\"https://www.pcgamer.com/uk/games/rpg/dragon-age/\">Dragon Age</a>, can be shuttered. </p><p>Former Dragon Age executive producer Mark Darrah has <a href=\"https://www.pcgamer.com/gaming-industry/dragon-ages-former-boss-explains-that-poor-management-from-ea-led-to-bioware-shutting-down-because-the-options-on-the-table-were-all-terrible/\">already explained how the studio was backed into a corner</a> by EA. Escalating financial pressure led to the poor decisions and subpar games we saw ahead of BioWare's closure. But what if it had all gone differently? Despite everything, Darrah does question whether there was a way for BioWare to survive under EA.</p><figure class=\""
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Former Dragon Age boss questions whether BioWare should have become 'a one project studio' dropping either Mass Effect or Dragon Age to survive EA",
+        "secondary_keywords": [
+          "Former Dragon Age boss questions whether BioWare should have become 'a one project studio' dropping either Mass Effect or Dragon Age to survive EA date de sortie",
+          "Former Dragon Age boss questions whether BioWare should have become 'a one project studio' dropping either Mass Effect or Dragon Age to survive EA plateformes",
+          "Former Dragon Age boss questions whether BioWare should have become 'a one project studio' dropping either Mass Effect or Dragon Age to survive EA gameplay",
+          "Former Dragon Age boss questions whether BioWare should have become 'a one project studio' dropping either Mass Effect or Dragon Age to survive EA guide",
+          "Former Dragon Age boss questions whether BioWare should have become 'a one project studio' dropping either Mass Effect or Dragon Age to survive EA avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Former Dragon Age boss questions whether BioWare should have become 'a one project studio' dropping either Mass Effect or Dragon Age to survive EA"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-cyberleek-releases-executable-for-gta-6-xbox-build-leak-024ad12099de",
+      "topic": "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects'",
+      "detected_at": "2026-11-24T01:53:50.862377+00:00",
+      "analysed_at": "2026-12-05T22:00:30.773624+00:00",
+      "scores": {
+        "durability": 25,
+        "search_intent": 25,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 84,
+      "decision": "WRITE",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-releases-executable-for-gta-6-xbox-build-leaked-last-week-the-torch-passes-to-the-open-source-recomp-and-emulation-projects/",
+          "title": "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects'",
+          "evidence": "<article> <p><a href=\"https://www.pcgamer.com/grand-theft-auto-6/\" target=\"_blank\">Grand Theft Auto 6</a> leaker Cyberleek appears to have followed through on their threat to release the executable of the Xbox build of GTA 6 they put into the wild last week, calling it \"an early Christmas gift\" for followers and explicitly linking the leak to efforts to recreate the game on PC: \"The torch passes to the open source recomp and emulation projects.\"</p><p>Cyberleek released a near-complete build of GTA 6 late last week, holding back only the main exe—the part that makes everything else run, basically—until either their crypto coin achieved a $15 million market cap, or November 23, whichever came first. The crypto missed badly, but time marches on, and so here we are.</p><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-image-block\" style=\"padding-top:59.58%;\"><img id=\"f4SX4ZkHU5hwD5FwPcFkWR\" name=\"cyber1\" alt=\"The exe is out. Always free. An early Christmas gift from CL. The torch passes to the open source recomp and emulation projects. Before trus"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects'",
+        "secondary_keywords": [
+          "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects' date de sortie",
+          "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects' plateformes",
+          "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects' gameplay",
+          "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects' guide",
+          "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Réponse evergreen fondée sur les sources vérifiées",
+        "suggested_title": "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-this-fan-made-map-shows-why-queen-s-domain-is-the-true--fdf955b14787",
+      "topic": "This fan-made map shows why Queen's Domain is the true GOTY, and you can even upload your save to it to track the things you have left to find",
+      "detected_at": "2026-11-24T01:53:50.862589+00:00",
+      "analysed_at": "2026-12-05T22:00:30.773648+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/rpg/this-fan-made-map-shows-why-queens-domain-is-the-true-goty-and-you-can-even-upload-your-save-to-it-to-track-the-things-you-have-left-to-find/",
+          "title": "This fan-made map shows why Queen's Domain is the true GOTY, and you can even upload your save to it to track the things you have left to find",
+          "evidence": "<article> <p>The world wants me to write more about Grand Theft Auto 6 and I bravely answer \"No\". Last week, I obtained 50% of the endings available in Queen's Domain, the best videogame to release in the year 2026. The next 50% require, well, a lot of nook-scouring and cranny-uncovering—many more hours of gameplay which I am preserving for myself as a Christmas holiday treat.</p><p>And when I do, I suspect I might make a little (just a little) use of this rad <a href=\"https://queensdomain.leny15.me/3d-en.html#ile\" target=\"_blank\">Queen's Domain map by a creator called Leny15</a>. Barely a week ago <a href=\"https://www.pcgamer.com/games/rpg/queens-domain-is-the-best-dark-souls-1-since-dark-souls-1/\">I wrote</a> that \"I suspect a cross-section of [Queen's Domain's] goliath, entwined map would make for a killer bit of wall art\". Well, I was right. Here it is and it looks rad as hell.</p><p>No, really. Even if you're not a Queen's Domain player—or maybe <em>especially </em>if you're not—take a look at this thing. It's one thing to wander these maps as a player, it's another to get a totally flexible birdseye view of how dense, twisty and interconnected they are. I will never stop bein"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "This fan-made map shows why Queen's Domain is the true GOTY, and you can even upload your save to it to track the things you have left to find",
+        "secondary_keywords": [
+          "This fan-made map shows why Queen's Domain is the true GOTY, and you can even upload your save to it to track the things you have left to find date de sortie",
+          "This fan-made map shows why Queen's Domain is the true GOTY, and you can even upload your save to it to track the things you have left to find plateformes",
+          "This fan-made map shows why Queen's Domain is the true GOTY, and you can even upload your save to it to track the things you have left to find gameplay",
+          "This fan-made map shows why Queen's Domain is the true GOTY, and you can even upload your save to it to track the things you have left to find guide",
+          "This fan-made map shows why Queen's Domain is the true GOTY, and you can even upload your save to it to track the things you have left to find avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "This fan-made map shows why Queen's Domain is the true GOTY, and you can even upload your save to it to track the things you have left to find"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-world-of-warcraft-forever-s-been-chasing-bugs-and-gold--081bf70cc120",
+      "topic": "World of Warcraft: Forever's been chasing bugs and gold exploits over the weekend—and now it turns out Sunder Armor might just not be working",
+      "detected_at": "2026-11-24T12:56:16.474304+00:00",
+      "analysed_at": "2026-12-05T22:00:30.773687+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-been-chasing-bugs-and-gold-exploits-over-the-weekend-and-now-it-turns-out-sunder-armor-might-just-not-be-working/",
+          "title": "World of Warcraft: Forever's been chasing bugs and gold exploits over the weekend—and now it turns out Sunder Armor might just not be working",
+          "evidence": "<article> <p><a href=\"https://www.pcgamer.com/world-of-warcraft-forever/\">World of Warcraft: Forever</a>'s absolutely had me enthralled, as per my <a href=\"https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-review/\">review</a> (and about 220+ hours of my actual life), but that's not to say there aren't issues. Over the weekend and going on into this week, Blizzard's had to play whack-a-mole with both exploits <em>and </em>what appears to be a long-standing bug affecting one of the tanking classes' core mechanics. </p><p>First, those exploits—players discovered that lockboxes contained a sort of quantum loot, in that the actual roll of the lockboxes seemed tied to the player peeking inside of them, rather than what was inside regardless. If you turned off auto-loot, you can open a lockbox without actually pulling the loot into your bag. Then, if you sent that lockbox to another player via mail, they'd get something different.</p><p>Essentially, players could simply play a game of mass pass-the-parcel to ensure favorable lockbox results, further busting up the economy after the Blackmaw Hold drama earlier this month. That's <a href=\"https://us.forums.blizzard.c"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "World of Warcraft: Forever's been chasing bugs and gold exploits over the weekend—and now it turns out Sunder Armor might just not be working",
+        "secondary_keywords": [
+          "World of Warcraft: Forever's been chasing bugs and gold exploits over the weekend—and now it turns out Sunder Armor might just not be working date de sortie",
+          "World of Warcraft: Forever's been chasing bugs and gold exploits over the weekend—and now it turns out Sunder Armor might just not be working plateformes",
+          "World of Warcraft: Forever's been chasing bugs and gold exploits over the weekend—and now it turns out Sunder Armor might just not be working gameplay",
+          "World of Warcraft: Forever's been chasing bugs and gold exploits over the weekend—and now it turns out Sunder Armor might just not be working guide",
+          "World of Warcraft: Forever's been chasing bugs and gold exploits over the weekend—and now it turns out Sunder Armor might just not be working avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "World of Warcraft: Forever's been chasing bugs and gold exploits over the weekend—and now it turns out Sunder Armor might just not be working"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-steam-revamps-its-marketplace-for-the-2nd-time-this-yea-ba844231a0ef",
+      "topic": "Steam revamps its marketplace for the 2nd time this year",
+      "detected_at": "2026-11-24T12:56:16.474629+00:00",
+      "analysed_at": "2026-12-05T22:00:30.773706+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/software/platforms/steam-revamps-its-marketplace-for-the-2nd-time-this-year/",
+          "title": "Steam revamps its marketplace for the 2nd time this year",
+          "evidence": "<article> <p>If you're normal, you probably never think about the Steam community market. If you're like me, you only touch it to sell the mountains of <a href=\"https://www.pcgamer.com/software/platforms/you-probably-have-like-usd100-in-steam-trading-cards-on-all-those-games-youve-never-played-and-you-can-get-it-without-ever-actually-launching-them/\">trading cards you get from idling</a>. If you're a true lunatic, you're running a roaring trade in <a href=\"https://www.pcgamer.com/uk/counter-strike-2/\">Counter-Strike 2</a> skins and are either unfathomably rich or trapped in a life of penury.</p><p>Either way, some news: Valve has been tinkering at the Steam marketplace again, and in an <a href=\"https://steamcommunity.com/games/593110/announcements/detail/678515036155545444\" target=\"_blank\">update yesterday</a> announced a rebuilt market home page that's slightly more pleasant to handle and look at, while being more personalised to the games you're actually playing. This is in addition to a set of changes to the market <a href=\"https://www.pcgamer.com/games/fps/valves-massive-update-to-the-steam-marketplace-must-be-working-because-a-gun-i-had-listed-on-there-for-years-just-sold-for-"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Steam revamps its marketplace for the 2nd time this year",
+        "secondary_keywords": [
+          "Steam revamps its marketplace for the 2nd time this year date de sortie",
+          "Steam revamps its marketplace for the 2nd time this year plateformes",
+          "Steam revamps its marketplace for the 2nd time this year gameplay",
+          "Steam revamps its marketplace for the 2nd time this year guide",
+          "Steam revamps its marketplace for the 2nd time this year avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Steam revamps its marketplace for the 2nd time this year"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-60-hours-in-gta-6-has-me-yearning-for-an-online-leonida-b940c1ddbc06",
+      "topic": "60 hours in GTA 6 has me yearning for an online Leonida",
+      "detected_at": "2026-11-24T12:56:16.475063+00:00",
+      "analysed_at": "2026-12-05T22:00:30.773729+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/60-hours-in-gta-6-has-me-yearning-for-an-online-leonida/",
+          "title": "60 hours in GTA 6 has me yearning for an online Leonida",
+          "evidence": "<article> <p>I honestly can't recall the last time I took such delight in existing within a virtual world as the way I have with <a href=\"https://www.pcgamer.com/uk/grand-theft-auto-6/\">Grand Theft Auto 6</a>'s Leonida. Rockstar has delivered on its promise of both breadth and depth—the map is <em>huge, </em>but utterly stuffed with detail. Large, open highways shrink into single lanes surrounded by construction that force me to slam the brakes. Sidewalks sparse with pedestrians eventually lead to densely packed retail areas, restaurants, and clubs. </p><p>Pockets of culture erupt all over: the sheer redneckery of Port Gellhorn, the Latin culture that permeates Little Cuba, and the affluent snootiness of Capri that has cops flinging microaggressions in every direction. You don't need to undertake any missions in these areas to understand the people that live here—Rockstar has nailed so much of the environmental storytelling and the conversations between NPCs you'll stumble on as you roam.</p><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-ima"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "60 hours in GTA 6 has me yearning for an online Leonida",
+        "secondary_keywords": [
+          "60 hours in GTA 6 has me yearning for an online Leonida date de sortie",
+          "60 hours in GTA 6 has me yearning for an online Leonida plateformes",
+          "60 hours in GTA 6 has me yearning for an online Leonida gameplay",
+          "60 hours in GTA 6 has me yearning for an online Leonida guide",
+          "60 hours in GTA 6 has me yearning for an online Leonida avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "60 hours in GTA 6 has me yearning for an online Leonida"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-world-of-warcraft-forever-review-the-first-proper-mmo-a-65847fca8cff",
+      "topic": "World of Warcraft: Forever review: The first proper MMO adventure I've been on in years",
+      "detected_at": "2026-11-24T12:56:16.476143+00:00",
+      "analysed_at": "2026-12-05T22:00:30.773748+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-review/",
+          "title": "World of Warcraft: Forever review: The first proper MMO adventure I've been on in years",
+          "evidence": "<article> <p><a href=\"https://www.pcgamer.com/world-of-warcraft-forever/\">World of Warcraft: Forever</a> has, much as the original World of Warcraft did back in 2004, completely consumed my life. I write about games for a living, mind, so the attention vortex it has wrought upon me is primarily professional obligation, rather than just irresponsibility. </p><div class=\"fancy-box\"><div class=\"fancy_box-title\">Need to know</div><div class=\"fancy_box_body\"><p class=\"fancy-box__body-text\"><strong>What is it?: </strong>A reimagining of 2004's World of Warcraft, with new balancing, lighting, dungeons, and items.<br /><strong>Expect to pay: </strong>A monthly subscription of $14.99/£10.99. Optional race and early-game zone behind a £25.99/$30 paywall.<br /><strong>Developer:</strong> Blizzard Entertainment<br /><strong>Publisher: </strong>Blizzard Entertainment<br /><strong>Reviewed on: </strong>NVIDIA GeForce RTX 3060, AMD Ryzen 7 5800 8-Core Processor, 16GB RAM, Force MP600 SSD<br /><strong>Multiplayer?: Yes</strong><br /><strong>Link: </strong><a data-analytics-id=\"inline-link\" href=\"https://worldofwarcraft.blizzard.com/en-gb/forever\" target=\"_blank\">Official site</a></p></div></div><p"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "World of Warcraft: Forever review: The first proper MMO adventure I've been on in years",
+        "secondary_keywords": [
+          "World of Warcraft: Forever review: The first proper MMO adventure I've been on in years date de sortie",
+          "World of Warcraft: Forever review: The first proper MMO adventure I've been on in years plateformes",
+          "World of Warcraft: Forever review: The first proper MMO adventure I've been on in years gameplay",
+          "World of Warcraft: Forever review: The first proper MMO adventure I've been on in years guide",
+          "World of Warcraft: Forever review: The first proper MMO adventure I've been on in years avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "World of Warcraft: Forever review: The first proper MMO adventure I've been on in years"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

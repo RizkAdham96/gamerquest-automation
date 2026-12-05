@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-04T22:11:13.498252+00:00",
+  "updated_at": "2026-12-05T11:11:11.322381+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -37972,6 +37972,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "GTA 6 The End of the Road: Should you swim for it, or choose no surrender?"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-girlfriend-simulator-complaints-are-real-at-first-29a3da899eff",
+      "topic": "GTA 6 \"girlfriend simulator\" complaints \"are real\" at first, ex-Rockstar lead says",
+      "detected_at": "2026-11-23T11:17:14.149790+00:00",
+      "analysed_at": "2026-12-05T11:11:11.322119+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-girlfriend-simulator-complaints-are-real-at-first-ex-rockstar-lead-says-but-chapter-2-is-where-the-grand-theft-auto-magic-kicks-in/",
+          "title": "GTA 6 \"girlfriend simulator\" complaints \"are real\" at first, ex-Rockstar lead says",
+          "evidence": "<article> <p>One former Rockstar Games lead has a revolutionary take about <a href=\"https://www.gamesradar.com/gta-6/\"><u>GTA 6</u></a> – \"it is good.\" But even though that may be the case, he reckons that \"the complaints are real\" in Chapter 1 from those suggesting that it \"doesn't feel like a sandbox\" and instead feels like a \"girlfriend simulator.\"</p><p>Obbe Vermeij worked at Rockstar Games between 1995 and 2009, serving as technical director on GTA 3, 4, Vice City, and San Andreas. Obviously, he'd left the studio well before GTA 6 started development (it might have been a long time coming, but it wasn't <em>that </em>long), so he's been playing through it alongside the rest of us.</p><p>\"It is good. Very good,\" he begins in <a href=\"https://x.com/ObbeVermeij/status/2124734093883527662\" target=\"_blank\"><u>a post on Twitter</u></a>. However, there's a \"but\" coming.</p><p>\"In chapter 1 (The first 8 hours or so) the game doesn't give you much choice,\" he continues. \"There are many tutorials, cut scenes, mandatory missions and the missions are basic. The complaints are real (realism over gameplay, girlfriend simulator, doesn't feel like a sandbox).\"</p><p>Opinions here do vary – I'"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 \"girlfriend simulator\" complaints \"are real\" at first, ex-Rockstar lead says",
+        "secondary_keywords": [
+          "GTA 6 \"girlfriend simulator\" complaints \"are real\" at first, ex-Rockstar lead says date de sortie",
+          "GTA 6 \"girlfriend simulator\" complaints \"are real\" at first, ex-Rockstar lead says plateformes",
+          "GTA 6 \"girlfriend simulator\" complaints \"are real\" at first, ex-Rockstar lead says gameplay",
+          "GTA 6 \"girlfriend simulator\" complaints \"are real\" at first, ex-Rockstar lead says guide",
+          "GTA 6 \"girlfriend simulator\" complaints \"are real\" at first, ex-Rockstar lead says avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 \"girlfriend simulator\" complaints \"are real\" at first, ex-Rockstar lead says"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-review-bomb-somehow-sees-zelda-ocarina-of-time-ca-26ea76cd8d1e",
+      "topic": "GTA 6 review bomb somehow sees Zelda: Ocarina of Time catch strays",
+      "detected_at": "2026-11-23T11:17:14.149938+00:00",
+      "analysed_at": "2026-12-05T11:11:11.322186+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-review-bomb-somehow-sees-zelda-ocarina-of-time-catch-strays/",
+          "title": "GTA 6 review bomb somehow sees Zelda: Ocarina of Time catch strays",
+          "evidence": "<article> <p><a href=\"https://www.gamesradar.com/gta-6/\">GTA 6</a> went on to smash records as the <a href=\"https://www.gamesradar.com/games/grand-theft-auto/gta-6-metacritic-score-makes-it-the-highest-rated-game-of-all-time-matching-the-og-zelda-ocarina-of-time/\">highest-rated game of all time</a> on Metacritic in just one day – but sorting by user reviews now paints a very different picture.</p><p>It all boils down to a \"review bomb\" of sorts, for those familiar with the term. If you're not, it looks like folks are leaving scathing scores of 0 and 1 without providing much reason aside from gripes with… well, what they perceive to be developers' political views (no, I will not elaborate further here – but they're all on <a href=\"https://www.metacritic.com/game/grand-theft-auto-vi/user-reviews/?platform=playstation-5\" target=\"_blank\">Metacritic</a>, free to read). <br /><br />There are some criticisms that Rockstar's game is console-exclusive here and there, too. That, and the game's <a href=\"https://www.gamesradar.com/games/grand-theft-auto/30fps-makes-sense-for-gta-6-tech-analyst-says-and-anything-above-that-would-be-asking-for-trouble-on-current-consoles/\">30 frame per second ca"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 review bomb somehow sees Zelda: Ocarina of Time catch strays",
+        "secondary_keywords": [
+          "GTA 6 review bomb somehow sees Zelda: Ocarina of Time catch strays date de sortie",
+          "GTA 6 review bomb somehow sees Zelda: Ocarina of Time catch strays plateformes",
+          "GTA 6 review bomb somehow sees Zelda: Ocarina of Time catch strays gameplay",
+          "GTA 6 review bomb somehow sees Zelda: Ocarina of Time catch strays guide",
+          "GTA 6 review bomb somehow sees Zelda: Ocarina of Time catch strays avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 review bomb somehow sees Zelda: Ocarina of Time catch strays"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-mcu-fans-think-ms-marvel-star-iman-vellani-will-return--56e29fbf81c2",
+      "topic": "MCU fans think Ms. Marvel star Iman Vellani will return in Avengers: Doomsday",
+      "detected_at": "2026-11-23T11:17:14.150061+00:00",
+      "analysed_at": "2026-12-05T11:11:11.322217+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/mcu-fans-think-ms-marvel-star-iman-vellani-will-return-in-avengers-doomsday-and-the-evidence-is-hiding-in-plain-sight-in-the-countdown-to-doomsday-podcast/",
+          "title": "MCU fans think Ms. Marvel star Iman Vellani will return in Avengers: Doomsday",
+          "evidence": "<article> <p>After weeks of Marvel's Countdown to <a href=\"https://www.gamesradar.com/uk/entertainment/marvel-movies/avengers-doomsday-release-date-cast-plot-trailer/\">Avengers: Doomsday</a> podcast airing on Disney Plus, Marvel fans have started to theorize that host and Ms. Marvel star Iman Vellani may actually be in the upcoming movie, and the evidence is hiding in plain sight. </p><p>One fan posted a screenshot of the podcast over on <a href=\"https://www.reddit.com/r/marvelstudios/comments/1y3bvrs/so_this_is_obviously_imans_doomsday_chair_and_she/\" target=\"_blank\">Reddit</a>, pointing out that Vellani is sitting on a black director's chair in every episode. Why is that important? Well, you may remember that rather lengthy <a href=\"https://www.gamesradar.com/news/live/mcu-announcement-marvel-live-stream-news/\">Avengers: Doomsday casting announcement</a>, which was live-streamed on Instagram, which revealed the bulk of the cast by panning over to directors' chairs with names printed on them.</p><p>Now fans think that Vellani is going to turn her chair around and reveal her casting in the final episode of <a href=\"https://www.youtube.com/playlist?list=PLPZ9ZDagBX0U\" target=\"_blank"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "MCU fans think Ms. Marvel star Iman Vellani will return in Avengers: Doomsday",
+        "secondary_keywords": [
+          "MCU fans think Ms. Marvel star Iman Vellani will return in Avengers: Doomsday date de sortie",
+          "MCU fans think Ms. Marvel star Iman Vellani will return in Avengers: Doomsday plateformes",
+          "MCU fans think Ms. Marvel star Iman Vellani will return in Avengers: Doomsday gameplay",
+          "MCU fans think Ms. Marvel star Iman Vellani will return in Avengers: Doomsday guide",
+          "MCU fans think Ms. Marvel star Iman Vellani will return in Avengers: Doomsday avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "MCU fans think Ms. Marvel star Iman Vellani will return in Avengers: Doomsday"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-avengers-doomsday-adds-one-more-cast-chair-reveal-and-i-3023f70fbc4f",
+      "topic": "Avengers: Doomsday adds one more cast chair reveal – and it's a potential Young Avenger",
+      "detected_at": "2026-11-23T11:17:14.150195+00:00",
+      "analysed_at": "2026-12-05T11:11:11.322258+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-adds-one-more-cast-chair-reveal-and-its-a-potential-young-avenger/",
+          "title": "Avengers: Doomsday adds one more cast chair reveal – and it's a potential Young Avenger",
+          "evidence": "<article> <p>The <a href=\"https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-release-date-cast-plot-trailer/\">Avengers: Doomsday</a> cast chair reveals show no signs of stopping as a possible Young Avenger joins the fray.</p><p>\"So, I'm here with my movie Hexed, but it looks like they delivered a chair from a different movie?\" Hailee Steinfeld, who plays Kate Bishop in the MCU, said in a new video posted by Marvel Studios on social media.</p><div class=\"instagram-embed\"><blockquote class=\"instagram-media\" data-instgrm-version=\"6\" style=\"width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><p><a href=\"https://www.instagram.com/p/DgEIM1quijm/\" target=\"_blank\">A post shared by Marvel Studios (@marvelstudios)</a></p><p>A photo posted by </p></blockquote></div><p>Steinfeld first played Kate Bishop in Disney Plus series Hawkeye, before making a post-credits appearance two years later as Kamala Khan began recruiting for a new, younger team in The Marvels. </p><p>Since then, there have been plenty of rumblings about Young Avengers turning up in full force around Avengers: Doomsday. Kathryn Newton's Cassie Lang is part of the cast, but no other prosp"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Avengers: Doomsday adds one more cast chair reveal – and it's a potential Young Avenger",
+        "secondary_keywords": [
+          "Avengers: Doomsday adds one more cast chair reveal – and it's a potential Young Avenger date de sortie",
+          "Avengers: Doomsday adds one more cast chair reveal – and it's a potential Young Avenger plateformes",
+          "Avengers: Doomsday adds one more cast chair reveal – and it's a potential Young Avenger gameplay",
+          "Avengers: Doomsday adds one more cast chair reveal – and it's a potential Young Avenger guide",
+          "Avengers: Doomsday adds one more cast chair reveal – and it's a potential Young Avenger avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Avengers: Doomsday adds one more cast chair reveal – and it's a potential Young Avenger"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-trump-claims-credit-for-jensen-huang-s-return-to-nvidia-c04d10702956",
+      "topic": "Trump claims credit for Jensen Huang's return to Nvidia, posts meme depicting Huang holding up a bra victoriously",
+      "detected_at": "2026-11-24T01:53:50.859911+00:00",
+      "analysed_at": "2026-12-05T11:11:11.322286+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/software/ai/trump-claims-credit-for-jensen-huangs-return-to-nvidia-posts-meme-depicting-huang-holding-up-a-bra-victoriously/",
+          "title": "Trump claims credit for Jensen Huang's return to Nvidia, posts meme depicting Huang holding up a bra victoriously",
+          "evidence": "<article> <p>US President Donald Trump <a href=\"https://www.cnbc.com/2026/11/23/cnbc-transcript-president-donald-trump-speaks-with-cnbcs-eamon-javers-and-squawk-on-the-street-today.html\" target=\"_blank\">told CNBC</a> on Monday that he personally \"convinced\" the Nvidia board to <a href=\"https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-has-been-reinstated-as-nvidia-ceo-i-take-this-responsibility-with-the-greatest-humility-and-renewed-commitment/\">reinstate Jensen Huang</a>.</p><p>Huang resigned as Nvidia CEO a little under two weeks ago after admitting to an extramarital affair with Alice Huang (no relation), who formerly controlled Singaporean tech company Megaspeed International and has been the subject of US national security concerns related to AI chip exports to China.</p><p>Following the admission, as well as reports of two other affairs with Nvidia employees, Huang resigned as Nvidia president, CEO, and board member. Last week, amid calls for Huang's return from tech CEOs and investors, the Nvidia board said firmly that it would not reinstate him.</p><p>Cue the It's Always Sunny in Philadelphia title card: The gang reinstated him. On Monday, the Nvidia board said t"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Trump claims credit for Jensen Huang's return to Nvidia, posts meme depicting Huang holding up a bra victoriously",
+        "secondary_keywords": [
+          "Trump claims credit for Jensen Huang's return to Nvidia, posts meme depicting Huang holding up a bra victoriously date de sortie",
+          "Trump claims credit for Jensen Huang's return to Nvidia, posts meme depicting Huang holding up a bra victoriously plateformes",
+          "Trump claims credit for Jensen Huang's return to Nvidia, posts meme depicting Huang holding up a bra victoriously gameplay",
+          "Trump claims credit for Jensen Huang's return to Nvidia, posts meme depicting Huang holding up a bra victoriously guide",
+          "Trump claims credit for Jensen Huang's return to Nvidia, posts meme depicting Huang holding up a bra victoriously avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Trump claims credit for Jensen Huang's return to Nvidia, posts meme depicting Huang holding up a bra victoriously"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-sony-gta-6-set-record-for-highest-number-of-concurrent--77e32e9938b0",
+      "topic": "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever",
+      "detected_at": "2026-11-24T01:53:50.860131+00:00",
+      "analysed_at": "2026-12-05T11:11:11.322311+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/sony-gta-6-set-record-for-highest-number-of-concurrent-players-for-any-game-on-playstation-ever/",
+          "title": "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever",
+          "evidence": "<article> <p>GTA 6 has been shattering records since before it came out, becoming the top-rated game in the history of Metacritic before it had the biggest entertainment launch (by dollars) in history. Sony is now joining in that victory lap by sharing GTA 6 milestones as they pertain to PlayStation.</p><p>\"More than 39 million unique players have experienced Jason and Lucia's story in Grand Theft Auto 6 on PlayStation 5,\" Sony content communications manager Tim Turi wrote in a <a href=\"https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/\" target=\"_blank\">blog post</a> today. That is a staggering number, especially considering GTA 6 also launched on Xbox and will <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-pc-release-date/\" target=\"_blank\">(eventually) hit PC</a>.</p><p>But that's not a sales record—Rockstar still has a ways to go to surpass <a href=\"https://www.pcgamer.com/gaming-industry/grand-theft-auto-5-averages-more-copies-sold-per-year-than-most-megahits-manage-in-their-entire-lifetime-with-a-total-of-230-million-since-2013/\">GTA 5's 230 million lifetime sales</a>. What is unprecedented,"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever",
+        "secondary_keywords": [
+          "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever date de sortie",
+          "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever plateformes",
+          "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever gameplay",
+          "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever guide",
+          "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-players-found-a-60-fps-glitch-but-it-s-too-unstab-0988bf66c40f",
+      "topic": "GTA 6 players found a '60 fps glitch', but it’s too unstable to stop me from wishing it was on PC already",
+      "detected_at": "2026-11-24T01:53:50.860405+00:00",
+      "analysed_at": "2026-12-05T11:11:11.322351+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-players-found-a-60-fps-glitch-but-its-too-unstable-to-stop-me-from-wishing-it-was-on-pc-already/",
+          "title": "GTA 6 players found a '60 fps glitch', but it’s too unstable to stop me from wishing it was on PC already",
+          "evidence": "<article> <p>Clever <a href=\"https://www.pcgamer.com/grand-theft-auto-6/\">Grand Theft Auto 6</a> players have found a glitch with the Xbox version of the game that allows players to forcibly remove Rockstar's 30 fps cap. But even though people claim the game jumps up to 60 fps, the actual performance is nowhere near as smooth, according to <a href=\"https://www.digitalfoundry.net/features/gta-6s-unlocked-frame-rate-glitch-tested-is-there-a-case-for-40fps\">Digital Foundry's</a> tests.</p><p>The glitch is surprisingly simple to perform: You just need to set the console's output to 60 Hz, load GTA 6, swap the output to 120 Hz, load a different game, and then use the Quick Resume feature to go back to GTA 6. For whatever reason, this forces the game to run above 30 fps, but not by much.</p><p>In Digital Foundry's testing, GTA 6 doesn't suddenly become a buttery smooth 60 fps dream. Instead, it has an average frame rate of about 36 fps and still drops below that number during particularly intense scenes, like in city areas or when multiple cars are exploding due to rocket launcher hijinks.</p><p>The most notable improvement is lower input lag when it manages to climb up to around 40 fps,"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 players found a '60 fps glitch', but it’s too unstable to stop me from wishing it was on PC already",
+        "secondary_keywords": [
+          "GTA 6 players found a '60 fps glitch', but it’s too unstable to stop me from wishing it was on PC already date de sortie",
+          "GTA 6 players found a '60 fps glitch', but it’s too unstable to stop me from wishing it was on PC already plateformes",
+          "GTA 6 players found a '60 fps glitch', but it’s too unstable to stop me from wishing it was on PC already gameplay",
+          "GTA 6 players found a '60 fps glitch', but it’s too unstable to stop me from wishing it was on PC already guide",
+          "GTA 6 players found a '60 fps glitch', but it’s too unstable to stop me from wishing it was on PC already avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 players found a '60 fps glitch', but it’s too unstable to stop me from wishing it was on PC already"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-god-of-war-laufey-star-deborah-ann-woll-will-reprise-th-ffe0540c9ac8",
+      "topic": "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show",
+      "detected_at": "2026-11-24T01:53:50.860615+00:00",
+      "analysed_at": "2026-12-05T11:11:11.322376+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/movies-tv/god-of-war-laufey-star-deborah-ann-woll-will-reprise-the-role-in-amazons-god-of-war-show/",
+          "title": "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show",
+          "evidence": "<article> <p>Deborah Ann Woll said she felt \"<a href=\"https://www.pcgamer.com/games/action/god-of-war-laufey-star-deborah-ann-woll-isnt-phased-by-the-negative-reactions-to-its-announcement-i-feel-totally-unbothered/\" target=\"_blank\">totally unbothered</a>\" by the small but vocal subset of gamers who were upset by the upcoming God of War: Laufey, and apparently she meant it—because today Amazon MGM Studios announced that she's going to play the same role in the live-action <a href=\"http://www.pcgamer.com/god-of-war/\" target=\"_blank\">God of War</a> series coming to Prime.</p><p>Just as in God of War: Laufey and its predecessor, God of War: Ragnarok, Woll—best known for playing Karen Page in Marvel's Daredevil, Defenders, and Punisher TV series, as well as a lengthy stint on True Blood as Jessica Hamby—will portray Faye, wife of Kratos and mother of Atreus. </p><p>\"Faye’s abrupt passing sets in motion the events of God of War,\" the announcement says. \"Along their journey, Kratos and Atreus discover secrets about Faye that make them wonder how well they truly knew her at all.\"</p><p>It's been a bumpy road for the God of War series. It was <a href=\"https://www.pcgamer.com/amazons-making"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show",
+        "secondary_keywords": [
+          "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show date de sortie",
+          "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show plateformes",
+          "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show gameplay",
+          "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show guide",
+          "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

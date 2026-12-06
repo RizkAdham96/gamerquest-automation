@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-06T10:53:26.192471+00:00",
+  "updated_at": "2026-12-06T22:04:00.692369+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -38908,6 +38908,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "Nvidia patch finally eradicates the SSD-hammering bug its last hotfix didn't actually fix"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-best-unique-weapons-to-grab-early-in-gta-6-get-yourself-b11b0d184dc5",
+      "topic": "Best unique weapons to grab early in GTA 6: Get yourself some silenced weapons without the price tag",
+      "detected_at": "2026-11-24T23:38:09.105655+00:00",
+      "analysed_at": "2026-12-06T22:04:00.692142+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+          "title": "Best unique weapons to grab early in GTA 6: Get yourself some silenced weapons without the price tag",
+          "evidence": "<article> <p>GTA 6 has a ton of unique weapon variants all with their own names and mods. They're all special custom builds of stock guns and weapons with unique skins, but some of them are way more worth the trouble to hunt down than others. You'll find some of them easily—every Ammu-Nation has a unique gun sitting out for you to buy. The best unique weapons are a little more hidden. There are treasure hunts and easter eggs and a whole lot that you'll grab by fighting your way through a gang hideout.</p><h2 class=\"article-body__section\" id=\"section-best-unique-weapons-to-get-early\"><span>Best unique weapons to get early</span></h2><h3 id=\"assassin-nipper-38\">⭐ <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-silenced-pistol-assassin-nipper/\">Assassin Nipper .38</a></h3><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"vFb5EmxDHT3kC7agWHpMcL\" name=\"Grand Theft Auto VI_20261123134953\" alt=\"Jason holds the Assassin Nipper pistol\" src=\"https://cdn.mos.cms.futurecdn.net/vFb5EmxDHT3kC7ag"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Best unique weapons to grab early in GTA 6: Get yourself some silenced weapons without the price tag",
+        "secondary_keywords": [
+          "Best unique weapons to grab early in GTA 6: Get yourself some silenced weapons without the price tag date de sortie",
+          "Best unique weapons to grab early in GTA 6: Get yourself some silenced weapons without the price tag plateformes",
+          "Best unique weapons to grab early in GTA 6: Get yourself some silenced weapons without the price tag gameplay",
+          "Best unique weapons to grab early in GTA 6: Get yourself some silenced weapons without the price tag guide",
+          "Best unique weapons to grab early in GTA 6: Get yourself some silenced weapons without the price tag avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Best unique weapons to grab early in GTA 6: Get yourself some silenced weapons without the price tag"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-how-to-steal-the-ocelot-bloodless-jugular-in-gta-6-693f8600108d",
+      "topic": "How to steal the Ocelot Bloodless Jugular in GTA 6",
+      "detected_at": "2026-11-24T23:38:09.105805+00:00",
+      "analysed_at": "2026-12-06T22:04:00.692195+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/",
+          "title": "How to steal the Ocelot Bloodless Jugular in GTA 6",
+          "evidence": "<article> <p>One of the cars Randy wants in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a> is the Ocelot Bloodless Jugular—and don't let the name fool you, its a slick and speedy ride that'll you'll be tempted to keep for yourself.</p><p>But Randy doesn't know the locations of many of the cars on his wishlist, and can't point you to the Ocelot Bloodless Jugular: you just need to keep an eye out for it. Luckily, we spotted it ourselves, so just follow the simple steps below to find it.</p><h2 class=\"article-body__section\" id=\"section-ocelot-bloodless-jugular-location\"><span>Ocelot Bloodless Jugular location</span></h2><iframe src=\"https://content.jwplatform.com/players/DrDF0CrF.html\" id=\"DrDF0CrF\" title=\"GTA 6 Ocelot Bloodless Jugular location\" width=\"3840\" height=\"2160\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>Head to <strong>Belville</strong>: It's a town in Leonard County, in the central eastern part of the map, a bit south of Lake Leonida and north of La Perle.</p><p>In the <strong>northern edge of Belville</strong> there's a little cluster of four homes laid out almost in an X pattern. The southernmost home"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "How to steal the Ocelot Bloodless Jugular in GTA 6",
+        "secondary_keywords": [
+          "How to steal the Ocelot Bloodless Jugular in GTA 6 date de sortie",
+          "How to steal the Ocelot Bloodless Jugular in GTA 6 plateformes",
+          "How to steal the Ocelot Bloodless Jugular in GTA 6 gameplay",
+          "How to steal the Ocelot Bloodless Jugular in GTA 6 guide",
+          "How to steal the Ocelot Bloodless Jugular in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "How to steal the Ocelot Bloodless Jugular in GTA 6"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-studio-founded-by-former-apex-legends-leaders-is-closin-0a152dd0acea",
+      "topic": "Studio founded by former Apex Legends leaders is closing without releasing a game",
+      "detected_at": "2026-11-24T23:38:09.106005+00:00",
+      "analysed_at": "2026-12-06T22:04:00.692225+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/gaming-industry/studio-founded-by-former-apex-legends-leaders-is-closing-without-releasing-a-game/",
+          "title": "Studio founded by former Apex Legends leaders is closing without releasing a game",
+          "evidence": "<article> <p>Gravity Well, an <a href=\"https://www.pcgamer.com/former-apex-legends-devs-launch-new-anti-crunch-studio/\" target=\"_blank\">\"anti-crunch\" studio</a> founded in 2020 by former Apex Legends executive producer Drew McCoy and lead software engineer Jon Shiring, is entering \"hibernation\" after losing funding for its game.</p><p>Gravity Well's launch in 2020 came with high hopes. Founded by veterans of Call of Duty, Titanfall, and Apex Legends, it made the health of the team \"an absolute top priority,\" McCoy said at the time. </p><p>\"That means we are anti-crunch. That means good compensation. That means everyone at Gravity Well has creative freedom, because when someone else makes all of the decisions, work isn't fun and the end product isn't as good.\"</p><p>But like so many other ambitious new studios launched around that time, it fell victim to the post-pandemic retrenchment and has effectively shuttered without releasing a game. The shutdown comes just a month after the studio <a href=\"https://bsky.app/profile/gravitywell.games/post/3mxacuwshz22c\" target=\"_blank\">laid off more than 40 people</a> in what it said was a \"fight for survival\" caused by the loss of funding. It "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Studio founded by former Apex Legends leaders is closing without releasing a game",
+        "secondary_keywords": [
+          "Studio founded by former Apex Legends leaders is closing without releasing a game date de sortie",
+          "Studio founded by former Apex Legends leaders is closing without releasing a game plateformes",
+          "Studio founded by former Apex Legends leaders is closing without releasing a game gameplay",
+          "Studio founded by former Apex Legends leaders is closing without releasing a game guide",
+          "Studio founded by former Apex Legends leaders is closing without releasing a game avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Studio founded by former Apex Legends leaders is closing without releasing a game"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-recomp-leaders-bail-out-as-take-two-cracks-down-o-ae2b45ec104e",
+      "topic": "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC",
+      "detected_at": "2026-11-24T23:38:09.106266+00:00",
+      "analysed_at": "2026-12-06T22:04:00.692257+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-recomp-leaders-bail-out-as-take-two-cracks-down-on-illicit-efforts-to-get-the-game-running-on-pc/",
+          "title": "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC",
+          "evidence": "<article> <p>Just a day after Grand Theft Auto 6 leaker Cyberleek <a href=\"https://www.pcgamer.com/games/grand-theft-auto/cyberleek-releases-executable-for-gta-6-xbox-build-leaked-last-week-the-torch-passes-to-the-open-source-recomp-and-emulation-projects/\" target=\"_blank\">released the executable</a> for the near-complete Xbox build of the game they dropped on Friday, at least two of the leads of Leonida, the biggest and best-known effort to recompile it to run on PC, have called it quits—seemingly under pressure from Take-Two and Rockstar.</p><p>The release of the exe made the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/cyberleek-drops-what-they-claim-is-a-near-complete-gta-6-xbox-build-online/\" target=\"_blank\">pirated Xbox build</a> effectively complete, and that opened the door for recomp projects to do their thing—that is, to leverage AI to quickly whip up a version of the game that will run on PC. Some hackers estimated it could be done within a week; Shayder, one of the lead developers on the Leonida project, said on X that followers could \"expect a lot of static recompilation work to be done soon.\"</p><p>In a separate message on the Leonida Discord, Shayder tempe"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC",
+        "secondary_keywords": [
+          "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC date de sortie",
+          "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC plateformes",
+          "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC gameplay",
+          "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC guide",
+          "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-we-re-giving-away-warhammer-40-000-dawn-of-war-4-comman-a1e647514d73",
+      "topic": "We're giving away Warhammer 40,000: Dawn of War 4 Commander Edition Steam codes",
+      "detected_at": "2026-11-24T23:38:09.106394+00:00",
+      "analysed_at": "2026-12-06T22:04:00.692283+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/rts/were-giving-away-warhammer-40-000-dawn-of-war-4-commander-edition-steam-codes/",
+          "title": "We're giving away Warhammer 40,000: Dawn of War 4 Commander Edition Steam codes",
+          "evidence": "<article> <p><a href=\"https://www.pcgamer.com/uk/dawn-of-war-4/\" target=\"_blank\">Dawn of War 4</a> is almost upon us, and we're conscripting some new recruits. We have five Steam codes for the Commander Edition to give away to our readers in the UK and US, and all you have to do is sign up to PC Gamer and hop on over to the code campaign on our <a href=\"https://www.pcgamer.com/giveaways/\" target=\"_blank\">giveaway page</a>. </p><p>The Commander Edition includes the base game, the Blood Ravens story prologue, access to a new faction and campaign expansion when they launch, and the official soundtrack. </p><p>In October, <a href=\"https://www.pcgamer.com/games/rts/ive-played-2-of-dawn-of-war-4s-campaigns-and-theyre-everything-i-hoped-theyd-be/\" target=\"_blank\">I played two of the game's campaigns</a>, and I had a ton of grimdark fun. As someone who tends to prefer campaigns and comp stomps to competitive multiplayer, I felt very well taken care of. But if you'd prefer to batter other human players, you can absolutely do that as well. </p><p>Dawn of War 4 launches on December 3, but with the Commander Edition you can start playing early, on November 30. Good luck!</p><div class=\"product"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "We're giving away Warhammer 40,000: Dawn of War 4 Commander Edition Steam codes",
+        "secondary_keywords": [
+          "We're giving away Warhammer 40,000: Dawn of War 4 Commander Edition Steam codes date de sortie",
+          "We're giving away Warhammer 40,000: Dawn of War 4 Commander Edition Steam codes plateformes",
+          "We're giving away Warhammer 40,000: Dawn of War 4 Commander Edition Steam codes gameplay",
+          "We're giving away Warhammer 40,000: Dawn of War 4 Commander Edition Steam codes guide",
+          "We're giving away Warhammer 40,000: Dawn of War 4 Commander Edition Steam codes avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "We're giving away Warhammer 40,000: Dawn of War 4 Commander Edition Steam codes"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-attention-strategy-rpg-sickos-the-fire-emblem-style-gam-87ece8e58ff1",
+      "topic": "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel",
+      "detected_at": "2026-11-24T23:38:09.106557+00:00",
+      "analysed_at": "2026-12-06T22:04:00.692309+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/rpg/attention-strategy-rpg-sickos-the-fire-emblem-style-game-that-captured-our-hearts-4-years-ago-is-back-with-a-sequel/",
+          "title": "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel",
+          "evidence": "<article> <div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"low\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/TCMfBEOvV-4\" allowfullscreen=\"\"></iframe></div></div><p>Four years ago (oh my god) strategy RPG <a href=\"https://www.pcgamer.com/symphony-of-war-the-nephilim-saga-review/\">Symphony of War: The Nephilim Saga</a> rather impressed our reviewer Jon Bolding. He wrote that \"novel tactical mechanics make this indie a contender for the best strategy RPG this year\". </p><p>Well, buckle up, 2027, because <a href=\"https://store.steampowered.com/app/2710210/Symphony_of_War_II_Dominion/\" target=\"_blank\">Symphony of War 2</a> has broken cover with a promise to release next year, and it's coming courtesy of the strategy sommeliers at publisher Hooded Horse, which I take as a very good sign.</p><p>SOW2 looks set to continue the Fire-Emblem-ish framework of its predecessor, tasking you with recruiting a gaggle of heroes to wage war with (and possibly compose symphonies, who's to say?) in \"a world filled with political intrigue, betrayal, and tense, large-scale tactical battles\". Which is a lot like our world, really.</p><p>It all l"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel",
+        "secondary_keywords": [
+          "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel date de sortie",
+          "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel plateformes",
+          "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel gameplay",
+          "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel guide",
+          "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-s-best-lore-drops-happen-when-you-re-chilling-wit-28528944c38b",
+      "topic": "GTA 6's best lore drops happen when you're chilling with your partner, so stop leaving them at home all the time",
+      "detected_at": "2026-11-25T11:43:40.402102+00:00",
+      "analysed_at": "2026-12-06T22:04:00.692334+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6s-best-lore-drops-happen-when-youre-chilling-with-your-partner-so-stop-leaving-them-at-home-all-the-time/",
+          "title": "GTA 6's best lore drops happen when you're chilling with your partner, so stop leaving them at home all the time",
+          "evidence": "<article> <p>My real relationship be damned, this last week has been all about playing cupid in Grand Theft Auto 6. I've become utterly invested in keeping Jason and Lucia in love, which means a lot of my time in the game has been spent doing things with my partner in tow. Hitting the gym, inviting them out for a late-night bite, robbing a few jewellery stores. You know, couple things. Things couples do.</p><p>And, as people tend to do when they're spending a lot of time together, Jason and Lucia talk. A lot. And you know what? Some of the best nuggets of information about their lives—both their time spent together before the events of the game, and their own individual lives before meeting one another—are tucked away in these interactions that fill the game's quieter moments.</p><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"qXq3E8NKHzC2dgtb2ddH6D\" name=\"1a1fe437a6f31-screenshotUrl\" alt=\"Relaxing in GTA 6\" src=\"https://cdn.mos.cms.futurecdn.net/qXq3E8NKHzC2dgtb2ddH6D-1920-80.jpg\" mos=\"\" alig"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6's best lore drops happen when you're chilling with your partner, so stop leaving them at home all the time",
+        "secondary_keywords": [
+          "GTA 6's best lore drops happen when you're chilling with your partner, so stop leaving them at home all the time date de sortie",
+          "GTA 6's best lore drops happen when you're chilling with your partner, so stop leaving them at home all the time plateformes",
+          "GTA 6's best lore drops happen when you're chilling with your partner, so stop leaving them at home all the time gameplay",
+          "GTA 6's best lore drops happen when you're chilling with your partner, so stop leaving them at home all the time guide",
+          "GTA 6's best lore drops happen when you're chilling with your partner, so stop leaving them at home all the time avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6's best lore drops happen when you're chilling with your partner, so stop leaving them at home all the time"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-analyst-estimates-call-of-duty-lost-44-of-its-players-w-7afd1e6cf4e2",
+      "topic": "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back",
+      "detected_at": "2026-11-25T11:43:40.402358+00:00",
+      "analysed_at": "2026-12-06T22:04:00.692361+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/gaming-industry/analyst-says-call-of-duty-lost-an-estimated-44-percent-of-its-players-when-gta-6-came-out-and-unlike-fans-of-its-live-service-competitors-theyve-been-slow-to-come-back/",
+          "title": "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back",
+          "evidence": "<article> <p>Sony has been crowing about Grand Theft Auto 6 setting a <a href=\"https://www.pcgamer.com/games/grand-theft-auto/sony-gta-6-set-record-for-highest-number-of-concurrent-players-for-any-game-on-playstation-ever/\">new record for concurrent PlayStation players</a>, which isn't bad for a game that's currently only singleplayer. It isn't just beating the records set by the giants of multiplayer gaming back when they released, though. It's also eating their lunch right now.</p><p><a href=\"https://alineaanalytics.substack.com/p/gta-6-sells-449m-copies-makes-40b\">Alinea Analytics</a> reports that Call of Duty, Fortnite, and EA Sports FC 27 all saw their number of daily active users drop when GTA 6 released. \"Call of Duty got it the worst of the three,\" Alinea's head of market analysis Rhys Elliott wrote, \"dropping 42% from an average of 7.5M DAUs to 4.4M\" according to the company's estimates.</p><p>Fortnite only lost 28% of its players, the firm claims, with an estimated five million of them choosing to buy groceries and fix the stairs instead of parachuting out of a bus over the weekend, and EA Sports FC 27 suffered a similar loss. \"FC 27's DAUs dropped by about 27% when GTA 6"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back",
+        "secondary_keywords": [
+          "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back date de sortie",
+          "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back plateformes",
+          "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back gameplay",
+          "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back guide",
+          "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

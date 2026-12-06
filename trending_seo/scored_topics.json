@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-05T22:00:30.773752+00:00",
+  "updated_at": "2026-12-06T10:53:26.192471+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -38596,6 +38596,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "World of Warcraft: Forever review: The first proper MMO adventure I've been on in years"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-jensen-huang-has-been-reinstated-as-nvidia-ceo-i-take-t-beaac6ab22e6",
+      "topic": "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment'",
+      "detected_at": "2026-11-24T12:56:16.476788+00:00",
+      "analysed_at": "2026-12-06T10:53:26.192326+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-has-been-reinstated-as-nvidia-ceo-i-take-this-responsibility-with-the-greatest-humility-and-renewed-commitment/",
+          "title": "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment'",
+          "evidence": "<article> <p>Nvidia has reinstated its disgraced former CEO and leather jacket collector Jensen Huang as president, CEO, and director of its board, according to a press release today.</p><p>Huang, who co-founded Nvidia back in 1993, was forced to <a href=\"https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-resigns-cfo-colette-kress-appointed-interim-ceo-at-nvidia/\">resign from his positions</a> at the company earlier this month, after it came to light he had an affair with a Chinese businesswoman named Alice Huang, a former executive at Singaporean tech firm Megaspeed International who was suspected by US intelligence of being an asset of the Chinese Ministry of State Security. Huang also reportedly carried out two additional affairs with Nvidia employees. </p><p>He was replaced by Nvidia CFO Colette Kress as interim CEO. The Nvidia board initially responded to pressure from tech industry leaders to bring Huang back with a statement that <a href=\"https://www.pcgamer.com/software/ai/jensen-huang-isnt-coming-back-says-nvidia-board/\">he would not be reinstated</a>. He has now been reinstated.</p><p>\"Nvidia today announced that effective immediately, Jensen Huang has been rein"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment'",
+        "secondary_keywords": [
+          "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment' date de sortie",
+          "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment' plateformes",
+          "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment' gameplay",
+          "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment' guide",
+          "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-dragon-age-s-former-boss-says-that-poor-management-from-cab46d2138db",
+      "topic": "Dragon Age's former boss says that poor management from EA led to BioWare shutting down because 'the options on the table were all terrible'",
+      "detected_at": "2026-11-24T12:56:16.477029+00:00",
+      "analysed_at": "2026-12-06T10:53:26.192373+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/gaming-industry/dragon-ages-former-boss-explains-that-poor-management-from-ea-led-to-bioware-shutting-down-because-the-options-on-the-table-were-all-terrible/",
+          "title": "Dragon Age's former boss says that poor management from EA led to BioWare shutting down because 'the options on the table were all terrible'",
+          "evidence": "<article> <p>Last month we got the devastating news that BioWare, the legendary studio that brought us <a href=\"https://www.pcgamer.com/uk/games/action/mass-effect/\">Mass Effect</a>, <a href=\"https://www.pcgamer.com/uk/games/rpg/dragon-age/\">Dragon Age</a>, and classics like <a href=\"https://www.pcgamer.com/neverwinter-nights/\">Neverwinter Nights</a>, <a href=\"https://www.pcgamer.com/uk/star-wars-knights-of-the-old-republic/\">Star Wars: Knights of the Old Republic</a>, and the OG <a href=\"https://www.pcgamer.com/uk/games/rpg/baldurs-gate/\">Baldur's Gate</a> was <a href=\"https://www.pcgamer.com/gaming-industry/rip-bioware-ea-has-shut-down-the-legendary-rpg-developer/\">being shut down</a>. <br /><br />The decision was made by EA, just a year after it was <a href=\"https://www.pcgamer.com/uk/gaming-industry/the-deal-is-done-electronic-arts-is-now-officially-owned-by-saudi-arabia/\">acquired by a consortium</a> made up of Saudi Arabia's Public Investment Fund and investment firms Silver Lake and Affinity Partners (owned by the son-in-law of US president Donald Trump, Jared Kushner). </p><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-wi"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Dragon Age's former boss says that poor management from EA led to BioWare shutting down because 'the options on the table were all terrible'",
+        "secondary_keywords": [
+          "Dragon Age's former boss says that poor management from EA led to BioWare shutting down because 'the options on the table were all terrible' date de sortie",
+          "Dragon Age's former boss says that poor management from EA led to BioWare shutting down because 'the options on the table were all terrible' plateformes",
+          "Dragon Age's former boss says that poor management from EA led to BioWare shutting down because 'the options on the table were all terrible' gameplay",
+          "Dragon Age's former boss says that poor management from EA led to BioWare shutting down because 'the options on the table were all terrible' guide",
+          "Dragon Age's former boss says that poor management from EA led to BioWare shutting down because 'the options on the table were all terrible' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Dragon Age's former boss says that poor management from EA led to BioWare shutting down because 'the options on the table were all terrible'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-how-to-steal-the-schafter-v12-in-gta-6-9d592be97e16",
+      "topic": "How to steal the Schafter V12 in GTA 6",
+      "detected_at": "2026-11-24T12:56:16.477241+00:00",
+      "analysed_at": "2026-12-06T10:53:26.192391+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-schafter-v12/",
+          "title": "How to steal the Schafter V12 in GTA 6",
+          "evidence": "<article> <iframe src=\"https://content.jwplatform.com/players/dAkte4Eu.html\" id=\"dAkte4Eu\" title=\"GTA 6 - Stealing The Schafter V12\" width=\"1920\" height=\"1080\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>Stealing the Schafter V12 in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a> is one of the car theft missions you'll have to complete to gain Raul's trust, but similar to the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-bf-bandito-location/\" target=\"_blank\">BF Bandito</a> or <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-declasse-vamos-code/\" target=\"_blank\">Declasse Vamos</a>, it's a little tricky. Make sure to grab the silenced pistol from the trunk of the car outside—not necessarily because you'll need it, but because it's a handy weapon to have.</p><p>Now, as you can see in the video above, you can get into the chop shop by climbing up the van around back and then onto the roof. I'd then suggest dropping down on the right side, where there are few enemies, knocking out the guy sitting by the gate, then opening it by hitting the left button.</p><p>Sneak back towards the centre of "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "How to steal the Schafter V12 in GTA 6",
+        "secondary_keywords": [
+          "How to steal the Schafter V12 in GTA 6 date de sortie",
+          "How to steal the Schafter V12 in GTA 6 plateformes",
+          "How to steal the Schafter V12 in GTA 6 gameplay",
+          "How to steal the Schafter V12 in GTA 6 guide",
+          "How to steal the Schafter V12 in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "How to steal the Schafter V12 in GTA 6"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-s-treatment-of-women-has-not-been-good-says-rocksta-70afd4be2708",
+      "topic": "GTA's treatment of women 'has not been good', says Rockstar vet delighted by 'long overdue' female protagonist in GTA 6",
+      "detected_at": "2026-11-24T12:56:16.477458+00:00",
+      "analysed_at": "2026-12-06T10:53:26.192408+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gtas-treatment-of-women-has-not-been-good-says-rockstar-vet-delighted-by-long-overdue-female-protagonist-in-gta-6/",
+          "title": "GTA's treatment of women 'has not been good', says Rockstar vet delighted by 'long overdue' female protagonist in GTA 6",
+          "evidence": "<article> <p>Lots of people will tell you that Grand Theft Auto 6's Lucia Caminos marks the series' first female protagonist. Lots of people are, of course, wrong. GTA 1 had eight selectable protagonists, four of whom were women, while GTA 2 for the Game Boy Color let you play protags Candy or Gretchen (along with a bunch of other men) in addition to the PlayStation game's default Claude Speed.</p><p>That vital pedantry out of the way, it's undeniable that Lucia is GTA's first female protagonist since the series became the culture-swallowing goliath it is today. In a chat with <a href=\"https://www.cbc.ca/radio/asithappens/grand-theft-auto-evolution-9.7428823\">CBC's As It Happens</a>, GTA OG Brian Baglow said he reckons it's \"long, long overdue\".</p><p>Baglow, credited as a writer on the original GTA and who served as \"head of propaganda and indoctrination\" at DMA Design (the studio that would become Rockstar North) in the '90s, said that back in the day of GTA 1, the devs didn't even have a script. \"We started with a tech demo, a way of moving around a city… I came in to actually add the story, add the script, after the levels had been built\". </p><p>That was mostly a process of, s"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA's treatment of women 'has not been good', says Rockstar vet delighted by 'long overdue' female protagonist in GTA 6",
+        "secondary_keywords": [
+          "GTA's treatment of women 'has not been good', says Rockstar vet delighted by 'long overdue' female protagonist in GTA 6 date de sortie",
+          "GTA's treatment of women 'has not been good', says Rockstar vet delighted by 'long overdue' female protagonist in GTA 6 plateformes",
+          "GTA's treatment of women 'has not been good', says Rockstar vet delighted by 'long overdue' female protagonist in GTA 6 gameplay",
+          "GTA's treatment of women 'has not been good', says Rockstar vet delighted by 'long overdue' female protagonist in GTA 6 guide",
+          "GTA's treatment of women 'has not been good', says Rockstar vet delighted by 'long overdue' female protagonist in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA's treatment of women 'has not been good', says Rockstar vet delighted by 'long overdue' female protagonist in GTA 6"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-laptop-password-and-where-to-find-auntie-s-place--cdcad346afd8",
+      "topic": "GTA 6 laptop password and where to find Auntie's Place in La Perle",
+      "detected_at": "2026-11-24T12:56:16.477786+00:00",
+      "analysed_at": "2026-12-06T10:53:26.192422+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
+          "title": "GTA 6 laptop password and where to find Auntie's Place in La Perle",
+          "evidence": "<article> <figure role=\"gallery\"><figure><img src=\"https://cdn.mos.cms.futurecdn.net/uU9NhQWnK8XAEL38pBmBnf-1920-80.jpg\" alt=\"GTA 6 laptop password - Class of '15 reunion\" /><figcaption>Examine the drawing beside the bed and flip it around<small role=\"credit\">Rockstar</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/smHDVw4DwmtTyVBsVDBn6g-1920-80.jpg\" alt=\"GTA 6 laptop password - Side table\" /><figcaption>Also look at the dog certificate on the table near the entrance<small role=\"credit\">Rockstar</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/umuPFHxwfd7fRF7Xuqghpf-1920-80.jpg\" alt=\"GTA 6 laptop password - Muffins\" /><figcaption>Her dog's name is Muffins<small role=\"credit\">Rockstar</small></figcaption></figure></figure><p>If you've looked around the apartment you inherited from Vanessa in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\">GTA 6</a>'s third chapter, you might've noticed her abandoned laptop in the bedroom requires a password. You can't manually enter it, you have to choose from a series of guesses.</p><p>Rather than just endlessly inputting random options, you can find the password"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 laptop password and where to find Auntie's Place in La Perle",
+        "secondary_keywords": [
+          "GTA 6 laptop password and where to find Auntie's Place in La Perle date de sortie",
+          "GTA 6 laptop password and where to find Auntie's Place in La Perle plateformes",
+          "GTA 6 laptop password and where to find Auntie's Place in La Perle gameplay",
+          "GTA 6 laptop password and where to find Auntie's Place in La Perle guide",
+          "GTA 6 laptop password and where to find Auntie's Place in La Perle avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 laptop password and where to find Auntie's Place in La Perle"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-kit-car-locations-how-to-restore-the-fourth-car-f-1c0d91ea540b",
+      "topic": "GTA 6 Kit Car locations: How to restore the fourth car for Wyman",
+      "detected_at": "2026-11-24T12:56:16.478168+00:00",
+      "analysed_at": "2026-12-06T10:53:26.192435+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kit-car-locations/",
+          "title": "GTA 6 Kit Car locations: How to restore the fourth car for Wyman",
+          "evidence": "<article> <p>The <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a> Kit Car locations are spread all over Leonida, making your search to repair Wyman's fourth car significantly more involved than the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/\" target=\"_blank\">Transgressor</a>, <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-riata-locations/\" target=\"_blank\">Riata</a>, or even the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-mamba-gt-locations/\" target=\"_blank\">Mamba GT</a>. There are five whole cars to scan with the WAiNK It app, but it's well worth it, because the Kit Car is super fast and stylish.</p><p>It's worth noting that you'll need to <strong>complete the Chapter 3 </strong><a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/\" target=\"_blank\"><strong>mission</strong></a><strong>, Meet the Heders, to acquire the cut-off tool </strong>(since one of the Kit Cars is in a locked shipping container). After the Kit Car, there's one additional vehicle in the Classic Car Collection, the Deviant, but it doesn't actually require a collectible hu"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 Kit Car locations: How to restore the fourth car for Wyman",
+        "secondary_keywords": [
+          "GTA 6 Kit Car locations: How to restore the fourth car for Wyman date de sortie",
+          "GTA 6 Kit Car locations: How to restore the fourth car for Wyman plateformes",
+          "GTA 6 Kit Car locations: How to restore the fourth car for Wyman gameplay",
+          "GTA 6 Kit Car locations: How to restore the fourth car for Wyman guide",
+          "GTA 6 Kit Car locations: How to restore the fourth car for Wyman avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 Kit Car locations: How to restore the fourth car for Wyman"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-the-difference-between-the-witcher-3-and-witcher-4-will-01e9b35ac353",
+      "topic": "The difference between The Witcher 3 and Witcher 4 will be 'comparable' to that of GTA 5 and GTA 6, CD Projekt boss says: 'I mean, it's been 11 years'",
+      "detected_at": "2026-11-24T23:38:09.104221+00:00",
+      "analysed_at": "2026-12-06T10:53:26.192453+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-difference-between-the-witcher-3-and-witcher-4-will-be-comparable-to-that-of-gta-5-and-gta-6-cd-projekt-boss-says-i-mean-its-been-11-years/",
+          "title": "The difference between The Witcher 3 and Witcher 4 will be 'comparable' to that of GTA 5 and GTA 6, CD Projekt boss says: 'I mean, it's been 11 years'",
+          "evidence": "<article> <p>CD Projekt made its <a href=\"https://www.cdprojekt.com/en/wp-content/uploads-en/2026/05/cd-projekt-group-presentation-q1-2026-2.pdf\" target=\"_blank\">Q3 2026 financial report</a> today, and there's not a whole lot to see: The Witcher 3 remaster was a big hit, work on <a href=\"https://www.pcgamer.com/games/rpg/cyberpunk-2-which-is-now-officially-called-cyberpunk-2-has-entered-pre-production-but-dont-expect-it-out-before-2030/\" target=\"_blank\">Cyberpunk 2</a> and <a href=\"https://www.pcgamer.com/the-witcher-4/\" target=\"_blank\">The Witcher 4</a> is ticking along, and everyone really liked Cyberpunk: Edgerunners 2. </p><p>Perhaps understandably, a number of questions in the subsequent <a href=\"https://www.youtube.com/watch?v=fJ3IQlHyg78\" target=\"_blank\">investors call</a> put the focus on Grand Theft Auto 6. While CD Projekt joint CEO Michał Nowakowski didn't go too deep on the topic, he did say that the upcoming Witcher 4 will be comparable to GTA 6 in at least one way.</p><p>\"Obviously, this is a call about us, not about Rockstar, but I do understand the connection here,\" Nowakowski said when asked if The Witcher 4 will represent a technological leap over its predecessor "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "The difference between The Witcher 3 and Witcher 4 will be 'comparable' to that of GTA 5 and GTA 6, CD Projekt boss says: 'I mean, it's been 11 years'",
+        "secondary_keywords": [
+          "The difference between The Witcher 3 and Witcher 4 will be 'comparable' to that of GTA 5 and GTA 6, CD Projekt boss says: 'I mean, it's been 11 years' date de sortie",
+          "The difference between The Witcher 3 and Witcher 4 will be 'comparable' to that of GTA 5 and GTA 6, CD Projekt boss says: 'I mean, it's been 11 years' plateformes",
+          "The difference between The Witcher 3 and Witcher 4 will be 'comparable' to that of GTA 5 and GTA 6, CD Projekt boss says: 'I mean, it's been 11 years' gameplay",
+          "The difference between The Witcher 3 and Witcher 4 will be 'comparable' to that of GTA 5 and GTA 6, CD Projekt boss says: 'I mean, it's been 11 years' guide",
+          "The difference between The Witcher 3 and Witcher 4 will be 'comparable' to that of GTA 5 and GTA 6, CD Projekt boss says: 'I mean, it's been 11 years' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "The difference between The Witcher 3 and Witcher 4 will be 'comparable' to that of GTA 5 and GTA 6, CD Projekt boss says: 'I mean, it's been 11 years'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-nvidia-patch-finally-eradicates-the-ssd-hammering-bug-i-b48b8decdc9e",
+      "topic": "Nvidia patch finally eradicates the SSD-hammering bug its last hotfix didn't actually fix",
+      "detected_at": "2026-11-24T23:38:09.104425+00:00",
+      "analysed_at": "2026-12-06T10:53:26.192468+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-patch-finally-eradicates-the-ssd-hammering-bug-its-last-hotfix-didnt-actually-fix/",
+          "title": "Nvidia patch finally eradicates the SSD-hammering bug its last hotfix didn't actually fix",
+          "evidence": "<article> <p>Nvidia's latest GeForce Game Ready driver, version <a href=\"https://www.nvidia.com/en-us/geforce/drivers/details/288690/\">621.40</a>, is out now. \"This new Game Ready Driver provides the best gaming experience for Warhammer 40,000: Dawn of War 4, and Assetto Corsa Rally,\" the notes say, \"and the addition of DLSS 5 with 3D-Guided Neural Rendering to Where Winds Meet.\"</p><p>Which is kind of burying the lead. This patch is really a hotfix for a hotfix, an update that finally addresses the <a href=\"https://www.pcgamer.com/hardware/graphics-cards/pc-gamers-notice-nvidias-drivers-hammering-their-ssds-with-tens-of-gb-hr-of-unnecessary-writes-revert-to-621-01-asap/\">bug with previous driver packages</a> that had them pointlessly rewriting a log file over and over, quickly adding up to tens of GB every hour and potentially damaging SSDs nobody can afford to replace any more.</p><p>Over the weekend Nvidia released a hotfix that supposedly caught the bug, only for users to discover it <a href=\"https://www.pcgamer.com/hardware/graphics-cards/nvidia-released-a-hotfix-for-its-driver-hammering-your-ssd-but-it-doesnt-actually-work/\">merely delayed its onset</a>. Rather than setting i"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Nvidia patch finally eradicates the SSD-hammering bug its last hotfix didn't actually fix",
+        "secondary_keywords": [
+          "Nvidia patch finally eradicates the SSD-hammering bug its last hotfix didn't actually fix date de sortie",
+          "Nvidia patch finally eradicates the SSD-hammering bug its last hotfix didn't actually fix plateformes",
+          "Nvidia patch finally eradicates the SSD-hammering bug its last hotfix didn't actually fix gameplay",
+          "Nvidia patch finally eradicates the SSD-hammering bug its last hotfix didn't actually fix guide",
+          "Nvidia patch finally eradicates the SSD-hammering bug its last hotfix didn't actually fix avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Nvidia patch finally eradicates the SSD-hammering bug its last hotfix didn't actually fix"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

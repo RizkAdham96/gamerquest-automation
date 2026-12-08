@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-07T12:07:27.286268+00:00",
+  "updated_at": "2026-12-08T03:48:26.232747+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -39532,6 +39532,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "Warhammer Survivors update buffs XP and weapons, nerfs those damn Beasts of Nurgle"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-as-the-us-treasury-suffers-a-cybersecurity-breach-its-c-1cd284db418c",
+      "topic": "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone",
+      "detected_at": "2026-11-25T23:19:08.172737+00:00",
+      "analysed_at": "2026-12-08T03:48:26.232600+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/software/ai/as-the-us-treasury-suffers-a-cybersecurity-breach-its-chief-tech-guy-is-vibecoding-a-civilization-clone/",
+          "title": "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone",
+          "evidence": "<article> <p>This week, amidst ongoing service disruptions, the US Treasury Department's Financial Crimes Enforcement Network (FinCEN) disclosed that it is \"investigating a cybersecurity incident that resulted in unauthorized access to a limited subset of its systems.\" The bureau, which collects and analyzes transaction data to combat financial crimes, says it has taken some of <a href=\"https://bsaefiling.fincen.gov/\" target=\"_blank\">its e-filing systems</a> offline \"as a proactive measure.\"</p><p>FinCEN hasn't provided an estimate of when the investigation and system disruptions will be resolved, leaving the ability of financial institutions to report suspicious activity and interface with law enforcement indefinitely hampered. Meanwhile, as FinCEN is putting out fires, US Treasury chief information officer Sam Corcos has been busying himself with a different kind of work: He's been vibecoding a Civilization clone.</p><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:998px;\"><p class=\"vanilla-image-block\" style=\"padding-top:35.47%;\"><img id=\"5fLEwxCriKTH8vQK27kbdj\" name"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone",
+        "secondary_keywords": [
+          "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone date de sortie",
+          "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone plateformes",
+          "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone gameplay",
+          "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone guide",
+          "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-ai-kills-another-coding-competition-i-was-not-at-all-in-fe5e8f96141b",
+      "topic": "AI kills another coding competition: 'I was not at all interested in giving awards to the output of large language models'",
+      "detected_at": "2026-11-25T23:19:08.173037+00:00",
+      "analysed_at": "2026-12-08T03:48:26.232637+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/software/ai/ai-kills-another-coding-competition-i-was-not-at-all-interested-in-giving-awards-to-the-output-of-large-language-models/",
+          "title": "AI kills another coding competition: 'I was not at all interested in giving awards to the output of large language models'",
+          "evidence": "<article> <p>The <a href=\"https://forums.atariage.com/topic/349404-atari-homebrew-awards-history-faq/\" target=\"_blank\">Atari Homebrew Awards</a>, an annual celebration of new games developed for old systems by the people who love them both, has been cancelled after eight years of operation—and yes, it's because of AI.</p><p>\"As you may know, the landscape of retro game development changed dramatically this year with the massively increased capabilities of LLMs. More and more games have incorporated AI elements into their development chain and now have the capability to create full games without writing a single line of code,\" Atari Homebrew Awards host James, aka ZeroPage Homebrew, wrote on the <a href=\"https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/\" target=\"_blank\">Atari Age forums</a>.</p><p>\"Keeping up with the large number of AI-assisted game development had become increasingly difficult as this year wore on, with some developers even releasing multiple games a week with the aid of AI. This flood of new AI games forced me to re-evaluate the way games were qualified and judged for the upcoming AHAs.</p><p>\"The Atari Homebrew Awards were now challenged "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "AI kills another coding competition: 'I was not at all interested in giving awards to the output of large language models'",
+        "secondary_keywords": [
+          "AI kills another coding competition: 'I was not at all interested in giving awards to the output of large language models' date de sortie",
+          "AI kills another coding competition: 'I was not at all interested in giving awards to the output of large language models' plateformes",
+          "AI kills another coding competition: 'I was not at all interested in giving awards to the output of large language models' gameplay",
+          "AI kills another coding competition: 'I was not at all interested in giving awards to the output of large language models' guide",
+          "AI kills another coding competition: 'I was not at all interested in giving awards to the output of large language models' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "AI kills another coding competition: 'I was not at all interested in giving awards to the output of large language models'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-someone-counted-all-5-588-buildings-in-gta-6-and-it-tur-ac485f574dc2",
+      "topic": "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them",
+      "detected_at": "2026-11-25T23:19:08.173273+00:00",
+      "analysed_at": "2026-12-08T03:48:26.232659+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/someone-counted-all-5-588-buildings-in-gta-6-and-it-turns-out-you-can-go-inside-28-percent-of-them/",
+          "title": "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them",
+          "evidence": "<article> <p><a href=\"https://www.pcgamer.com/uk/grand-theft-auto-6/\">Grand Theft Auto 6</a> hasn't even been out for a week yet, and someone has already done the math on how many buildings in the whole of Leonida you can actually walk into. For those of you who are curious: it's 1,563 buildings.</p><p>That is frankly ridiculous. I don't think I've ever been inside 1,563 different buildings in my entire life, although I am a creature of habit, so that could explain things. The <a href=\"https://www.reddit.com/r/GTA6/comments/1y4vey4/a_player_counted_every_building_in_gta_vi_out_of/?share_id=3H1IEAuVHxqDA2YXLg7m2&utm_content=1&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1\" target=\"_blank\">player who shared these stats, Aileos</a>, does note that there are 5,588 buildings in total, so the enterable buildings only account for a fraction of that, just over 25%. </p><figure><blockquote class=\"reddit-card\" ><a href=\"https://www.reddit.com/r/GTA6/comments/1y4vey4/a_player_counted_every_building_in_gta_vi_out_of\">A player counted every building in GTA VI. Out of 5588 buildings, 1563 are enterable</a><figcaption><cite> from <a href=\"https://www.reddit.com/r/GTA6\">r/GTA6</a><"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them",
+        "secondary_keywords": [
+          "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them date de sortie",
+          "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them plateformes",
+          "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them gameplay",
+          "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them guide",
+          "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-how-to-steal-the-pegassi-infernus-in-gta-6-6e15eb1b53dc",
+      "topic": "How to steal the Pegassi Infernus in GTA 6",
+      "detected_at": "2026-11-25T23:19:08.173460+00:00",
+      "analysed_at": "2026-12-08T03:48:26.232676+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/",
+          "title": "How to steal the Pegassi Infernus in GTA 6",
+          "evidence": "<article> <iframe src=\"https://content.jwplatform.com/players/WVaJTauy.html\" id=\"WVaJTauy\" title=\"GTA 6 - Pegassi Infernus\" width=\"1920\" height=\"1080\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>Stealing the Pegassi Infernus in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a> can be quite tricky, considering it's being held in the police department lockup, the building to the west of the police station in southwest Crosstown. </p><p>You can access the building via a yellow window cleaning elevator on the southern side of the building. But this won't appear until Randy texts and gives you the Infernus's location. If you go here before, your options for entering are far more limited and risky, so it's worth waiting. To get to the car:</p><ol start=\"1\"><li>Use the elevator to get inside.</li><li>Turn right, then left, and make your way up to the seventh level of the multi-story car park—the purple Pegassi Infernus is easy to recognise since it's the only sports car in there.</li><li>Select the key cloning option to get inside.</li></ol><p>Now you just need to drive down a few levels to exit via the police station parki"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "How to steal the Pegassi Infernus in GTA 6",
+        "secondary_keywords": [
+          "How to steal the Pegassi Infernus in GTA 6 date de sortie",
+          "How to steal the Pegassi Infernus in GTA 6 plateformes",
+          "How to steal the Pegassi Infernus in GTA 6 gameplay",
+          "How to steal the Pegassi Infernus in GTA 6 guide",
+          "How to steal the Pegassi Infernus in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "How to steal the Pegassi Infernus in GTA 6"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-how-to-steal-an-atm-and-get-a-winched-vehicle-in-gta-6-90755870d2ae",
+      "topic": "How to steal an ATM and get a winched vehicle in GTA 6",
+      "detected_at": "2026-11-25T23:19:08.173651+00:00",
+      "analysed_at": "2026-12-08T03:48:26.232691+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+          "title": "How to steal an ATM and get a winched vehicle in GTA 6",
+          "evidence": "<article> <iframe src=\"https://content.jwplatform.com/players/w7vkDo4E.html\" id=\"w7vkDo4E\" title=\"GTA 6 - Tow Truck Location\" width=\"1920\" height=\"1080\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>Stealing an ATM in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a> requires a few different things: a winched vehicle to haul it out of the wall and drive off, plus the dye pack jammer that stops marked bills from exploding pink all over your lovely cash.</p><p>There are two ways to get a winched truck. The video above shows a location at the crop duster landing strip in Frogswater where you can steal one, but you can also mod any truck at a mod shop to add a winch.</p><p>If you don't have a truck to mod, there's a unique one you can steal from the Kolt & Associates June Warehouse robbery in Port Gellhorn, just south of Sarena's Bargain Store, which you could then register with Moses and mod at Wasteland Off-Road in the north of the town. You can also get a winched truck around the back of Yasmani's vape shop in Little Cuba—the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/\" target=\"_blank\""
+        }
+      ],
+      "seo": {
+        "primary_keyword": "How to steal an ATM and get a winched vehicle in GTA 6",
+        "secondary_keywords": [
+          "How to steal an ATM and get a winched vehicle in GTA 6 date de sortie",
+          "How to steal an ATM and get a winched vehicle in GTA 6 plateformes",
+          "How to steal an ATM and get a winched vehicle in GTA 6 gameplay",
+          "How to steal an ATM and get a winched vehicle in GTA 6 guide",
+          "How to steal an ATM and get a winched vehicle in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "How to steal an ATM and get a winched vehicle in GTA 6"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-even-max-verstappen-has-succumbed-to-gta-6-fever-squeez-578b14db79a1",
+      "topic": "Even Max Verstappen has succumbed to GTA 6 fever, squeezing in 40 hours around his Las Vegas Grand Prix win",
+      "detected_at": "2026-11-25T23:19:08.173879+00:00",
+      "analysed_at": "2026-12-08T03:48:26.232709+00:00",
+      "scores": {
+        "durability": 12,
+        "search_intent": 15,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 61,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/even-max-verstappen-has-succumbed-to-gta-6-fever-squeezing-in-40-hours-around-his-las-vegas-grand-prix-win/",
+          "title": "Even Max Verstappen has succumbed to GTA 6 fever, squeezing in 40 hours around his Las Vegas Grand Prix win",
+          "evidence": "<article> <p><a href=\"https://www.pcgamer.com/uk/grand-theft-auto-6/\">Grand Theft Auto 6</a> has managed to get its claws into just about everyone. Honestly, I can't go anywhere without hearing something from the soundtrack or someone talking about how much fun it is to joyride around Leonida. And now it's even infested the sports I watch. </p><p>To keep non-Formula One fans up to speed, it was the Las Vegas Grand Prix over the weekend, one of the newer circuits on the calendar. Third place went to Oscar Piastri. In second place was his McLaren teammate and previous world champion for 2025, Lando Norris. And first place went to four-time F1 world champion Max Verstappen, not exactly very surprising given his history with the track. But it is a little more impressive when you take into account that Verstappen has also put 40 hours into GTA 6, much of which would have been before the race. </p><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"yRnewaDLb6YSuKR6wNQ6t7\" name=\"vlcsnap-2026-11-23-15h53m"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Even Max Verstappen has succumbed to GTA 6 fever, squeezing in 40 hours around his Las Vegas Grand Prix win",
+        "secondary_keywords": [
+          "Even Max Verstappen has succumbed to GTA 6 fever, squeezing in 40 hours around his Las Vegas Grand Prix win date de sortie",
+          "Even Max Verstappen has succumbed to GTA 6 fever, squeezing in 40 hours around his Las Vegas Grand Prix win plateformes",
+          "Even Max Verstappen has succumbed to GTA 6 fever, squeezing in 40 hours around his Las Vegas Grand Prix win gameplay",
+          "Even Max Verstappen has succumbed to GTA 6 fever, squeezing in 40 hours around his Las Vegas Grand Prix win guide",
+          "Even Max Verstappen has succumbed to GTA 6 fever, squeezing in 40 hours around his Las Vegas Grand Prix win avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Even Max Verstappen has succumbed to GTA 6 fever, squeezing in 40 hours around his Las Vegas Grand Prix win"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-wow-forever-fixes-one-of-its-most-annoying-endgame-ques-028731467240",
+      "topic": "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it",
+      "detected_at": "2026-11-26T11:29:16.720882+00:00",
+      "analysed_at": "2026-12-08T03:48:26.232730+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-fixes-one-of-its-most-annoying-endgame-quests-the-literal-day-after-i-do-it/",
+          "title": "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it",
+          "evidence": "<article> <p>The thing you must understand is that I'm not mad. No, really, I'm not upset at all—as a matter of fact, I'm happy for your level 60 character to complete Scarlet Subterfuge (and its follow-up, In Dreams) with less back-and-forth trekking than me. I'm chuffed for you. Really, I am.</p><p>Ahem—as you can tell by my current state of grumpiness, WoW: Forever <a href=\"https://worldofwarcraft.blizzard.com/en-us/news/24315281\" target=\"_blank\">issued a bunch of hotfixes</a>, which I will do my due diligence in describing before I have a good moan: Alterac Valley has had some tweaks to stop people \"frequently completing the battleground without capturing the objectives\", balance druids have had some buffs, and some major bugs (such as hunter pets not being able to crit) have been addressed. </p><p>That last point's a bit of contention in the community, given hunters are out-performing other classes in damage, but given we're just three weeks into the game with a couple of weeks left to go before the raid tier, I'm not sweating the lack of an immediate nerf bat.</p><p>Right, there's my journalistic obligation taken care of. Here's why I'm (not) upset.</p><p>Scarlet Subterfuge—a"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it",
+        "secondary_keywords": [
+          "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it date de sortie",
+          "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it plateformes",
+          "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it gameplay",
+          "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it guide",
+          "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-all-missing-persons-locations-in-gta-6-de6b8195e4b5",
+      "topic": "All Missing Persons locations in GTA 6",
+      "detected_at": "2026-11-26T11:29:16.721140+00:00",
+      "analysed_at": "2026-12-08T03:48:26.232744+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
+          "title": "All Missing Persons locations in GTA 6",
+          "evidence": "<article> <p>The <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\"><strong>GTA 6</strong></a><strong> Missing Persons</strong> case is available as early as Chapter 1, but you'll need access to both Lucia and Jason to wrap up the side quest in Chapter 2. Your stint as a fledgling detective begins in an abandoned warehouse near Mo's shop in Gellhorn, though there are two ways to flag the objective on your map and start the hunt for Gellhorn's serial killer. </p><p><strong>If you begin in Chapter 1</strong> when you can only play as Jason, head straight to the abandoned warehouse to begin. This is how I began the quest the first time, after following a pack of coyotes through a small opening on the side of the abandoned warehouse. This route gives you an extra text conversation where Jason sends Lucia creepy photos from the warehouse.</p><p><strong>Begin in Chapter 2</strong> by heading to the Starlet Motel lobby in Gellhorn and inspecting the missing persons posters. Afterward, head to the abandoned warehouse as a couple or go alone, and squeeze through the crawl space.</p><h2 class=\"article-body__section\" id=\"section-enter-the-abandoned-warehouse-trophy-room\"><s"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "All Missing Persons locations in GTA 6",
+        "secondary_keywords": [
+          "All Missing Persons locations in GTA 6 date de sortie",
+          "All Missing Persons locations in GTA 6 plateformes",
+          "All Missing Persons locations in GTA 6 gameplay",
+          "All Missing Persons locations in GTA 6 guide",
+          "All Missing Persons locations in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "All Missing Persons locations in GTA 6"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

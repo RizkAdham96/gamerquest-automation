@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-09T00:58:31.223756+00:00",
+  "updated_at": "2026-12-09T15:30:03.800097+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -40156,6 +40156,316 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "evg-config-2186680",
+      "topic": "Configuration PC Warhammer 40,000: Rogue Trader : minimale, recommandée et conseils",
+      "detected_at": "2026-12-09T15:30:03.015258+00:00",
+      "analysed_at": "2026-12-09T15:30:03.799893+00:00",
+      "scores": {
+        "durability": 25,
+        "search_intent": 25,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 5,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 94,
+      "decision": "WRITE",
+      "sources": [
+        {
+          "type": "store",
+          "url": "https://store.steampowered.com/app/2186680/",
+          "title": "Warhammer 40,000: Rogue Trader sur Steam",
+          "evidence": "Données officielles de la fiche Steam de Warhammer 40,000: Rogue Trader, consultée le 2026-12-09. Développeur : Owlcat Games. Éditeur : Owlcat Games. Date de sortie sur Steam : 7 déc. 2023. Genres : Action, Aventure, Indépendant, RPG, Stratégie. Systèmes pris en charge sur Steam : Windows, macOS. Configuration PC Minimale : ; Système d'exploitation : Win10 ; Processeur : Intel(R) Core(TM) i5-4590T CPU @ 2.00GHz ; Mémoire vive : 8 GB de mémoire ; Graphiques : AMD Radeon RX Vega 6 / Intel HD Graphics 630 ; DirectX : Version 11 ; Espace disque : 40 GB d'espace disque disponible. Configuration PC Recommandée : ; Système d'exploitation : Win10 ; Processeur : Intel(R) Core(TM) i5-6400 CPU @ 2.70GHz ; Mémoire vive : 16 GB de mémoire ; Graphiques : AMD Radeon RX 570 / NVIDIA GeForce GTX 1050 Ti ; DirectX : Version 11 ; Espace disque : 40 GB d'espace disque disponible.",
+          "evidence_origin": "steam_store_api",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/ss_5125d65b920efdd4ae03432eddea4ed7c719c64b.1920x1080.jpg?t=1796743300"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "configuration pc Warhammer 40,000: Rogue Trader",
+        "secondary_keywords": [
+          "Warhammer 40,000: Rogue Trader PC",
+          "Warhammer 40,000: Rogue Trader Steam"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Réponse evergreen fondée sur les sources vérifiées",
+        "suggested_title": "Configuration PC Warhammer 40,000: Rogue Trader : minimale, recommandée et conseils"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "evg-multi-2186680",
+      "topic": "Warhammer 40,000: Rogue Trader multijoueur : coop, en ligne et modes de jeu",
+      "detected_at": "2026-12-09T15:30:03.015318+00:00",
+      "analysed_at": "2026-12-09T15:30:03.799946+00:00",
+      "scores": {
+        "durability": 25,
+        "search_intent": 25,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 5,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 94,
+      "decision": "WRITE",
+      "sources": [
+        {
+          "type": "store",
+          "url": "https://store.steampowered.com/app/2186680/",
+          "title": "Warhammer 40,000: Rogue Trader sur Steam",
+          "evidence": "Données officielles de la fiche Steam de Warhammer 40,000: Rogue Trader, consultée le 2026-12-09. Développeur : Owlcat Games. Éditeur : Owlcat Games. Date de sortie sur Steam : 7 déc. 2023. Genres : Action, Aventure, Indépendant, RPG, Stratégie. Systèmes pris en charge sur Steam : Windows, macOS. Modes et fonctionnalités déclarés sur Steam : Solo, Multijoueur, Coopération, Coopération en ligne, Multijoueur multiplateforme, Succès Steam, Cartes à échanger Steam, Workshop Steam, Taille de texte réglable, Contrôle du volume différencié, Option souris uniquement, Prise en charge des manettes DUALSHOCK 4, Prise en charge des manettes DualSense, Sauvegarde à tout moment, Son stéréo, Options de sous-titres, Son multicanal, Compat. contrôleurs partielle, Steam Cloud, Partage familial. Seuls les modes de cette liste sont confirmés ; un mode absent de la liste n'est pas annoncé sur la fiche Steam. Présentation officielle : Partez à l'aventure dans le premier JDR informatique se déroulant dans les ténèbres du 41e millénaire. Incarnez un libre-marchand héritier d'une antique dynastie d'intrépides corsaires. Établissez votre empire commercial et explorez les confins de l'Imperium.",
+          "evidence_origin": "steam_store_api",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/ss_5125d65b920efdd4ae03432eddea4ed7c719c64b.1920x1080.jpg?t=1796743300"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Warhammer 40,000: Rogue Trader multijoueur",
+        "secondary_keywords": [
+          "Warhammer 40,000: Rogue Trader PC",
+          "Warhammer 40,000: Rogue Trader Steam"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Réponse evergreen fondée sur les sources vérifiées",
+        "suggested_title": "Warhammer 40,000: Rogue Trader multijoueur : coop, en ligne et modes de jeu"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-black-friday-ssd-deals-2026-f0a1322810ea",
+      "topic": "Black Friday SSD deals 2026",
+      "detected_at": "2026-11-26T23:17:47.317221+00:00",
+      "analysed_at": "2026-12-09T15:30:03.799971+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/black-friday-ssd-deals/",
+          "title": "Black Friday SSD deals 2026",
+          "evidence": "<article> <p>Black Friday is more or less here already, bringing with it some much-needed discounts on solid state storage. The official date is technically tomorrow, but the deals have already come out in force.</p><p>It's still a weird time for SSDs thanks to <a href=\"https://www.pcgamer.com/hardware/memory/ram-and-storage-is-ridiculously-expensive-right-now-because-of-drumroll-ai-of-course-and-theres-little-reason-to-think-prices-will-drop-any-time-soon/\" target=\"_blank\">the memory supply crisis</a>, so we're unlikely to see discounts harkening back to last year's prices. But that's why I'm here to highlight the Black Friday SSD deals that are the best value for money, even with all that weirdness at play.</p><p>Since we regularly review the <a href=\"https://www.pcgamer.com/best-ssd-for-gaming/\" target=\"_blank\">best SSDs for gaming</a>, we already know which ones are actually worth your money, and I regularly track prices for the <a href=\"https://www.pcgamer.com/best-ssd-deals-today/\" target=\"_blank\">best SSD deals</a> every week. So I'm not just recommending any old drive with a couple bucks knocked off it.</p><h2 id=\"where-are-the-best-black-friday-ssd-deals\">Where are the bes"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Black Friday SSD deals 2026",
+        "secondary_keywords": [
+          "Black Friday SSD deals 2026 date de sortie",
+          "Black Friday SSD deals 2026 plateformes",
+          "Black Friday SSD deals 2026 gameplay",
+          "Black Friday SSD deals 2026 guide",
+          "Black Friday SSD deals 2026 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Black Friday SSD deals 2026"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-i-would-die-for-this-razer-hello-kitty-friends-wired-ga-9b8354b890fe",
+      "topic": "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Black Friday deal",
+      "detected_at": "2026-11-26T23:17:47.317416+00:00",
+      "analysed_at": "2026-12-09T15:30:03.800001+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/i-would-die-for-this-razer-hello-kitty-and-friends-wired-gaming-keyboard-but-now-i-dont-have-to-thanks-to-this-black-friday-deal/",
+          "title": "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Black Friday deal",
+          "evidence": "<article> <div class=\"product\"><a data-dimension112=\"6f9036c0-e9b8-11f1-ac14-ff84b52b34f1\" data-action=\"Deal Block\" data-label=\"Razer Ornata V3 gaming keyboard, Hello Kitty & Friends\" data-dimension48=\"Razer Ornata V3 gaming keyboard, Hello Kitty & Friends\" data-dimension25=\"$98.11\" href=\"https://www.walmart.com/ip/Razer-Ornata-V3-TKL-Low-profile-Mecha-Membrane-USB-Wired-Gaming-Keyboard-Hello-Kitty-Friends-Ed/7266350210\" target=\"_blank\" rel=\"nofollow\"><figure class=\"van-image-figure \" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:573px;\"><p class=\"vanilla-image-block\" style=\"padding-top:100.00%;\"><img id=\"DHEA4FqLdHR2mdLZfthdsk\" name=\"Razer Ornata V3 TKL Low-profile Membrane USB Wired Gaming Keyboard, Hello Kitty & Friends\" caption=\"\" alt=\"\" src=\"https://cdn.mos.cms.futurecdn.net/DHEA4FqLdHR2mdLZfthdsk-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"573\" height=\"573\" attribution=\"\" endorsement=\"\" credit=\"\" class=\"\" /></p></div></div></figure></a><p><strong><a href=\"https://www.walmart.com/ip/Razer-Ornata-V3-TKL-Low-profile-Mecha-Membrane-USB-Wired-Gaming-Keyboard-Hello-Kitty-Friends-Ed/7266350210\" target=\"_blank\" rel=\"nofollow\" data-"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Black Friday deal",
+        "secondary_keywords": [
+          "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Black Friday deal date de sortie",
+          "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Black Friday deal plateformes",
+          "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Black Friday deal gameplay",
+          "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Black Friday deal guide",
+          "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Black Friday deal avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Black Friday deal"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-aspects-of-gta-6-are-inspired-by-red-dead-redemption-2--e5253e356e71",
+      "topic": "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from'",
+      "detected_at": "2026-11-26T23:17:47.317670+00:00",
+      "analysed_at": "2026-12-09T15:30:03.800031+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/aspects-of-gta-6-are-inspired-by-red-dead-redemption-2s-honor-system-because-its-player-agency-was-a-hard-thing-to-ignore-and-walk-away-from/",
+          "title": "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from'",
+          "evidence": "<article> <p><a href=\"https://www.pcgamer.com/uk/grand-theft-auto-6/\">Grand Theft Auto 6</a> doesn't just mark a huge, and at times unbelievable, step forward for graphics; it's also at the forefront of what an open world game can be, just look at the <a href=\"https://www.pcgamer.com/games/cyberpunk-2-creative-director-says-hes-suffering-from-gta-6-induced-open-world-game-dev-depression-jokes-that-cyberpunk-2-is-cancelled/\">existential crisis it's given Cyberpunk 2's creative director</a>. With <a href=\"https://www.pcgamer.com/games/grand-theft-auto/someone-counted-all-5-588-buildings-in-gta-6-and-it-turns-out-you-can-go-inside-28-percent-of-them/\">thousands of enterable buildings</a>, unpredictable and <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-great-because-of-all-its-murderous-npcs-not-in-spite-of-them/\">slightly scary NPCs</a>, and systems that help you determine what kind of criminal you want to be. It all really does feel like a milestone for what videogames can do.</p><p>\"As the resolution goes up, you want the sophistication of the experience to go up, and obviously the sophistication of the mechanics,\" Rob Nelson, Rockstar's head of development, says "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from'",
+        "secondary_keywords": [
+          "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from' date de sortie",
+          "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from' plateformes",
+          "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from' gameplay",
+          "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from' guide",
+          "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from'"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-where-to-find-gta-6-s-ufo-and-alien-273a77f0731c",
+      "topic": "Where to find GTA 6's UFO and alien",
+      "detected_at": "2026-11-26T23:17:47.318038+00:00",
+      "analysed_at": "2026-12-09T15:30:03.800051+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+          "title": "Where to find GTA 6's UFO and alien",
+          "evidence": "<article> <p><a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">Grand Theft Auto 6</a> might feel more grounded compared to its predecessors, but that doesn't mean Leonida isn't full of weird and supernatural ongoings. One such paranormal activity is GTA 6's aliens—if you know where to look, you'll be able to find a UFO which'll eventually lead you down a strange road of cows, radiation, and the aliens themselves.</p><p>And if you don't know where to look, here's where I can help you. If you want to find GTA 6's UFO and a weird little alien guy, here's exactly where you need to go and what you need to do.</p><h3 class=\"article-body__section\" id=\"section-how-to-find-gta-6-s-alien\"><span>How to find GTA 6's alien</span></h3><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"9bhgQwktPLV95VZz3j3h3W\" name=\"vlcsnap-2026-11-26-16h09m05s704\" alt=\"Lucia Caminos looking at an abandoned car at nighttime.\" src=\"https://cdn.mos.cms.futurecdn.net/9bhgQwktPLV95VZz3j3h3W-1920-8"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Where to find GTA 6's UFO and alien",
+        "secondary_keywords": [
+          "Where to find GTA 6's UFO and alien date de sortie",
+          "Where to find GTA 6's UFO and alien plateformes",
+          "Where to find GTA 6's UFO and alien gameplay",
+          "Where to find GTA 6's UFO and alien guide",
+          "Where to find GTA 6's UFO and alien avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Where to find GTA 6's UFO and alien"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-rockstar-workers-vote-overwhelmingly-against-union-reco-9f7b3157b617",
+      "topic": "Rockstar workers vote overwhelmingly against union recognition",
+      "detected_at": "2026-11-26T23:17:47.318219+00:00",
+      "analysed_at": "2026-12-09T15:30:03.800071+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/gaming-industry/rockstar-workers-vote-overwhelmingly-against-union-recognition/",
+          "title": "Rockstar workers vote overwhelmingly against union recognition",
+          "evidence": "<article> <p>After two weeks of voting that <a href=\"https://www.pcgamer.com/games/grand-theft-auto/rockstar-will-hold-union-vote-right-on-top-of-grand-theft-auto-6-release/\" target=\"_blank\">bracketed</a> the launch of Grand Theft Auto 6, Rockstar Games employees have voted overwhelmingly against a recognition agreement with the IWGB Game Workers Union. </p><p>25% of Rockstar employees voted in favor of the recognition agreement, the union said, while 75% voted against it. 1,544 employees took part in the vote, representing a turnout of just over 93%.</p><p>Rockstar workers actually <a href=\"https://www.pcgamer.com/gaming-industry/6-months-before-the-launch-of-grand-theft-auto-6-rockstar-employees-in-the-uk-have-formed-a-union/\" target=\"_blank\">founded a union</a> earlier this year—the Rockstar Game Workers Union, a subsidiary of the Independent Workers Union of Great Britain—and it will continue to operate as it has. The IWGB said the outcome will not prevent Rockstar workers from organizing or exercising union rights, but the company will not be required to regularly meet with union representatives for collective bargaining or other relevant matters. </p><p>Despite the vote, the "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Rockstar workers vote overwhelmingly against union recognition",
+        "secondary_keywords": [
+          "Rockstar workers vote overwhelmingly against union recognition date de sortie",
+          "Rockstar workers vote overwhelmingly against union recognition plateformes",
+          "Rockstar workers vote overwhelmingly against union recognition gameplay",
+          "Rockstar workers vote overwhelmingly against union recognition guide",
+          "Rockstar workers vote overwhelmingly against union recognition avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Rockstar workers vote overwhelmingly against union recognition"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-how-to-steal-the-bravado-banshee-in-gta-6-48ef1acd1808",
+      "topic": "How to steal the Bravado Banshee in GTA 6",
+      "detected_at": "2026-11-26T23:17:47.318346+00:00",
+      "analysed_at": "2026-12-09T15:30:03.800093+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bravado-banshee-location/",
+          "title": "How to steal the Bravado Banshee in GTA 6",
+          "evidence": "<article> <iframe src=\"https://content.jwplatform.com/players/Yee4O8Ti.html\" id=\"Yee4O8Ti\" title=\"Bravado Banshee\" width=\"1920\" height=\"1080\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen=\"\"></iframe><p>The Bravado Banshee is another one of the cars you'll need to track down for Randy in <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/\" target=\"_blank\">GTA 6</a>, but unlike the <a href=\"https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/\" target=\"_blank\">Pegassi Infernus</a>, this one doesn't involve anything as dodgy as robbing a police lockup. </p><p>You can find this car inside the Sunrise Premium Autos showroom at the north tip of Southside, southwest of Pay 'N' Spray - Salton or east across the road from Ron Gas - Southside. This region is to the northeast of Hamlet. </p><p>There are two showrooms here, so make sure you have the right one, though the other does contain Pfister Growlers, in case you haven't gotten that car for Randy yet, either. Head inside to find the car—if you've played previous GTAs, you'll recognise it as a convertible with a white stripe down the middle. Hop inside, use the key cloner, and drive it throug"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "How to steal the Bravado Banshee in GTA 6",
+        "secondary_keywords": [
+          "How to steal the Bravado Banshee in GTA 6 date de sortie",
+          "How to steal the Bravado Banshee in GTA 6 plateformes",
+          "How to steal the Bravado Banshee in GTA 6 gameplay",
+          "How to steal the Bravado Banshee in GTA 6 guide",
+          "How to steal the Bravado Banshee in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "How to steal the Bravado Banshee in GTA 6"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

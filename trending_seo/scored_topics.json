@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-08T03:48:26.232747+00:00",
+  "updated_at": "2026-12-09T00:58:31.223756+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -39844,6 +39844,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "All Missing Persons locations in GTA 6"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-black-friday-switch-deals-are-here-tracking-all-the-big-89d3888ee56f",
+      "topic": "Black Friday Switch deals are here: tracking all the biggest savings live from Walmart, Amazon, Best Buy and more",
+      "detected_at": "2026-11-26T11:29:17.320500+00:00",
+      "analysed_at": "2026-12-09T00:58:31.223608+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/live/news/black-friday-nintendo-switch-2-deals-in-2026/",
+          "title": "Black Friday Switch deals are here: tracking all the biggest savings live from Walmart, Amazon, Best Buy and more",
+          "evidence": "<article> <div class=\"live-content\"><div class=\"fancy-box\"><div class=\"fancy_box-title\">Menu</div><div class=\"fancy_box_body\"><figure class=\"van-image-figure \" ><div class='image-full-width-wrapper'><div class='image-widthsetter' ><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"6UWKXGQATfGEUHFNerkKzZ\" name=\"Black Friday Switch deals 2\" caption=\"\" alt=\"Nintendo Switch 2 handhelds, games, and accessories on an orange background with Black Friday deals badge\" src=\"https://cdn.mos.cms.futurecdn.net/6UWKXGQATfGEUHFNerkKzZ-1920-80.jpg\" mos=\"\" link=\"\" align=\"\" fullscreen=\"\" width=\"\" height=\"\" attribution=\"\" endorsement=\"\" class=\"pinterest-pin-exclude\" /></p></div></div><figcaption itemprop=\"caption description\" class=\"\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Future)</span></figcaption></figure><p class=\"fancy-box__body-text\"><strong>1. </strong><a data-analytics-id=\"inline-link\" href=\"#section-black-friday-nintendo-switch-2-deals-at-a-glance\"><strong>Quick links</strong></a></p><p class=\"fancy-box__body-text\"><strong>2. </strong><a data-analytics-id=\"inline-link\" href=\"#section-the-best-black-friday-nintendo-switch-2-deals\"><strong>Top deals</st"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Black Friday Switch deals are here: tracking all the biggest savings live from Walmart, Amazon, Best Buy and more",
+        "secondary_keywords": [
+          "Black Friday Switch deals are here: tracking all the biggest savings live from Walmart, Amazon, Best Buy and more date de sortie",
+          "Black Friday Switch deals are here: tracking all the biggest savings live from Walmart, Amazon, Best Buy and more plateformes",
+          "Black Friday Switch deals are here: tracking all the biggest savings live from Walmart, Amazon, Best Buy and more gameplay",
+          "Black Friday Switch deals are here: tracking all the biggest savings live from Walmart, Amazon, Best Buy and more guide",
+          "Black Friday Switch deals are here: tracking all the biggest savings live from Walmart, Amazon, Best Buy and more avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Black Friday Switch deals are here: tracking all the biggest savings live from Walmart, Amazon, Best Buy and more"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-bioware-turned-down-kotor-2-because-lucasarts-wanted-th-ce6bc29c4912",
+      "topic": "BioWare turned down KOTOR 2 because LucasArts wanted the RPG done in 18 months",
+      "detected_at": "2026-11-26T11:29:17.320611+00:00",
+      "analysed_at": "2026-12-09T00:58:31.223648+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/rpg/bioware-turned-down-star-wars-knights-of-the-old-republic-2-because-lucasarts-wanted-the-rpg-done-in-18-months/",
+          "title": "BioWare turned down KOTOR 2 because LucasArts wanted the RPG done in 18 months",
+          "evidence": "<article> <p>BioWare made one of the most beloved RPGs of all time with Star Wars: Knights of the Old Republic, but it was Obisidan that followed up with Knights of the Old Republic 2: The Sith Lords, another massively popular game. It's somewhat well-documented that publisher LucasArts wanted the sequel done quickly and that BioWare turned down the project for that reason, but in a new interview, BioWare veteran John Winski confirms that's the case and even puts an exact number on LucasArts' request.</p><p>Talking to <a href=\"https://www.youtube.com/shorts/8_xxXfS497M\" target=\"_blank\">Pembridge TV</a>, Winski says LucasArts approached BioWare to develop Knights of the Old Republic 2 and asked for the project to be completed in just 18 months. \"When LucasArts came to us and said, 'hey, you want to make a sequel?' We were like, 'OK,' and they gave us 18 months, and we were like, 'nope. No. We can't do it in 18 months. That's not enough time',\" says Winski. \"And then Obsidian was like, 'we'll try.'\"</p><p>Try, Obsidian did, and for the most part, it succeeded. Winski rightfully points out Knights of the Old Republic 2 was released in a pretty sorry state, or in his words, not \"totall"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "BioWare turned down KOTOR 2 because LucasArts wanted the RPG done in 18 months",
+        "secondary_keywords": [
+          "BioWare turned down KOTOR 2 because LucasArts wanted the RPG done in 18 months date de sortie",
+          "BioWare turned down KOTOR 2 because LucasArts wanted the RPG done in 18 months plateformes",
+          "BioWare turned down KOTOR 2 because LucasArts wanted the RPG done in 18 months gameplay",
+          "BioWare turned down KOTOR 2 because LucasArts wanted the RPG done in 18 months guide",
+          "BioWare turned down KOTOR 2 because LucasArts wanted the RPG done in 18 months avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "BioWare turned down KOTOR 2 because LucasArts wanted the RPG done in 18 months"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-playstation-creator-says-it-was-his-secret-intention-to-b3d261331efb",
+      "topic": "PlayStation creator says it was his \"secret intention\" to trick Microsoft into making Xbox",
+      "detected_at": "2026-11-26T11:29:17.320721+00:00",
+      "analysed_at": "2026-12-09T00:58:31.223669+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/playstation-creator-says-it-was-his-secret-intention-to-trick-microsoft-into-making-xbox/",
+          "title": "PlayStation creator says it was his \"secret intention\" to trick Microsoft into making Xbox",
+          "evidence": "<article> <p>Ken Kutaragi led the development of Sony's video game consoles for years, and is widely known as \"the father of the PlayStation.\" As it turns out, he might also be the father of the Xbox – or, at least, its distant uncle. In a new interview, Kutaragi claims to have been playing 4D chess in a meeting with a Microsoft executive, essentially tricking the company into creating its own game console.</p><p>\"I had the chance to meet with the head of Microsoft one-to-one,\" Kutaragi tells <a href=\"https://youtu.be/cVnIdbP1hi4?si=Rk5B9CFc6syxoHNN\" target=\"_blank\">The Game Business</a>. The literal head of Microsoft in this era would, of course, have been Bill Gates, though Kutaragi isn't specific about who specifically he spoke to. Whoever it was, he wasn't terribly impressed: \"He was so arrogant.\"</p><p>\"Sony has no money, but they have huge money,\" Kutaragi continues. He showed this Microsoft executive what Sony was developing, and got an offer in return, where Microsoft would send \"free hard disk drives to Sony\" if they would, in exchange, \"give some license rights\" to Microsoft. \"He tried to convince me,\" Kutaragi claims.</p><div class=\"youtube-video\" data-nosnippet ><div cl"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "PlayStation creator says it was his \"secret intention\" to trick Microsoft into making Xbox",
+        "secondary_keywords": [
+          "PlayStation creator says it was his \"secret intention\" to trick Microsoft into making Xbox date de sortie",
+          "PlayStation creator says it was his \"secret intention\" to trick Microsoft into making Xbox plateformes",
+          "PlayStation creator says it was his \"secret intention\" to trick Microsoft into making Xbox gameplay",
+          "PlayStation creator says it was his \"secret intention\" to trick Microsoft into making Xbox guide",
+          "PlayStation creator says it was his \"secret intention\" to trick Microsoft into making Xbox avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "PlayStation creator says it was his \"secret intention\" to trick Microsoft into making Xbox"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-avengers-doomsday-is-on-track-to-earn-260-more-at-the-b-81d05cc0cd00",
+      "topic": "Avengers: Doomsday is on track to earn 260% more at the box office than Dune 3",
+      "detected_at": "2026-11-26T11:29:17.320807+00:00",
+      "analysed_at": "2026-12-09T00:58:31.223686+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-is-on-track-to-earn-260-percent-more-at-the-box-office-than-dune-3/",
+          "title": "Avengers: Doomsday is on track to earn 260% more at the box office than Dune 3",
+          "evidence": "<article> <p>The true box office winner of Dunesday has been predicted by the Nielsen ratings, and it's none other than Avengers: Doomsday.</p><p>Per <a href=\"https://deadline.com/2026/11/avengers-doomsday-dune-3-box-office-opening-projection-1237233326/\" target=\"_blank\">Deadline,</a> NRG (National Research Group, owned by Nielsen) predicts that Doomsday will bring in $270 million at the global box office during its opening weekend. Dune 3 is predicted to bring in $75 million.</p><p>This is the highest projection NRG has ever recorded, with Spider-Man: Brand New Day being the second-highest. To date, Avengers: Endgame now holds the record second-highest opening weekend for any movie ever at $357.1M, having been beat out by Spider-Man: Brand New Day's $360 million.</p><p>Avengers: Doomsday tickets went on sale back in July for the special <a href=\"https://www.gamesradar.com/entertainment/marvel-movies/infinity-vision-explained/\">Infinity Vision screenings</a>. It's worth noting that 60,000 more tickets were sold for the early Thursday screenings following the VisionQuest finale, <a href=\"https://www.gamesradar.com/entertainment/marvel-tv-shows/visionquest-finale-wanda-doctor-doom/\">"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Avengers: Doomsday is on track to earn 260% more at the box office than Dune 3",
+        "secondary_keywords": [
+          "Avengers: Doomsday is on track to earn 260% more at the box office than Dune 3 date de sortie",
+          "Avengers: Doomsday is on track to earn 260% more at the box office than Dune 3 plateformes",
+          "Avengers: Doomsday is on track to earn 260% more at the box office than Dune 3 gameplay",
+          "Avengers: Doomsday is on track to earn 260% more at the box office than Dune 3 guide",
+          "Avengers: Doomsday is on track to earn 260% more at the box office than Dune 3 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Avengers: Doomsday is on track to earn 260% more at the box office than Dune 3"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-us-treasury-official-using-ai-for-a-civ-clone-tries-to--33868bea1e53",
+      "topic": "US Treasury official using AI for a Civ clone tries to shut down worries he's \"too busy vibecoding\"",
+      "detected_at": "2026-11-26T11:29:17.320919+00:00",
+      "analysed_at": "2026-12-09T00:58:31.223700+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/strategy/us-treasury-official-using-claude-to-create-a-civilization-clone-tries-to-shut-down-worries-hes-too-busy-vibecoding-during-cybersecurity-breach-the-computers-are-doing-it-on-their-own/",
+          "title": "US Treasury official using AI for a Civ clone tries to shut down worries he's \"too busy vibecoding\"",
+          "evidence": "<article> <p>While DOGE itself is long dead, some of the officials appointed by the Elon Musk-backed organization remain part of the United States government. That includes Sam Corcos, who joined the Treasury Department as special advisor in 2025 and soon became chief information officer there. Corcos remains in that position amid <a href=\"https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident\" target=\"_blank\">a heavily scrutinized cybersecurity breach at the department</a>, but that hasn't stopped him from finding the time to continue vibe-coding his Civilization clone.</p><p>Yes, Corcos is creating a game, in the loosest terms, called Legatum, which is a \"historical 4X on a hex map, built for people who love Civilization.\" Taking specific inspiration from Civilization 6, it's \"familiar on purpose,\" according to the <a href=\"https://github.com/samcorcos/legatum\" target=\"_blank\">GitHub readme</a>, letting you choose a civilization and build alliances or make war on rivals as progress through nine eras and try to build the greatest empire of all.</p><p>\"Legatum is built largely with AI coding agents, and all of its art is AI-generated,\" that readme explains. "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "US Treasury official using AI for a Civ clone tries to shut down worries he's \"too busy vibecoding\"",
+        "secondary_keywords": [
+          "US Treasury official using AI for a Civ clone tries to shut down worries he's \"too busy vibecoding\" date de sortie",
+          "US Treasury official using AI for a Civ clone tries to shut down worries he's \"too busy vibecoding\" plateformes",
+          "US Treasury official using AI for a Civ clone tries to shut down worries he's \"too busy vibecoding\" gameplay",
+          "US Treasury official using AI for a Civ clone tries to shut down worries he's \"too busy vibecoding\" guide",
+          "US Treasury official using AI for a Civ clone tries to shut down worries he's \"too busy vibecoding\" avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "US Treasury official using AI for a Civ clone tries to shut down worries he's \"too busy vibecoding\""
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-ex-bioware-lead-says-only-bethesda-can-get-away-with-po-31a26a804484",
+      "topic": "Ex-BioWare lead says only Bethesda can \"get away with porting Skyrim to every single platform\"",
+      "detected_at": "2026-11-26T11:29:17.321015+00:00",
+      "analysed_at": "2026-12-09T00:58:31.223716+00:00",
+      "scores": {
+        "durability": 12,
+        "search_intent": 15,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 65,
+      "decision": "REVIEW",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/dragon-age/ex-bioware-lead-says-dragon-age-origins-couldve-been-remastered-probably-twice-by-now-but-only-bethesda-can-get-away-with-porting-skyrim-to-every-single-platform/",
+          "title": "Ex-BioWare lead says only Bethesda can \"get away with porting Skyrim to every single platform\"",
+          "evidence": "<article> <p>The premature <a href=\"https://www.gamesradar.com/games/rpg/ea-cancels-new-mass-effect-closes-bioware-after-being-bought-by-saudi-arabia/\">death of BioWare</a> is made even sadder by the fact that many of its best games were never remastered or remade for modern hardware, and now they probably never will be. Compare that to an RPG studio like Bethesda, which is notorious for endlessly remastering, re-releasing, and porting The Elder Scrolls 5: Skyrim, and it's easy to see why BioWare diehards feel like they were dealt a bad hand by the studio's parent company, EA.</p><p>Not to rub salt into the wound, but former Dragon Age lead Mark Darrah, a BioWare veteran who worked at the studio for more than two decades, Dragon Age: Origins could've easily been remastered and probably would've sold pretty well if it weren't for EA's reluctance to remake or remaster anything.</p><p>Talking to Pembridge TV (<a href=\"https://youtu.be/FUoJ8x2LTFA?si=y1DWcJMvPuTK55tD&t=4689\" target=\"_blank\">timestamp</a>), Darrah says a big reason EA doesn't typically modernize its older games is because a big portion of its IP catalog is annual sports games like EA Sports FC and NHL. \"What are you gon"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Ex-BioWare lead says only Bethesda can \"get away with porting Skyrim to every single platform\"",
+        "secondary_keywords": [
+          "Ex-BioWare lead says only Bethesda can \"get away with porting Skyrim to every single platform\" date de sortie",
+          "Ex-BioWare lead says only Bethesda can \"get away with porting Skyrim to every single platform\" plateformes",
+          "Ex-BioWare lead says only Bethesda can \"get away with porting Skyrim to every single platform\" gameplay",
+          "Ex-BioWare lead says only Bethesda can \"get away with porting Skyrim to every single platform\" guide",
+          "Ex-BioWare lead says only Bethesda can \"get away with porting Skyrim to every single platform\" avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Ex-BioWare lead says only Bethesda can \"get away with porting Skyrim to every single platform\""
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-blizzard-i-m-looking-at-you-path-of-exile-2-boss-critic-c48e2dc4a8d8",
+      "topic": "'Blizzard I'm looking at you': Path of Exile 2 boss criticizes 'truly terrible' game announcements that hold the juiciest details until the end",
+      "detected_at": "2026-11-26T23:17:47.314132+00:00",
+      "analysed_at": "2026-12-09T00:58:31.223735+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/rpg/blizzard-im-looking-at-you-path-of-exile-2-boss-criticizes-truly-terrible-game-announcements-that-hold-the-juiciest-details-until-the-end/",
+          "title": "'Blizzard I'm looking at you': Path of Exile 2 boss criticizes 'truly terrible' game announcements that hold the juiciest details until the end",
+          "evidence": "<article> <p>Every few months, Grinding Gear Games resurfaces with livestreams to showcase all the new toys in the latest updates for Path of Exile 1 and 2. They play out quite differently from your usual game announcements, cutting straight to showing new gameplay features ahead of any preamble.</p><p>According to Path of Exile co-game director Jonathan Rogers, this is a key part of Path of Exile's success over the last 13 years. Speaking at games industry conference <a href=\"https://youtu.be/GHEBkhT1K7A\">DevGAMM FTW!</a>, he explained how GGG came up with a winning formula for PoE's seasonal update schedule.</p><p>The announcement streams aren't just marketing, he explained, they help dictate what kinds of things the team should focus on with every update. If it doesn't sound exciting enough to rally players around a new league, it doesn't get made.</p><p>After a teaser trailer reveals the theme and title of the league a few weeks before the full announcement, the stream dives right into the juiciest details—an approach that Rogers believes is paramount when it comes to selling the update.</p><p>Rogers says he's seen some \"truly terrible livestreams for game announcements,\" befor"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "'Blizzard I'm looking at you': Path of Exile 2 boss criticizes 'truly terrible' game announcements that hold the juiciest details until the end",
+        "secondary_keywords": [
+          "'Blizzard I'm looking at you': Path of Exile 2 boss criticizes 'truly terrible' game announcements that hold the juiciest details until the end date de sortie",
+          "'Blizzard I'm looking at you': Path of Exile 2 boss criticizes 'truly terrible' game announcements that hold the juiciest details until the end plateformes",
+          "'Blizzard I'm looking at you': Path of Exile 2 boss criticizes 'truly terrible' game announcements that hold the juiciest details until the end gameplay",
+          "'Blizzard I'm looking at you': Path of Exile 2 boss criticizes 'truly terrible' game announcements that hold the juiciest details until the end guide",
+          "'Blizzard I'm looking at you': Path of Exile 2 boss criticizes 'truly terrible' game announcements that hold the juiciest details until the end avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "'Blizzard I'm looking at you': Path of Exile 2 boss criticizes 'truly terrible' game announcements that hold the juiciest details until the end"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-dawn-of-war-4-s-campaigns-differ-based-on-your-choices--9a13f753389a",
+      "topic": "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story'",
+      "detected_at": "2026-11-26T23:17:47.314429+00:00",
+      "analysed_at": "2026-12-09T00:58:31.223754+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4s-campaigns-differ-based-on-your-choices-which-character-you-choose-and-what-decisions-you-make-with-them-lead-down-different-experiences-of-an-overlapping-story/",
+          "title": "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story'",
+          "evidence": "<article> <div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"low\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/3iPOSnvBwhg\" allowfullscreen=\"\"></iframe></div></div><p>The original Dawn of War's Winter Assault expansion added campaigns that let you play two factions at once, with different final missions based on which one you triumphed with. Dawn of War 2's campaign was even more player-led, with distress calls that had different outcomes based on what you prioritized and, in the Chaos Rising expansion, a morality mechanic with Corruption and Redemption points. It even chose a different character to be a traitor based on who gained the most Corruption by the story's end. </p><p>I asked John French, Dawn of War 4's writer and a Warhammer novelist, whether Dawn of War 4 would follow this noble tradition by having player decisions alter the plot. \"The player's decisions very much change the perspectives that they'll experience the game from,\" he replied. \"So, depending on which heroes from each faction they choose, they'll have a very different experience of the game, in that they'll see different parts of the story and someti"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story'",
+        "secondary_keywords": [
+          "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story' date de sortie",
+          "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story' plateformes",
+          "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story' gameplay",
+          "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story' guide",
+          "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story' avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story'"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

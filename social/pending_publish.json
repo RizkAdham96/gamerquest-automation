@@ -1,0 +1,84 @@
+{
+  "source_id": "96104106b75aeb0990648b60cfce422aa40fb9ac53a2bc09ee1a26cff4b9962b",
+  "carousel_version": "797f0a09ab4e50792ad461dde9dc3ab8a33bc3ad06ba93970c15f01515c13426",
+  "image_urls": [
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-1-slide-01.png",
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-2-slide-02.png",
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-3-slide-03.png"
+  ],
+  "master_spec_version": "gamerquest-carousel-v3",
+  "master_reference_post": "https://www.instagram.com/p/Dc9goyhFrV7/?img_index=1",
+  "media_ids": [
+    1199,
+    1200,
+    1201
+  ],
+  "prepared_at_utc": "2026-12-11T04:41:20.462558Z",
+  "social_output": {
+    "status": "ready",
+    "fact_checked": true,
+    "source_id": "96104106b75aeb0990648b60cfce422aa40fb9ac53a2bc09ee1a26cff4b9962b",
+    "source_title": "Dispatch : sur quelles plateformes le jeu est‑il disponible ?",
+    "score": 74.5,
+    "idea": {
+      "source_id": "96104106b75aeb0990648b60cfce422aa40fb9ac53a2bc09ee1a26cff4b9962b",
+      "topic": "Trailer mobile de Dispatch",
+      "angle": "Utilisez le trailer officiel comme preuve visuelle de la jouabilité mobile et incitez les joueurs à télécharger l’app immédiatement.",
+      "format": "did_you_know",
+      "hook": "🎥 Saviez‑vous que le trailer mobile de Dispatch montre le jeu déjà jouable sur iOS et Android ? Téléchargez‑le et testez‑le aujourd’hui !",
+      "freshness": 9,
+      "click_potential": 7,
+      "curiosity": 8,
+      "shareability": 7,
+      "originality": 6,
+      "gamerquest_relevance": 8,
+      "total_score": 74.5
+    },
+    "carousel": {
+      "topic": "Trailer mobile de Dispatch",
+      "angle": "Utilisez le trailer officiel comme preuve visuelle de la jouabilité mobile et incitez les joueurs à télécharger l’app immédiatement.",
+      "format": "did_you_know",
+      "hook": "🎥 Saviez‑vous que le trailer mobile de Dispatch montre le jeu déjà jouable sur iOS et Android ? Téléchargez‑le et testez‑le aujourd’hui !",
+      "score": 74.5,
+      "slides": [
+        {
+          "title": "🎥 Saviez‑vous ?",
+          "body": "Le trailer mobile de Dispatch révèle le jeu déjà jouable sur iOS et Android !",
+          "visual_prompt": "Capture du trailer officiel montrant le gameplay de Dispatch sur un smartphone, avec des graphismes colorés et dynamiques."
+        },
+        {
+          "title": "Disponible partout",
+          "body": "Le même trailer indique que Dispatch est aussi jouable sur les consoles majeures et sur PC via Steam.",
+          "visual_prompt": "Séquence du trailer affichant le logo iOS, Android, ainsi que des icônes de consoles et de Steam."
+        },
+        {
+          "title": "Et si vous testiez ?",
+          "body": "Téléchargez l’app maintenant et découvrez le jeu par vous‑même. Lire la suite sur GamerQuest.fr",
+          "visual_prompt": "Plan du trailer montrant un joueur tapant sur l’écran d’un smartphone, avec un aperçu du menu de téléchargement."
+        }
+      ],
+      "caption": "Le trailer officiel de Dispatch prouve que le jeu est déjà disponible sur mobile ! 📱 Découvrez où le télécharger et jouez dès aujourd’hui.",
+      "cta": "Téléchargez l’app maintenant !",
+      "hashtags": [
+        "#Dispatch",
+        "#MobileGaming",
+        "#GamerQuest",
+        "#iOS",
+        "#Android"
+      ],
+      "website_url": "https://gamerquest.fr",
+      "brand": "GamerQuest",
+      "source_id": "96104106b75aeb0990648b60cfce422aa40fb9ac53a2bc09ee1a26cff4b9962b"
+    },
+    "caption": "Le trailer officiel de Dispatch prouve que le jeu est déjà disponible sur mobile ! 📱 Découvrez où le télécharger et jouez dès aujourd’hui.",
+    "hashtags": [
+      "#Dispatch",
+      "#MobileGaming",
+      "#GamerQuest",
+      "#iOS",
+      "#Android"
+    ],
+    "cta": "Téléchargez l’app maintenant !",
+    "repair_attempts": 0
+  }
+}

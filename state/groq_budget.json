@@ -1,8 +1,8 @@
 {
   "date_utc": "2026-12-11",
-  "global_reserved": 15051,
+  "global_reserved": 9646,
   "lanes": {
-    "news": 11000,
+    "news": 5595,
     "seo": 0,
     "social": 4051,
     "manual": 0
@@ -18,8 +18,9 @@
     {
       "id": "48814810365-1-news",
       "lane": "news",
-      "tokens": 11000,
-      "reserved_at": "2026-12-11T15:33:20.289009+00:00"
+      "tokens": 5595,
+      "reserved_at": "2026-12-11T15:33:20.289009+00:00",
+      "reconciled_at": "2026-12-11T15:34:02.998274+00:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-10T17:18:14.018293+00:00",
+  "updated_at": "2026-12-11T18:41:14.301793+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -40778,6 +40778,314 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "Stranger than Heaven lead thinks its unusual controls are just \"common sense\""
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "evg-config-996580",
+      "topic": "Configuration PC Spyro™ Reignited Trilogy : minimale, recommandée et conseils",
+      "detected_at": "2026-12-11T18:41:13.173495+00:00",
+      "analysed_at": "2026-12-11T18:41:14.301580+00:00",
+      "scores": {
+        "durability": 25,
+        "search_intent": 25,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 5,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 94,
+      "decision": "WRITE",
+      "sources": [
+        {
+          "type": "store",
+          "url": "https://store.steampowered.com/app/996580/",
+          "title": "Spyro™ Reignited Trilogy sur Steam",
+          "evidence": "Données officielles de la fiche Steam de Spyro™ Reignited Trilogy, consultée le 2026-12-11. Développeur : Toys for Bob, Iron Galaxy Studios. Éditeur : Activision. Date de sortie sur Steam : 3 sept. 2019. Genres : Action, Aventure. Systèmes pris en charge sur Steam : Windows. Configuration PC Minimale : ; Système d'exploitation et processeur 64 bits nécessaires ; Système d'exploitation *: Windows 7 ; Processeur : Intel Core i3-2100 | AMD FX-6300 ; Mémoire vive : 4 GB de mémoire ; Graphiques : NVIDIA GeForce GTX 660 (2 GB) | AMD Radeon HD 7850 (2 GB) ; DirectX : Version 9.0 ; Espace disque : 40 GB d'espace disque disponible ; Carte son : DirectX Compatible. Configuration PC Recommandée : ; Système d'exploitation et processeur 64 bits nécessaires ; Système d'exploitation *: Windows 7 ; Processeur : Intel Core i5-2500K | AMD FX-8350 ; Mémoire vive : 8 GB de mémoire ; Graphiques : NVIDIA GeForce GTX 960 (2 GB) | AMD Radeon RX 480 ; DirectX : Version 9.0 ; Espace disque : 40 GB d'espace disque disponible ; Carte son : DirectX Compatible.",
+          "evidence_origin": "steam_store_api",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_bcf2c7104b393806c478e7a324630487970ee829.1920x1080.jpg?t=1781038162"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "configuration pc Spyro™ Reignited Trilogy",
+        "secondary_keywords": [
+          "Spyro™ Reignited Trilogy PC",
+          "Spyro™ Reignited Trilogy Steam"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Réponse evergreen fondée sur les sources vérifiées",
+        "suggested_title": "Configuration PC Spyro™ Reignited Trilogy : minimale, recommandée et conseils"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "evg-multi-996580",
+      "topic": "Spyro™ Reignited Trilogy multijoueur : coop, en ligne et modes de jeu",
+      "detected_at": "2026-12-11T18:41:13.173557+00:00",
+      "analysed_at": "2026-12-11T18:41:14.301636+00:00",
+      "scores": {
+        "durability": 25,
+        "search_intent": 25,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 5,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 94,
+      "decision": "WRITE",
+      "sources": [
+        {
+          "type": "store",
+          "url": "https://store.steampowered.com/app/996580/",
+          "title": "Spyro™ Reignited Trilogy sur Steam",
+          "evidence": "Données officielles de la fiche Steam de Spyro™ Reignited Trilogy, consultée le 2026-12-11. Développeur : Toys for Bob, Iron Galaxy Studios. Éditeur : Activision. Date de sortie sur Steam : 3 sept. 2019. Genres : Action, Aventure. Systèmes pris en charge sur Steam : Windows. Modes et fonctionnalités déclarés sur Steam : Solo, Succès Steam, Compat. contrôleurs complète, Cartes à échanger Steam, Steam Cloud, Remote Play sur téléphone, Remote Play sur tablette, Remote Play sur télévision, Partage familial. Seuls les modes de cette liste sont confirmés ; un mode absent de la liste n'est pas annoncé sur la fiche Steam. Prise en charge des manettes : complète. Présentation officielle : Toujours aussi brûlant et attachant, Spyro revient dans une HD flamboyante avec Spyro™ Reignited Trilogy ! Rallumez la flamme avec les trois jeux originaux, Spyro™ the Dragon, Spyro™ 2: Ripto's Rage! et Spyro™: Year of the Dragon.",
+          "evidence_origin": "steam_store_api",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_bcf2c7104b393806c478e7a324630487970ee829.1920x1080.jpg?t=1781038162"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Spyro™ Reignited Trilogy multijoueur",
+        "secondary_keywords": [
+          "Spyro™ Reignited Trilogy PC",
+          "Spyro™ Reignited Trilogy Steam"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Réponse evergreen fondée sur les sources vérifiées",
+        "suggested_title": "Spyro™ Reignited Trilogy multijoueur : coop, en ligne et modes de jeu"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "evg-config-361420",
+      "topic": "Configuration PC ASTRONEER : minimale, recommandée et conseils",
+      "detected_at": "2026-12-11T18:41:13.613075+00:00",
+      "analysed_at": "2026-12-11T18:41:14.301664+00:00",
+      "scores": {
+        "durability": 25,
+        "search_intent": 25,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 5,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 94,
+      "decision": "WRITE",
+      "sources": [
+        {
+          "type": "store",
+          "url": "https://store.steampowered.com/app/361420/",
+          "title": "ASTRONEER sur Steam",
+          "evidence": "Données officielles de la fiche Steam de ASTRONEER, consultée le 2026-12-11. Développeur : System Era Softworks. Éditeur : System Era Softworks. Date de sortie sur Steam : 5 févr. 2019. Genres : Aventure, Indépendant. Systèmes pris en charge sur Steam : Windows. Configuration PC Minimale : ; Système d'exploitation et processeur 64 bits nécessaires ; Système d'exploitation *: Windows 7 (64 bits uniquement), Windows 8 (64 bits uniquement), Windows 10 (64 bits uniquement) ; Processeur : X64 Dual Core, 2+ GHz ; Mémoire vive : 4 GB de mémoire ; Graphiques : Processeur graphique de 1 Go de VRAM ; DirectX : Version 11 ; Espace disque : 2 GB d'espace disque disponible ; Carte son : Any ; Notes supplémentaires : Internet connection required for online multiplayer. Configuration PC Recommandée : ; Système d'exploitation et processeur 64 bits nécessaires ; Système d'exploitation *: Windows 7 (64 bits uniquement), Windows 8 (64 bits uniquement), Windows 10 (64 bits uniquement) ; Processeur : X64 Quad Core, 3+ GHz ; Mémoire vive : 8 GB de mémoire ; Graphiques : Processeur graphique de 2 Go de VRAM ; DirectX : Version 11 ; Réseau : connexion internet haut débit ; Espace disque : 4 GB d'espace disque disponible ; Carte son : Any.",
+          "evidence_origin": "steam_store_api",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/ss_539bc5211ccdad2bc6cc70e4af40194d74eb0256.1920x1080.jpg?t=1796940557"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "configuration pc ASTRONEER",
+        "secondary_keywords": [
+          "ASTRONEER PC",
+          "ASTRONEER Steam"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Réponse evergreen fondée sur les sources vérifiées",
+        "suggested_title": "Configuration PC ASTRONEER : minimale, recommandée et conseils"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "evg-multi-361420",
+      "topic": "ASTRONEER multijoueur : coop, en ligne et modes de jeu",
+      "detected_at": "2026-12-11T18:41:13.613128+00:00",
+      "analysed_at": "2026-12-11T18:41:14.301685+00:00",
+      "scores": {
+        "durability": 25,
+        "search_intent": 25,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 84,
+      "decision": "WRITE",
+      "sources": [
+        {
+          "type": "store",
+          "url": "https://store.steampowered.com/app/361420/",
+          "title": "ASTRONEER sur Steam",
+          "evidence": "Données officielles de la fiche Steam de ASTRONEER, consultée le 2026-12-11. Développeur : System Era Softworks. Éditeur : System Era Softworks. Date de sortie sur Steam : 5 févr. 2019. Genres : Aventure, Indépendant. Systèmes pris en charge sur Steam : Windows. Modes et fonctionnalités déclarés sur Steam : Solo, Multijoueur, Coopération, Coopération en ligne, Succès Steam, Compat. contrôleurs complète, Prise en charge des manettes DUALSHOCK 4, Steam Cloud, Remote Play sur tablette, Remote Play sur télévision, Partage familial. Seuls les modes de cette liste sont confirmés ; un mode absent de la liste n'est pas annoncé sur la fiche Steam. Prise en charge des manettes : complète. Présentation officielle : Interagissez avec de nouveaux mondes étranges d'une manière unique et tactile, en modelant l'environnement comme si vous sculptiez de la glaise. Travaillez seul ou à plusieurs pour construire votre base, maîtriser la gestion des ressources et bien plus encore dans ce bac à sable spatial!",
+          "evidence_origin": "steam_store_api",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/ss_539bc5211ccdad2bc6cc70e4af40194d74eb0256.1920x1080.jpg?t=1796940557"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "ASTRONEER multijoueur",
+        "secondary_keywords": [
+          "ASTRONEER PC",
+          "ASTRONEER Steam"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Réponse evergreen fondée sur les sources vérifiées",
+        "suggested_title": "ASTRONEER multijoueur : coop, en ligne et modes de jeu"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-ea-s-iron-man-game-may-finally-resurface-at-the-game-aw-4615b889f5a5",
+      "topic": "EA's Iron Man game may finally resurface at The Game Awards, internet sleuths think",
+      "detected_at": "2026-11-27T22:56:49.227907+00:00",
+      "analysed_at": "2026-12-11T18:41:14.301710+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/action/eas-iron-man-game-may-finally-resurface-at-the-game-awards-after-4-years-of-silence-internet-sleuths-believe/",
+          "title": "EA's Iron Man game may finally resurface at The Game Awards, internet sleuths think",
+          "evidence": "<article> <p>We haven't heard much about the Iron Man game at <a href=\"https://www.gamesradar.com/uk/tag/ea/\">EA</a>'s Motive Studio since it was announced in 2022. Really, we haven't heard anything, but there's been a reasonable suggestion that we'll finally learn more at this year's The Game Awards.</p><p>The first and most prominent clue that something is brewing comes from the company itself, as the official website's <a href=\"https://www.ea.com/ea-studios/motive/about\" target=\"_blank\">been revamped</a>. There's no mention of Iron Man anywhere on the site, but the fact it's been made to look all nice and sleek indicates someone's taking care of it, and there may well be a flurry of activity on the way.</p><p>On top of that, you have The Game Awards itself being sponsored by Disney this year. The ceremony is being livestreamed on Disney Plus, and a significant number of projects under the House of Mouse are expected to appear.</p><div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"low\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/Wb8Tq_HD4E8\" allowfullscreen=\"\"></iframe></div></div><p>Marvel Studios has been part of the D"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "EA's Iron Man game may finally resurface at The Game Awards, internet sleuths think",
+        "secondary_keywords": [
+          "EA's Iron Man game may finally resurface at The Game Awards, internet sleuths think date de sortie",
+          "EA's Iron Man game may finally resurface at The Game Awards, internet sleuths think plateformes",
+          "EA's Iron Man game may finally resurface at The Game Awards, internet sleuths think gameplay",
+          "EA's Iron Man game may finally resurface at The Game Awards, internet sleuths think guide",
+          "EA's Iron Man game may finally resurface at The Game Awards, internet sleuths think avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "EA's Iron Man game may finally resurface at The Game Awards, internet sleuths think"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-lucia-actor-dedicated-almost-a-decade-to-bringing-dd9086fef813",
+      "topic": "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life",
+      "detected_at": "2026-11-27T22:56:49.228097+00:00",
+      "analysed_at": "2026-12-11T18:41:14.301737+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-dedicated-almost-a-decade-to-bringing-rockstars-new-protagonist-to-life-and-its-been-a-whirlwind-for-her-since-launch/",
+          "title": "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life",
+          "evidence": "<article> <p>The wait for <a href=\"https://www.gamesradar.com/gta-6/\">GTA 6</a> was undeniably long, with 13 years passing since Rockstar's last Grand Theft Auto entry dropped and its new behemoth – but fans aren't the only ones who felt the wait… those behind the game did, too.</p><p>Especially <a href=\"https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-revealed-thanks-to-the-game-awards-best-performance-nomination-and-yes-its-exactly-who-everyone-expected/\">co-protagonist Lucia's own actor</a>, Manni L. Perez, who says she's worked on Grand Theft Auto 6 for nearly ten years now – the majority of those 13 years following GTA 5. <br /><br />\"Life has been such a whirlwind these past couple of days and I just want to take a moment to say thank you,\" she writes on <a href=\"https://www.instagram.com/mannilperez/?hl=en\" target=\"_blank\">Instagram</a>. \"Thank you to all the new followers, to all the beautiful messages, and the positive reception the game and my character have received.\"</p><p>She then recalls the amount of time she's spent in Lucia's shoes: \"I've dedicated almost a decade to bringing Lucia to life. She's been such a significant part of mine and I am beyo"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life",
+        "secondary_keywords": [
+          "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life date de sortie",
+          "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life plateformes",
+          "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life gameplay",
+          "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life guide",
+          "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-it-was-by-far-the-toughest-thing-i-ve-done-denis-villen-5d4a288f131a",
+      "topic": "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen",
+      "detected_at": "2026-11-28T10:53:50.062041+00:00",
+      "analysed_at": "2026-12-11T18:41:14.301762+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-part-one-making-of-denis-villeneuve-timothee-chalamet/",
+          "title": "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen",
+          "evidence": "<article> <p>Ahead of the release of the final film in Denis Villeneuve's Dune trilogy, we're heading back to where it all began. In this 2021 feature we went deep with the cast and creators of the first movie, unpicking the legacy of the previous Dune adaptation as Villeneuve told us in his own words what he wanted his new vision of this world to be. </p><p>Taken from issue 315 of Total Film, this feature has interviews from the director as well as his cast, including Timothée Chalamet, Rebecca Ferguson, Oscar Isaac, Josh Brolin, Zendaya, and Jason Momoa, for the ultimate preview. So strap in and travel back in time with us to Arrakis to celebrate our first entry into the incredible universe that this first movie established on screen.</p><p>There's no doubt that <a href=\"https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3-release-date-cast-trailer-plot/\">Dune 3</a> is one of the biggest <a href=\"https://www.gamesradar.com/upcoming-movies/\">upcoming movies</a> of the year, due to hit theaters the same day as <a href=\"https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-release-date-cast-plot-trailer/\">Avengers: Doomsday</a>. Based on everything we've "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen",
+        "secondary_keywords": [
+          "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen date de sortie",
+          "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen plateformes",
+          "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen gameplay",
+          "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen guide",
+          "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-despite-not-being-a-direct-adaptation-director-of-netfl-28bb682a32b7",
+      "topic": "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game",
+      "detected_at": "2026-11-28T10:53:50.062251+00:00",
+      "analysed_at": "2026-12-11T18:41:14.301789+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/entertainment/live-action-shows/despite-not-being-a-direct-adaptation-director-of-netflixs-assassins-creed-series-says-its-very-much-in-the-lore-of-the-game/",
+          "title": "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game",
+          "evidence": "<article> <p>Netflix's upcoming Assassin's Creed show will be true to the games, its director has promised. Stefan Schwartz, who directed several episodes of the upcoming series, shared an update on its progress with GamesRadar+.</p><p>The series is set in the world of the franchise but tells an original story, according to the streaming service. However, as Schwartz points out: \"It's very much in the lore of Assassin's Creed, it's still very much in it, and I think it's a fun version of that world: big scale and lots of running on roofs.\"</p><p>The show wrapped filming in November 2026 after filming on location. \"Yes, that was hot and lovely,\" Schwartz smiles when asked about filming in Rome. \"[It was] also shot a little bit in Bulgaria as well. So I'm still editing that now.\"</p><p>Set in 64AD, <a href=\"https://www.gamesradar.com/entertainment/live-action-shows/netflixs-assassins-creed-show-confirms-all-new-time-period-but-will-return-to-a-fan-favorite-location/\">exact story details for the upcoming live-action show</a> are being kept under wraps, but according to Netflix it will tell an \"original story set in the heart of the Roman Empire\". </p><p>Furious star Lola Petticrew sta"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game",
+        "secondary_keywords": [
+          "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game date de sortie",
+          "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game plateformes",
+          "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game gameplay",
+          "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game guide",
+          "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

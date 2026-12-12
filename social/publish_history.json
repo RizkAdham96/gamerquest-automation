@@ -1126,16 +1126,16 @@
     "instagram": {
       "published": false,
       "post_id": "",
-      "updated_at_utc": "2026-12-11T04:41:25.393127Z",
-      "carousel_version": "797f0a09ab4e50792ad461dde9dc3ab8a33bc3ad06ba93970c15f01515c13426",
-      "error": "Meta API error | HTTP status: 400 | message: Only photo or video can be accepted as media type. | type: OAuthException | code: 9004 | error_subcode: 2207052 | fbtrace_id: Amrb-4_H9YtokMmBr0w9eMJ"
+      "updated_at_utc": "2026-12-12T04:31:22.711410Z",
+      "carousel_version": "9900bf6ea1e31d982bd4892beea51d50e0672949a3eb4c147489b06c6a85a0f5",
+      "error": "Meta API error | HTTP status: 400 | message: Only photo or video can be accepted as media type. | type: OAuthException | code: 9004 | error_subcode: 2207052 | fbtrace_id: ANdo4FaTV9WUwwNs_kD2Jhj"
     },
     "facebook": {
       "published": true,
-      "post_id": "1303389956186440_122132735337446919",
-      "updated_at_utc": "2026-12-11T04:41:36.100935Z",
-      "published_at_utc": "2026-12-11T04:41:36.100935Z",
-      "carousel_version": "797f0a09ab4e50792ad461dde9dc3ab8a33bc3ad06ba93970c15f01515c13426"
+      "post_id": "1303389956186440_122132859453446919",
+      "updated_at_utc": "2026-12-12T04:31:36.420563Z",
+      "published_at_utc": "2026-12-12T04:31:36.420563Z",
+      "carousel_version": "9900bf6ea1e31d982bd4892beea51d50e0672949a3eb4c147489b06c6a85a0f5"
     }
   }
 }

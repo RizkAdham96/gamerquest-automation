@@ -1,7 +1,54 @@
 {
-  "generated_at": "2026-12-10T14:44:14.259459+00:00",
+  "generated_at": "2026-12-12T15:00:19.110185+00:00",
   "count": 50,
   "articles": [
+    {
+      "source_id": "5b1ff972b3e9fcf8c2d5bb8f18a2f4617aa04d248c6b960e191e70675cbc3de3",
+      "title": "Comment réparer un jeu Steam qui ne se lance pas en 2026 : 5 correctifs rapides",
+      "excerpt": "Le bouton Play passe à « Running » puis revient à « Play » sans ouvrir le jeu. Suivez nos 5 correctifs rapides : redémarrage, vérification des fichiers, nettoyage des options de lancement, mise à jour des pilotes et plus.",
+      "content": "<p>Vous cliquez sur <strong>Play</strong>, le bouton bascule en <em>Running</em>, puis revient immédiatement à <em>Play</em> : le jeu ne démarre jamais. Avant de réinstaller le titre, testez ces cinq <a href=\"https://gamerquestfr.com/mise-a-jour-beast-lord-the-new-land-14-septembre-2026/\">correctifs</a> rapides recommandés par Steam.</p>\n<h2>1. Redémarrer votre PC</h2>\n<p>Un processus de jeu bloqué peut rester actif en arrière‑plan. Un simple redémarrage libère la mémoire et les ressources occupées, ce qui résout souvent le problème d’un <a href=\"https://gamerquestfr.com/call-of-duty-modern-warfare-4-date-de-sortie-double-xp/\">lancement</a> qui échoue.</p>\n<h2>2. Vérifier l’intégrité des fichiers du jeu</h2>\n<p>Dans votre bibliothèque Steam, faites un clic droit sur le jeu, choisissez <strong>Propriétés</strong> → <strong>Fichiers locaux</strong> → <strong>Vérifier l’intégrité des fichiers du jeu</strong>. Steam compare chaque fichier à la version officielle et télécharge les pièces manquantes ou corrompues. Un message indiquant que « quelques fichiers ont échoué à la vérification » est normal ; il s’agit généralement de fichiers de configuration locaux qui n’ont pas besoin d’être remplacés.</p>\n<h2>3. Nettoyer les options de lancement</h2>\n<p>Dans la même fenêtre de propriétés, ouvrez l’onglet <strong>Général</strong> et supprimez tout texte présent dans le champ <em>Options de lancement</em>. Des paramètres obsolètes ou mal formatés peuvent empêcher le jeu de s’ouvrir.</p>\n<h2>4. Mettre à jour les pilotes graphiques et Windows</h2>\n<p>Des pilotes vidéo dépassés sont une cause fréquente de plantage avant même le lancement du jeu. Téléchargez la dernière version du pilote depuis le site du fabricant (NVIDIA, AMD ou Intel) et assurez‑vous que Windows est à jour via les <em>Paramètres → Mise à jour &amp; sécurité</em>.</p>\n<h2>5. Exécuter Steam en tant qu’administrateur</h2>\n<p>Un droit d’accès insuffisant peut bloquer le lancement. Faites un clic droit sur le raccourci Steam et choisissez <strong>Exécuter en tant qu’administrateur</strong>. Confirmez l’invite UAC si nécessaire.</p>\n<h2>6. Vider le cache de téléchargement de Steam</h2>\n<p>Allez dans <strong>Steam → Paramètres → Téléchargements</strong> et cliquez sur <strong>Vider le cache de téléchargement</strong>. Steam redémarrera, vous demandera de vous reconnecter, mais vos jeux installés resteront intacts.</p>\n<p>Appliquez chaque correctif l’un après l’autre, en testant le lancement du jeu après chaque étape. Dans la plupart des cas, l’une de ces solutions résout le problème et vous permet de replonger rapidement dans votre aventure virtuelle.</p>",
+      "slug": "reparer-jeu-steam-ne-se-lance-pas-2026",
+      "category": "Guides",
+      "tags": [
+        "Steam",
+        "dépannage",
+        "jeu PC",
+        "vérification fichiers",
+        "mise à jour pilotes",
+        "administrateur"
+      ],
+      "seo": {
+        "seo_title": "Comment réparer un jeu Steam qui ne se lance pas en 2026 – 5 solutions rapides",
+        "meta_description": "Découvrez 5 solutions rapides pour résoudre le problème d'un jeu Steam qui ne se lance pas en 2026 : redémarrage, vérification des fichiers, mise à jour des pilotes, exécution en admin et nettoyage du cache.",
+        "primary_keyword": "jeu Steam ne se lance pas",
+        "secondary_keywords": [
+          "vérifier intégrité fichiers Steam",
+          "réparer jeu Steam",
+          "mise à jour pilotes Windows",
+          "exécuter Steam en tant qu'administrateur",
+          "vider cache téléchargement Steam",
+          "options de lancement Steam"
+        ],
+        "search_intent": "Informational"
+      },
+      "source": {
+        "url": "https://www.youtube.com/watch?v=-a9_xS7LS3g",
+        "title": "How to Fix a Steam Game Not Launching in 2026 (Verify Files and 5 Quick Fixes)",
+        "published_date": "Wed, 09 Dec 2026 00:00:00 GMT",
+        "domain": "youtube.com"
+      },
+      "official_source": null,
+      "created_at": "2026-12-12T15:00:18.047855+00:00",
+      "featured_image": {
+        "url": "https://raw.githubusercontent.com/RizkAdham96/gamerquest-automation/main/generated_news_images/reparer-jeu-steam-ne-se-lance-pas-2026.jpg",
+        "filename": "reparer-jeu-steam-ne-se-lance-pas-2026.jpg",
+        "alt": "Comment réparer un jeu Steam qui ne se lance pas en 2026 : 5 correctifs rapides - GamerQuest",
+        "caption": "Illustration de l'article « Comment réparer un jeu Steam qui ne se lance pas en 2026 : 5 correctifs rapides ».",
+        "description": "Image GamerQuest générée automatiquement à partir d'un visuel contextuel de la source lorsqu'il est disponible.",
+        "source_image_url": "https://img.youtube.com/vi/-a9_xS7LS3g/maxresdefault.jpg"
+      },
+      "platforms": []
+    },
     {
       "source_id": "96104106b75aeb0990648b60cfce422aa40fb9ac53a2bc09ee1a26cff4b9962b",
       "title": "Dispatch : sur quelles plateformes le jeu est‑il disponible ?",
@@ -2469,60 +2516,6 @@
       },
       "platforms": [
         "Nintendo"
-      ]
-    },
-    {
-      "source_id": "9468912866b41d16c22ffe001341fe1bb4a4849684cb3e46f97c495c53347e8f",
-      "title": "Grand Theft Auto 6 : date de sortie 2026, plateformes et informations confirmées",
-      "excerpt": "Aucune date officielle n’a été communiquée pour GTA 6 en 2026. Voici ce que l’on sait réellement sur la sortie, les consoles et les détails confirmés.",
-      "content": "<p>À ce jour, Rockstar Games n’a pas publié de date officielle de sortie pour <strong>Grand Theft Auto 6</strong> en 2026. Malgré de nombreuses rumeurs, aucune information confirmée n’est disponible concernant le jour, le mois ou l’année de lancement.</p>\n<h2>Quelle est la date de sortie de Grand Theft Auto 6 ?</h2>\n<p>Rien n’a été annoncé officiellement. Les médias et les rumeurs circulent, mais aucune source fiable n’a confirmé une date de sortie pour 2026.</p>\n<h2>Sur quelles plateformes le jeu sera‑t‑il disponible ?</h2>\n<p>Rockstar n’a pas indiqué les plateformes prévues. Il est raisonnable de supposer que le titre sera destiné aux consoles de nouvelle génération (PlayStation 5, <a href=\"https://gamerquestfr.com/digimon-story-time-stranger-dlc-date-sortie/\">Xbox Series</a> X/S) et éventuellement aux PC, mais cela reste non confirmé.</p>\n<h2>Quel sera le prix de Grand Theft Auto 6 ?</h2>\n<p>Aucun communiqué officiel ne précise le prix de lancement du jeu.</p>\n<h2>Que sait‑on du gameplay de Grand Theft Auto 6 ?</h2>\n<p>Les développeurs n’ont pas encore révélé de détails concrets sur le gameplay, les mécaniques ou les environnements du jeu.</p>\n<h2>Grand Theft Auto 6 proposera‑t‑il du multijoueur ?</h2>\n<p>Rockstar n’a pas confirmé la présence d’un mode <a href=\"https://gamerquestfr.com/date-de-sortie-path-of-exile-2-decembre-2026/\">multijoueur</a> pour GTA 6. Les informations à ce sujet restent inexistantes.</p>\n<p>En résumé, aucune information officielle n’est disponible concernant la date de sortie, les plateformes, le prix, le gameplay ou le mode <a href=\"https://gamerquestfr.com/nintendo-direct-septembre-2026-annonces/\">multijoueur</a> de Grand Theft Auto 6. Nous vous tiendrons informés dès que Rockstar Games publiera des annonces vérifiées.</p>",
-      "slug": "date-de-sortie-gta-6-2026",
-      "category": "Actualités",
-      "tags": [
-        "Grand Theft Auto 6",
-        "GTA 6",
-        "date de sortie",
-        "PlayStation 5",
-        "Xbox Series X/S",
-        "Nintendo",
-        "PlayStation",
-        "Xbox"
-      ],
-      "seo": {
-        "seo_title": "Date de sortie GTA 6 2026 : ce que l’on sait réellement",
-        "meta_description": "Aucune date officielle n’a été annoncée pour Grand Theft Auto 6 en 2026. Découvrez les informations confirmées, les plateformes attendues et les rumeurs vérifiées.",
-        "primary_keyword": "date de sortie GTA 6 2026",
-        "secondary_keywords": [
-          "GTA 6 sortie 2026",
-          "Grand Theft Auto 6 plateforme",
-          "GTA 6 prix",
-          "GTA 6 gameplay",
-          "GTA 6 multijoueur",
-          "GTA 6 PS5",
-          "GTA 6 Xbox Series X/S"
-        ],
-        "search_intent": "News"
-      },
-      "source": {
-        "url": "https://www.radiotimes.com/technology/gaming/video-game-release-dates",
-        "title": "2026 video game release dates: PS5, PS4, Xbox, PC and Switch",
-        "published_date": "Tue, 08 Sep 2026 02:00:00 GMT",
-        "domain": "radiotimes.com"
-      },
-      "official_source": null,
-      "created_at": "2026-09-13T16:07:12.934264+00:00",
-      "featured_image": {
-        "url": "https://raw.githubusercontent.com/RizkAdham96/gamerquest-automation/main/generated_news_images/date-de-sortie-gta-6-2026.jpg",
-        "filename": "date-de-sortie-gta-6-2026.jpg",
-        "alt": "Grand Theft Auto 6 : date de sortie 2026, plateformes et informations confirmées - GamerQuest",
-        "caption": "Illustration de l'article « Grand Theft Auto 6 : date de sortie 2026, plateformes et informations confirmées ».",
-        "description": "Image GamerQuest générée automatiquement à partir d'un visuel contextuel de la source lorsqu'il est disponible.",
-        "source_image_url": "https://images.immediate.co.uk/production/volatile/sites/3/2026/08/2026-video-game-release-dates-wolverine-d3bbc69.jpg?resize=1200%2C630"
-      },
-      "platforms": [
-        "Nintendo",
-        "PlayStation",
-        "Xbox"
       ]
     }
   ]

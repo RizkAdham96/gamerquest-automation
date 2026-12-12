@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-11T18:41:14.301793+00:00",
+  "updated_at": "2026-12-12T17:21:07.426421+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -41086,6 +41086,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-all-11-gta-6-meditation-spots-and-where-to-find-them-ea7c8528b7f5",
+      "topic": "All 11 GTA 6 meditation spots and where to find them",
+      "detected_at": "2026-11-28T10:53:50.064812+00:00",
+      "analysed_at": "2026-12-12T17:21:07.426201+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/",
+          "title": "All 11 GTA 6 meditation spots and where to find them",
+          "evidence": "<article> <p>There are 11 meditation spots in GTA 6 you can find and use to gain a boost to your max Focus. Confusingly, however, there's a trophy or achievement for meditating a total of 18 times in the game. That's because there are two tutorial spots that only Jason can access, and which one you get depends on what you do <a href=\"https://www.gamesradar.com/games/grand-theft-auto/gta-6-tourist-trap\">before the end of Chapter 1 in GTA 6</a>. After that there are eight spots that both Jason and Lucia can both do separately, and then a final spot that unlocks at the end that they can only do together. <br /><br />Not the clearest system in terms of making 11 add up to 18 but if you just follow the map below you'll find them all. They're often highlighted or pinpointed as you play and explore, but if you want that sweet Focus boost sooner rather than later it's worth chasing, as well as looking into the other <a href=\"https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/\">GTA 6 max stat increasing missions</a> you can find. </p><section class=\"article__schema-question\"><h3></h3><article class=\"article__schema-answer\"></article></section><h3 class=\"article-"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "All 11 GTA 6 meditation spots and where to find them",
+        "secondary_keywords": [
+          "All 11 GTA 6 meditation spots and where to find them date de sortie",
+          "All 11 GTA 6 meditation spots and where to find them plateformes",
+          "All 11 GTA 6 meditation spots and where to find them gameplay",
+          "All 11 GTA 6 meditation spots and where to find them guide",
+          "All 11 GTA 6 meditation spots and where to find them avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "All 11 GTA 6 meditation spots and where to find them"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-team-cherry-uses-its-silksong-money-to-help-other-indie-75abf7aaa486",
+      "topic": "Team Cherry uses its Silksong money to help other indies, publishing several gorgeous Steam games",
+      "detected_at": "2026-11-28T10:53:50.065019+00:00",
+      "analysed_at": "2026-12-12T17:21:07.426255+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/team-cherry-uses-its-silksong-money-to-help-other-indies-publishing-a-new-game-from-the-voice-of-hornet-alongside-other-gorgeous-steam-releases/",
+          "title": "Team Cherry uses its Silksong money to help other indies, publishing several gorgeous Steam games",
+          "evidence": "<article> <p>Hollow Knight house Team Cherry hosted a short \"Cherry Time\" showcase today, November 27, with much of it focusing on other indie devs who'll surely benefit from the visibility. One of those developers is Makoto Koji, known to many as the voice of Hornet in both Hollow Knight and Silksong, who now has a gorgeous game of her own on the way. </p><p>It's official: Team Cherry is a publisher now. \"As soon as their games are ready, these new titles will be releasing under the brand new Team Cherry Presents label,\" <a href=\"https://www.teamcherry.com.au/blog/its-cherry-time\" target=\"_blank\"><u>a blog post</u></a> explains. This label is helmed by Team Cherry's fourth employee, Huy Le, who now acts as \"technical director and on-going support for all the Team Cherry Presents games.\" That's right, folks: to support its publishing operations, Team Cherry has expanded by a whopping 33% and hired one whole person. </p><p>Newly minted Steam store pages confirm that Team Cherry is the publisher for all three of the upcoming indie games revealed at today's Cherry Time show: <a href=\"https://store.steampowered.com/app/5571470/Blokkan_Secret_of_the_Walking_City/?curator_clanid=33040195"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Team Cherry uses its Silksong money to help other indies, publishing several gorgeous Steam games",
+        "secondary_keywords": [
+          "Team Cherry uses its Silksong money to help other indies, publishing several gorgeous Steam games date de sortie",
+          "Team Cherry uses its Silksong money to help other indies, publishing several gorgeous Steam games plateformes",
+          "Team Cherry uses its Silksong money to help other indies, publishing several gorgeous Steam games gameplay",
+          "Team Cherry uses its Silksong money to help other indies, publishing several gorgeous Steam games guide",
+          "Team Cherry uses its Silksong money to help other indies, publishing several gorgeous Steam games avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Team Cherry uses its Silksong money to help other indies, publishing several gorgeous Steam games"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-fortnite-out-of-time-event-will-give-everyone-a-gold-sk-8bf16d1b405b",
+      "topic": "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token",
+      "detected_at": "2026-11-28T21:53:10.128327+00:00",
+      "analysed_at": "2026-12-12T17:21:07.426284+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/fortnite/fortnite-out-of-time-event-will-give-everyone-a-solid-gold-skin-thats-even-rarer-than-the-pirate-token/",
+          "title": "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token",
+          "evidence": "<article> <p>Fortnite's end-of-season live event, Out of Time, is almost here, and Epic has now confirmed a huge reward for anyone who joins it… but there's a catch.</p><p>No, it's not the <a href=\"https://www.gamesradar.com/games/fortnite/fortnite-pirate-shop-token/\"><u>Pirate Token</u></a>, but it's actually even rarer. Epic is granting everyone who joins the live event a Solid Gold skin. These have had a 1-in-1,562,500 (yes, over 1.5 <em>million</em>) chance of being unlocked when opening a chest this season, with a different one available each week, including golden versions of Hatsune Miku and A$AP Rocky. </p><p>Obviously, based on those odds, it's extremely unlikely you've found one even if you've been playing daily – I completed my battle pass weeks ago with no luck – so it's a pretty great reward to cap off the season. However, there is one downside – the skin you get is randomly chosen from the options you've not yet unlocked, so you won't be able to pick whether you get Solid Gold A$AP Rocky, Lil Uzi Vert, Miku, Kasane Teto, or Captain X. </p><p>As someone who's collected all the other Hatsune Miku skins in Fortnite, am I going to be a bit disappointed if I don't roll the"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token",
+        "secondary_keywords": [
+          "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token date de sortie",
+          "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token plateformes",
+          "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token gameplay",
+          "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token guide",
+          "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-gta-6-took-so-long-partly-because-devs-took-months-to-a-2ccc646ef63f",
+      "topic": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full",
+      "detected_at": "2026-11-28T21:53:10.128445+00:00",
+      "analysed_at": "2026-12-12T17:21:07.426309+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/",
+          "title": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full",
+          "evidence": "<article> <p>The attention to detail in <a href=\"https://www.gamesradar.com/uk/gta-6/\"><u>GTA 6</u></a> is astounding, but one particularly impressive facet comes from how Jason and Lucia move when their hands are full. Rockstar Games' director of animation, Mike Jones, says it \"took months\" to properly animate all of those specific and rare animations.</p><p>Whenever Jason and Lucia have a sandwich in one of their hands and a drink in the other, for example, the devs needed to change the way the characters interact with the wider world. How do they whip out their phones, or hug each other, or open doors? If Lucia's holding a sports bag full of dirty cash while shooting police with a normally two-handed shotgun, how might she reload her weapon?. </p><p>\"We put a huge effort into the details, which means teams caring about something as mundane as how the players might use a door when carrying drinks. Lucia may turn her back to open a door with her hip whilst her hands are occupied. That took months of development, but it matters,\" Jones says in quotes given to GamesRadar+ ahead of our GTA 6 review.</p><p>In a f<a href=\"https://bsky.app/profile/mrmjones.bsky.social/post/3n35mgy6src2t"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full",
+        "secondary_keywords": [
+          "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full date de sortie",
+          "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full plateformes",
+          "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full gameplay",
+          "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full guide",
+          "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-i-rescued-a-hogtied-old-man-from-bdsm-hell-in-gta-6-and-08d305767fe6",
+      "topic": "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000",
+      "detected_at": "2026-11-28T21:53:10.128600+00:00",
+      "analysed_at": "2026-12-12T17:21:07.426347+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/i-rescued-a-hogtied-old-man-from-bdsm-hell-in-gta-6-and-all-i-got-was-usd3-000/",
+          "title": "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000",
+          "evidence": "<article> <p>There are so many environmental encounters in GTA 6, I think I'd need months to see them all. It seems NPCs are having loud, obnoxious conversations everywhere I turn, from tips on places to rob to animal rights activists freeing a polar bear in the middle of the highway. Loitering to hear them out comes with the risk of getting entirely sidetracked while out in free roam, so I constantly need to curb my own curiosity. Especially if I want any hope of finishing GTA 6 before Christmas.</p><p>But while driving away from the Port Gellhorn motel as Jason one evening, a frantic woman's pleas made me hit the brakes. She's standing beneath a huge billboard at a near deserted intersection, no car in sight, with little more than a bathrobe protecting her modesty. My Jason is a gentleman, so of course I ask her what's wrong. And so began Jason's forays into pensioner BDSM.</p><h2 id=\"chains-and-whips-excite-me\">Chains and whips excite me</h2><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"a"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000",
+        "secondary_keywords": [
+          "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000 date de sortie",
+          "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000 plateformes",
+          "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000 gameplay",
+          "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000 guide",
+          "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-bioware-veteran-says-mass-effect-andromeda-chased-proce-18840a56f498",
+      "topic": "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long",
+      "detected_at": "2026-11-28T21:53:10.128696+00:00",
+      "analysed_at": "2026-12-12T17:21:07.426371+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/mass-effect/former-bioware-lead-says-mass-effect-andromeda-devs-chased-starfield-style-procedural-planet-generation-for-way-too-long/",
+          "title": "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long",
+          "evidence": "<article> <p><a href=\"https://www.gamesradar.com/mass-effect-andromeda/\">Mass Effect Andromeda</a> suffered hugely because the studio chased procedural planet generation (think <a href=\"https://www.gamesradar.com/starfield/\">Starfield</a> or <a href=\"https://www.gamesradar.com/no-man-s-sky/\">No Man's Sky</a>) for far too long, according to former Bioware producer Mark Darrah.</p><p>The Bioware veteran who had a hand in everything from Dragon Age to Anthem recently spoke to YouTuber Pembridge about the studio's historic run of games - including some of its <a href=\"https://www.gamesradar.com/best-rpg-games/\">best RPGs</a> and the missteps that eventually paved the way for <a href=\"https://www.gamesradar.com/games/rpg/ea-cancels-new-mass-effect-closes-bioware-after-being-bought-by-saudi-arabia/\"><u>Bioware's closure and Mass Effect 5's cancellation</u></a>.</p><div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"high\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/FUoJ8x2LTFA\" allowfullscreen=\"\"></iframe></div></div><p>Asked about what went wrong with Mass Effect Andromeda, Darrah points the finger at the game's scrapped procedur"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long",
+        "secondary_keywords": [
+          "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long date de sortie",
+          "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long plateformes",
+          "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long gameplay",
+          "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long guide",
+          "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-marvel-rivals-takes-another-page-from-overwatch-with-a--7a4127f40c76",
+      "topic": "Marvel Rivals takes another page from Overwatch with a K-pop collab promoting Avengers: Doomsday",
+      "detected_at": "2026-11-28T21:53:10.128800+00:00",
+      "analysed_at": "2026-12-12T17:21:07.426393+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/third-person-shooter/marvel-rivals-takes-another-page-from-overwatchs-playbook-this-time-with-a-k-pop-collab-promoting-its-avengers-doomsday-season/",
+          "title": "Marvel Rivals takes another page from Overwatch with a K-pop collab promoting Avengers: Doomsday",
+          "evidence": "<article> <p><a href=\"https://www.gamesradar.com/uk/marvel-rivals/\"><u>Marvel Rivals</u></a> is borrowing a few more notes from fellow hero shooter Overwatch, this time by collaborating with a popular K-pop group to promote the game's ongoing Avengers: Doomsday season.</p><p>The similarities between Marvel Rivals and Overwatch were debated at length when the superhero shooter first came out two years ago, and since then, both games have continued to impact each other. Marvel Rivals arguably lit a fire under Blizzard's FPS, and that symbiotic relationship isn't changing now, it seems.</p><p>After Overwatch's multiple collaborations with South Korean girl group Le Sserafim, Marvel Rivals has just announced that it's crossing over with South Korean boy group Ateez.</p><div class=\"see-more see-more--clipped\"><figure><blockquote class=\"twitter-tweet hawk-ignore\" data-lang=\"en\" cite=\"https://twitter.com/cantworkitout/status/2126511405130260936\"><p lang=\"en\" dir=\"ltr\">The curtain rises and glitches. The familiar blends with elements from another spacetime. An explosion reverberates through space, closing in on the stage, and there, in the midst of it all, ATEEZ (Seonghwa, Yunho, Yeosang) "
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Marvel Rivals takes another page from Overwatch with a K-pop collab promoting Avengers: Doomsday",
+        "secondary_keywords": [
+          "Marvel Rivals takes another page from Overwatch with a K-pop collab promoting Avengers: Doomsday date de sortie",
+          "Marvel Rivals takes another page from Overwatch with a K-pop collab promoting Avengers: Doomsday plateformes",
+          "Marvel Rivals takes another page from Overwatch with a K-pop collab promoting Avengers: Doomsday gameplay",
+          "Marvel Rivals takes another page from Overwatch with a K-pop collab promoting Avengers: Doomsday guide",
+          "Marvel Rivals takes another page from Overwatch with a K-pop collab promoting Avengers: Doomsday avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Marvel Rivals takes another page from Overwatch with a K-pop collab promoting Avengers: Doomsday"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-even-gta-6-devs-felt-like-the-day-would-never-come-that-5cf71257ee1c",
+      "topic": "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says",
+      "detected_at": "2026-11-28T21:53:10.128895+00:00",
+      "analysed_at": "2026-12-12T17:21:07.426415+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/even-gta-6-devs-felt-like-the-day-would-never-come-that-it-launches-rockstars-rob-nelson-says-it-feels-surreal/",
+          "title": "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says",
+          "evidence": "<article> <p>Even a fair few Rockstar Games workers felt like <a href=\"https://www.gamesradar.com/uk/gta-6/\"><u>GTA 6</u></a>'s launch day \"would never come,\" according to co-studio head and lead developer Rob Nelson. </p><p>The wait for GTA 6 was agonizingly long for some corners of the video game world - it's been 13 years since GTA 5, eight years since Red Dead Redemption 2, and four years since we glimpsed the first set of leaks. The protracted development even led to at least one incredibly popular meme: 'We got X before GTA 6.'</p><p>But GTA 6 hopefuls weren't alone in the feeling - many employees at Rockstar Games felt the same way, apparently. </p><p>In an interview with GamesRadar+ ahead of launch, Nelson said \"it feels surreal\" to see the game finally rolling out across the world. \"I think a lot of us felt like the day would never come. A lot of us, certainly on the senior team, have shipped a fair few games. But it's been a while since we've done one of these and this one took a good chunk of time to sort of figure it out.</p><p>\"I think it's surreal, it's a relief – we're very nervous, when you get really close to something maybe your perspective is a little bit comprom"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says",
+        "secondary_keywords": [
+          "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says date de sortie",
+          "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says plateformes",
+          "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says gameplay",
+          "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says guide",
+          "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

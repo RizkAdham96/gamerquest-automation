@@ -1124,18 +1124,21 @@
   },
   "96104106b75aeb0990648b60cfce422aa40fb9ac53a2bc09ee1a26cff4b9962b": {
     "instagram": {
-      "published": false,
-      "post_id": "",
-      "updated_at_utc": "2026-12-12T04:31:22.711410Z",
-      "carousel_version": "9900bf6ea1e31d982bd4892beea51d50e0672949a3eb4c147489b06c6a85a0f5",
-      "error": "Meta API error | HTTP status: 400 | message: Only photo or video can be accepted as media type. | type: OAuthException | code: 9004 | error_subcode: 2207052 | fbtrace_id: ANdo4FaTV9WUwwNs_kD2Jhj"
+      "published": true,
+      "post_id": "18139162678664348",
+      "updated_at_utc": "2026-12-13T03:15:24.325236Z",
+      "published_at_utc": "2026-12-13T03:15:24.325236Z",
+      "carousel_version": "c906c84901762848fb3e981c128b7f1c5bbfe78cebcfb8ce93a3798d05c517cf",
+      "permalink": "https://www.instagram.com/p/Dg349ZqDZ5i/",
+      "child_count": 3,
+      "verified_at_utc": "2026-12-13T03:15:34.836802+00:00"
     },
     "facebook": {
       "published": true,
-      "post_id": "1303389956186440_122132859453446919",
-      "updated_at_utc": "2026-12-12T04:31:36.420563Z",
-      "published_at_utc": "2026-12-12T04:31:36.420563Z",
-      "carousel_version": "9900bf6ea1e31d982bd4892beea51d50e0672949a3eb4c147489b06c6a85a0f5"
+      "post_id": "1303389956186440_122132983125446919",
+      "updated_at_utc": "2026-12-13T03:15:34.655805Z",
+      "published_at_utc": "2026-12-13T03:15:34.655805Z",
+      "carousel_version": "c906c84901762848fb3e981c128b7f1c5bbfe78cebcfb8ce93a3798d05c517cf"
     }
   }
 }

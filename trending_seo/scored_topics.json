@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-12T17:21:07.426421+00:00",
+  "updated_at": "2026-12-13T16:39:57.614589+00:00",
   "scoring_model": {
     "max_score": 100,
     "criteria": {
@@ -41398,6 +41398,318 @@
         "search_intent_type": "information",
         "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
         "suggested_title": "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-are-expensive-hobby-lamps-worth-it-for-painting-warhamm-6265184c7b6a",
+      "topic": "Are expensive hobby lamps worth it for painting Warhammer?",
+      "detected_at": "2026-11-28T21:53:10.130097+00:00",
+      "analysed_at": "2026-12-13T16:39:57.614453+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/tabletop-gaming/are-expensive-hobby-lamps-worth-it-for-painting-warhammer-we-test-expensive-lamps-versus-cheaper-options-to-find-out/",
+          "title": "Are expensive hobby lamps worth it for painting Warhammer?",
+          "evidence": "<article> <p>A great man once said, “I love lamps”, and as a big Warhammer nerd who likes to while away the hours painting tiny miniatures in the corner of a dark room, that includes hobby lamps.</p><p>But while I’m happy to spend an outrageous amount of money on plastic models, premium paints, and Kolinsky sable paintbrushes, I’ve never really invested in an expensive, tailor-made hobby lamp.</p><p>There are plenty of options out there, ranging from affordable hobby lamps from brands like OTlite through to specialized miniature painting lamps from companies like Siege Studios, Green Stuff World, and RedGrass. So, to find out whether the quality of your light source makes a big difference — and to actually force myself to paint some of my pile of shame — I’ve pitted three hobby lamps, at three different price points, against each other to see which offers the best painting experience. Let’s meet the contenders.</p><p>For the cheap, entry-level model, I'm using my trusty <a href=\"https://www.amazon.com/SKYLEO-Led-Desk-Lamp-Brightness/dp/B0D1DLY4H4/\" target=\"_blank\"><u>SKYLEO LED Desk Lamp</u></a> that I bought from Amazon. This has been my workhorse lamp for three years, but the spe"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Are expensive hobby lamps worth it for painting Warhammer?",
+        "secondary_keywords": [
+          "Are expensive hobby lamps worth it for painting Warhammer? date de sortie",
+          "Are expensive hobby lamps worth it for painting Warhammer? plateformes",
+          "Are expensive hobby lamps worth it for painting Warhammer? gameplay",
+          "Are expensive hobby lamps worth it for painting Warhammer? guide",
+          "Are expensive hobby lamps worth it for painting Warhammer? avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Are expensive hobby lamps worth it for painting Warhammer?"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-black-friday-nintendo-switch-2-deals-are-out-in-full-fo-d29a978e1552",
+      "topic": "Black Friday Nintendo Switch 2 deals are out in full force, I've found the 5 discounts you don't want to miss today",
+      "detected_at": "2026-11-28T21:53:10.131457+00:00",
+      "analysed_at": "2026-12-13T16:39:57.614498+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/live/news/best-black-friday-nintendo-switch-2-deals-top-5-discounts-in-2026/",
+          "title": "Black Friday Nintendo Switch 2 deals are out in full force, I've found the 5 discounts you don't want to miss today",
+          "evidence": "<article> <div class=\"live-content\"><div class=\"fancy-box\"><div class=\"fancy_box-title\">Menu</div><div class=\"fancy_box_body\"><figure class=\"van-image-figure \" ><div class='image-full-width-wrapper'><div class='image-widthsetter' ><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"TSoEvd4DXqsExpTfPaLCXC\" name=\"Black Friday Nintendo Switch 2 deals green\" caption=\"\" alt=\"Nintendo Switch 2 consoles, games, and accessories on a green background with Black Friday deals badge\" src=\"https://cdn.mos.cms.futurecdn.net/TSoEvd4DXqsExpTfPaLCXC-1920-80.jpg\" mos=\"\" link=\"\" align=\"\" fullscreen=\"\" width=\"\" height=\"\" attribution=\"\" endorsement=\"\" class=\"pinterest-pin-exclude\" /></p></div></div><figcaption itemprop=\"caption description\" class=\"\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Future)</span></figcaption></figure><p class=\"fancy-box__body-text\"><strong>1. </strong><a data-analytics-id=\"inline-link\" href=\"#section-black-friday-nintendo-switch-2-deals-at-a-glance\"><strong>Quick links</strong></a></p><p class=\"fancy-box__body-text\"><strong>2. </strong><a data-analytics-id=\"inline-link\" href=\"#section-the-best-black-friday-nintendo-switch-2-deals\"><strong>T"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Black Friday Nintendo Switch 2 deals are out in full force, I've found the 5 discounts you don't want to miss today",
+        "secondary_keywords": [
+          "Black Friday Nintendo Switch 2 deals are out in full force, I've found the 5 discounts you don't want to miss today date de sortie",
+          "Black Friday Nintendo Switch 2 deals are out in full force, I've found the 5 discounts you don't want to miss today plateformes",
+          "Black Friday Nintendo Switch 2 deals are out in full force, I've found the 5 discounts you don't want to miss today gameplay",
+          "Black Friday Nintendo Switch 2 deals are out in full force, I've found the 5 discounts you don't want to miss today guide",
+          "Black Friday Nintendo Switch 2 deals are out in full force, I've found the 5 discounts you don't want to miss today avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Black Friday Nintendo Switch 2 deals are out in full force, I've found the 5 discounts you don't want to miss today"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-hollow-knight-silksong-sea-of-sorrow-dlc-launches-in-2--01cce1bc5dad",
+      "topic": "Hollow Knight: Silksong Sea of Sorrow DLC launches in 2 weeks",
+      "detected_at": "2026-11-29T10:59:06.844115+00:00",
+      "analysed_at": "2026-12-13T16:39:57.614515+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/action/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-in-2-weeks-team-cherry-calls-it-an-expansion-unlike-any-weve-done-before/",
+          "title": "Hollow Knight: Silksong Sea of Sorrow DLC launches in 2 weeks",
+          "evidence": "<article> <p>Team Cherry has confirmed that<a href=\"https://www.gamesradar.com/uk/hollow-knight-silksong-guide/\"> <u>Hollow Knight: Silksong</u></a>'s Sea of Sorrow DLC will be releasing on December 11, 2026. </p><p>This was confirmed in the developer's <a href=\"https://www.youtube.com/watch?v=M-QUgdcBpZU\" target=\"_blank\">\"Cherry Time! Special Presentation,\" </a>which featured a new trailer for the expansion alongside the announcement of its release date (and the showcase of three lovely looking indie titles). And thankfully we're not going to be waiting very long, as Sea of Sorrow is coming out in two weeks, with the devs hyping it up as an \"expansion unlike any we've done before.\" </p><p>As promised, Sea of Sorrow is a \"high-seas adventure,\" with the trailer featuring Hornet arriving on a boat to uncharted shores and taking the fight to pirate bugs who yelp \"arghhh\" when you beat them with a very Donkey Kong Country 2-coded sound effect. We also saw her blasting out of cannons, climbing net ladders, and getting in scraps with multiple giant pirate bosses. </p><p>We knew its release had to be soon as the DLC, which <a href=\"https://www.gamesradar.com/games/action/hollow-knight-sil"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Hollow Knight: Silksong Sea of Sorrow DLC launches in 2 weeks",
+        "secondary_keywords": [
+          "Hollow Knight: Silksong Sea of Sorrow DLC launches in 2 weeks date de sortie",
+          "Hollow Knight: Silksong Sea of Sorrow DLC launches in 2 weeks plateformes",
+          "Hollow Knight: Silksong Sea of Sorrow DLC launches in 2 weeks gameplay",
+          "Hollow Knight: Silksong Sea of Sorrow DLC launches in 2 weeks guide",
+          "Hollow Knight: Silksong Sea of Sorrow DLC launches in 2 weeks avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Hollow Knight: Silksong Sea of Sorrow DLC launches in 2 weeks"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-how-to-unlock-hurricanes-in-gta-6-fe02e7be3182",
+      "topic": "How to unlock Hurricanes in GTA 6",
+      "detected_at": "2026-11-29T10:59:06.844486+00:00",
+      "analysed_at": "2026-12-13T16:39:57.614529+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 14,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 60,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-hurricane/",
+          "title": "How to unlock Hurricanes in GTA 6",
+          "evidence": "<article> <p>GTA 6 hurricanes are a weather phenomenon that only unlock through the questline about Freddie's Bunker - specifically, Freddie Gibbs, acclaimed rapper, who has built a prepper apocalypse bunker that he wants you to test the security measures for. This ultimately leads to a choice about whether you want to stay in Freddie's bunker or leave when the Hurricane comes down on you, which I'll also explain the consequences of below.</p><h2 class=\"article-body__section\" id=\"section-how-to-unlock-hurricanes-in-gta-6\"><span>How to unlock Hurricanes in GTA 6</span></h2><figure class=\"van-image-figure inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"FgXiFtmPYtKmwShf6Jb4FV\" name=\"vlcsnap-2026-11-27-14h21m04s737\" alt=\"Walking into the bunker with Freddie Gibbs in GTA 6\" src=\"https://cdn.mos.cms.futurecdn.net/FgXiFtmPYtKmwShf6Jb4FV-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1920\" height=\"1080\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-l"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "How to unlock Hurricanes in GTA 6",
+        "secondary_keywords": [
+          "How to unlock Hurricanes in GTA 6 date de sortie",
+          "How to unlock Hurricanes in GTA 6 plateformes",
+          "How to unlock Hurricanes in GTA 6 gameplay",
+          "How to unlock Hurricanes in GTA 6 guide",
+          "How to unlock Hurricanes in GTA 6 avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "How to unlock Hurricanes in GTA 6"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-the-latest-pocketpair-published-indie-has-smashed-every-c057b95d0172",
+      "topic": "The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead",
+      "detected_at": "2026-11-29T10:59:06.844609+00:00",
+      "analysed_at": "2026-12-13T16:39:57.614543+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/strategy/the-latest-pocketpair-published-indie-has-smashed-every-target-says-palworld-lead-whos-proud-to-have-supported-a-real-gem/",
+          "title": "The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead",
+          "evidence": "<article> <p>May I remind you, <a href=\"https://www.gamesradar.com/gta-6/\">GTA 6</a> wasn't the only game to come out in the last two weeks. Clicky Islands, a fun throwback island builder published by Palworld company Pocketpair, arrived earlier in the month, and according to the publisher's estimates, it's doing very well indeed.</p><p>On Twitter, John 'Bucky' Buckley, the head of publishing and communications at Pocketpair, takes a second to highlight just how successful the game's been. \"Clicky Islands launched ten days ago, and it's smashed every target!\" he <a href=\"https://x.com/Bucky_cm/status/2126059921619743183\" target=\"_blank\">writes</a>. \"Really proud to be supporting this game and the two Polish wizards who cooked it up!\"</p><p>It is a delightful little gem that merges citybuilding and idle game ideas. Essentially, you land on a remote island, and start making it more habitable for your people, but how you do that is distinctly streamlined – you mostly just click around and let things be built, gradually accruing more resources.</p><div class=\"see-more see-more--clipped\"><figure><blockquote class=\"twitter-tweet hawk-ignore\" data-lang=\"en\" cite=\"https://twitter.com/cantw"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead",
+        "secondary_keywords": [
+          "The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead date de sortie",
+          "The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead plateformes",
+          "The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead gameplay",
+          "The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead guide",
+          "The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-these-are-the-perfect-3d-printers-for-beginners-in-2026-a815954dcc59",
+      "topic": "These are the perfect 3D printers for beginners in 2026, and they've never been cheaper",
+      "detected_at": "2026-11-29T10:59:06.844914+00:00",
+      "analysed_at": "2026-12-13T16:39:57.614557+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/hardware/best-black-friday-3d-printer-deals-for-beginners-in-2026-chosen-by-an-expert/",
+          "title": "These are the perfect 3D printers for beginners in 2026, and they've never been cheaper",
+          "evidence": "<article> <p>Looking for the perfect 3D printer for beginners? You've got great timing, because no matter what you want to make (be it cool miniatures for D&D, props for cosplay, or something else entirely), this is the <em>best </em>time of year to shop. Black Friday 3D printer deals regularly provide record low prices on all sorts of machines, but especially newcomer-friendly ones that can introduce you to the hobby with as little fuss as possible. </p><p>Actually, there's almost too much choice. I've been using and writing about these machines at GamesRadar+ for years now, so have put that knowledge to good use in finding you the best offers on 3D printers for beginners. The two I've chosen were selected based on extensive hands-on experience, and they just so happen to have been slashed in cost for 2026's Black Friday 3D printer deals.</p><p>Before we get started, it's important to narrow down what you're hoping to make. Don't worry, I've got a quick breakdown for you in case it's helpful. Hoping to make terrain, props, tokens, or generally useful stuff like dividers for the <a href=\"https://www.gamesradar.com/best-board-games/\">best board games</a>? Filament printers are the w"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "These are the perfect 3D printers for beginners in 2026, and they've never been cheaper",
+        "secondary_keywords": [
+          "These are the perfect 3D printers for beginners in 2026, and they've never been cheaper date de sortie",
+          "These are the perfect 3D printers for beginners in 2026, and they've never been cheaper plateformes",
+          "These are the perfect 3D printers for beginners in 2026, and they've never been cheaper gameplay",
+          "These are the perfect 3D printers for beginners in 2026, and they've never been cheaper guide",
+          "These are the perfect 3D printers for beginners in 2026, and they've never been cheaper avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "These are the perfect 3D printers for beginners in 2026, and they've never been cheaper"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-where-to-buy-a-ps5-and-ps5-pro-live-stock-is-running-lo-36f10209aa5c",
+      "topic": "Where to buy a PS5 and PS5 Pro LIVE: Stock is running low this weekend but there are discounts if you know where to look",
+      "detected_at": "2026-11-29T10:59:06.846504+00:00",
+      "analysed_at": "2026-12-13T16:39:57.614572+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 6,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 52,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/live/news/where-to-buy-ps5-and-ps5-pro-restocks-holidays-2026/",
+          "title": "Where to buy a PS5 and PS5 Pro LIVE: Stock is running low this weekend but there are discounts if you know where to look",
+          "evidence": "<article> <div class=\"live-content\"><div class=\"fancy-box\"><div class=\"fancy_box-title\">Menu</div><div class=\"fancy_box_body\"><figure class=\"van-image-figure \" ><div class='image-full-width-wrapper'><div class='image-widthsetter' ><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"3zmGa5urLg2vsgJTRyy9m3\" name=\"PS5 Pro console\" caption=\"\" alt=\"Top section of a PS5 Pro console in front of a houseplant\" src=\"https://cdn.mos.cms.futurecdn.net/3zmGa5urLg2vsgJTRyy9m3-1920-80.jpg\" mos=\"\" link=\"\" align=\"\" fullscreen=\"\" width=\"\" height=\"\" attribution=\"\" endorsement=\"\" class=\"pinterest-pin-exclude\" /></p></div></div><figcaption itemprop=\"caption description\" class=\"\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Future)</span></figcaption></figure><p class=\"fancy-box__body-text\"><strong>1. </strong><a data-analytics-id=\"inline-link\" href=\"#section-quick-ps5-stock-check\"><strong>Quick check</strong></a></p><p class=\"fancy-box__body-text\"><strong>2. </strong><a data-analytics-id=\"inline-link\" href=\"#section-ps5-stock-in-the-us\"><strong>US stock</strong></a></p><p class=\"fancy-box__body-text\"><strong>3. </strong><a data-analytics-id=\"inline-link\" href=\"#section"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Where to buy a PS5 and PS5 Pro LIVE: Stock is running low this weekend but there are discounts if you know where to look",
+        "secondary_keywords": [
+          "Where to buy a PS5 and PS5 Pro LIVE: Stock is running low this weekend but there are discounts if you know where to look date de sortie",
+          "Where to buy a PS5 and PS5 Pro LIVE: Stock is running low this weekend but there are discounts if you know where to look plateformes",
+          "Where to buy a PS5 and PS5 Pro LIVE: Stock is running low this weekend but there are discounts if you know where to look gameplay",
+          "Where to buy a PS5 and PS5 Pro LIVE: Stock is running low this weekend but there are discounts if you know where to look guide",
+          "Where to buy a PS5 and PS5 Pro LIVE: Stock is running low this weekend but there are discounts if you know where to look avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Where to buy a PS5 and PS5 Pro LIVE: Stock is running low this weekend but there are discounts if you know where to look"
+      },
+      "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
+    },
+    {
+      "id": "rss-former-nintendo-of-america-boss-apologizes-to-the-hater-84d1c284dadb",
+      "topic": "Former Nintendo of America boss apologizes to the \"haters\" of his AI slop posting",
+      "detected_at": "2026-11-29T10:59:06.846651+00:00",
+      "analysed_at": "2026-12-13T16:39:57.614586+00:00",
+      "scores": {
+        "durability": 8,
+        "search_intent": 10,
+        "long_tail_specificity": 10,
+        "french_relevance": 10,
+        "competition": 3,
+        "gamerquest_relevance": 10,
+        "internal_link_potential": 5
+      },
+      "total_score": 56,
+      "decision": "REJECT",
+      "sources": [
+        {
+          "type": "publisher",
+          "url": "https://www.gamesradar.com/games/former-nintendo-of-america-boss-apologizes-to-the-haters-of-his-ai-slop-posting-it-made-me-smile/",
+          "title": "Former Nintendo of America boss apologizes to the \"haters\" of his AI slop posting",
+          "evidence": "<article> <p>Former Nintendo of America president Doug Bowser has posted an apology to the \"haters\" after sharing some AI slop to celebrate Thanksgiving. </p><p>The ex-president shared a post featuring himself at a Thanksgiving table with Bowser and Donkey Kong, with all the telltale signs of AI artwork – namely, it looking terrible – but <a href=\"https://x.com/itsSirJules/status/2125986177077408054?s=20\" target=\"_blank\"><u>quickly deleted the post</u></a> following blowback. </p><p><a href=\"https://x.com/thetruebowser/status/2126012732805910816?s=20\" target=\"_blank\"><u>In a post on Twitter</u></a>, Bowser responds to the reaction, saying, \"Apologies if I offended people with my AI generated post. It was sent to me by a friend and it made me smile.\" He then addresses the \"haters,\" saying \"the message remains the same – I wish you a Happy Thanksgiving.\" </p><p>While it could've been an innocent bit of unc posting that you might see from your relatives on Facebook, people have been more annoyed by Bowser's somewhat dismissive attitude towards the responses urging him to not to promote usage of the slop machine and <a href=\"https://x.com/EmberOnMain/status/2126021161977008253?a=qqsjUS"
+        }
+      ],
+      "seo": {
+        "primary_keyword": "Former Nintendo of America boss apologizes to the \"haters\" of his AI slop posting",
+        "secondary_keywords": [
+          "Former Nintendo of America boss apologizes to the \"haters\" of his AI slop posting date de sortie",
+          "Former Nintendo of America boss apologizes to the \"haters\" of his AI slop posting plateformes",
+          "Former Nintendo of America boss apologizes to the \"haters\" of his AI slop posting gameplay",
+          "Former Nintendo of America boss apologizes to the \"haters\" of his AI slop posting guide",
+          "Former Nintendo of America boss apologizes to the \"haters\" of his AI slop posting avis"
+        ],
+        "search_intent_type": "information",
+        "recommended_angle": "Conserver comme piste jusqu'à un angle de recherche durable et précis",
+        "suggested_title": "Former Nintendo of America boss apologizes to the \"haters\" of his AI slop posting"
       },
       "reasoning": "Deterministic conservative production score; only explicit durable search intent can auto-qualify for article generation."
     }

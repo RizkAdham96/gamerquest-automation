@@ -1,18 +1,19 @@
 {
   "date_utc": "2026-12-14",
-  "global_reserved": 17000,
+  "global_reserved": 7052,
   "lanes": {
     "news": 0,
     "seo": 0,
-    "social": 17000,
+    "social": 7052,
     "manual": 0
   },
   "reservations": [
     {
       "id": "49199649807-1-social",
       "lane": "social",
-      "tokens": 17000,
-      "reserved_at": "2026-12-14T02:37:19.292702+00:00"
+      "tokens": 7052,
+      "reserved_at": "2026-12-14T02:37:19.292702+00:00",
+      "reconciled_at": "2026-12-14T02:40:37.000655+00:00"
     }
   ]
 }

@@ -1140,5 +1140,21 @@
       "published_at_utc": "2026-12-13T03:15:34.655805Z",
       "carousel_version": "c906c84901762848fb3e981c128b7f1c5bbfe78cebcfb8ce93a3798d05c517cf"
     }
+  },
+  "1ad36cdf81e15aa6c7224a821549d131556d20dbbf2b46eb827490f8658ba6e7": {
+    "instagram": {
+      "published": false,
+      "post_id": "",
+      "updated_at_utc": "2026-12-14T02:40:26.199329Z",
+      "carousel_version": "addfba5bc3b1268fa896eb13e576591d9486d31ac2c8fe0689da47539234e6ee",
+      "error": "Meta API error | HTTP status: 400 | message: Only photo or video can be accepted as media type. | type: OAuthException | code: 9004 | error_subcode: 2207052 | fbtrace_id: A5fZOF19x6LicjcS3_FpYMD"
+    },
+    "facebook": {
+      "published": true,
+      "post_id": "1303389956186440_122133106947446919",
+      "updated_at_utc": "2026-12-14T02:40:34.781284Z",
+      "published_at_utc": "2026-12-14T02:40:34.781284Z",
+      "carousel_version": "addfba5bc3b1268fa896eb13e576591d9486d31ac2c8fe0689da47539234e6ee"
+    }
   }
 }

@@ -1,0 +1,76 @@
+{
+  "source_id": "1ad36cdf81e15aa6c7224a821549d131556d20dbbf2b46eb827490f8658ba6e7",
+  "carousel_version": "addfba5bc3b1268fa896eb13e576591d9486d31ac2c8fe0689da47539234e6ee",
+  "image_urls": [
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-1-slide-01-2.png",
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-2-slide-02-2.png",
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-3-slide-03-2.png"
+  ],
+  "master_spec_version": "gamerquest-carousel-v3",
+  "master_reference_post": "https://www.instagram.com/p/Dc9goyhFrV7/?img_index=1",
+  "media_ids": [
+    1224,
+    1225,
+    1226
+  ],
+  "prepared_at_utc": "2026-12-14T02:40:16.884090Z",
+  "social_output": {
+    "status": "ready",
+    "fact_checked": true,
+    "source_id": "1ad36cdf81e15aa6c7224a821549d131556d20dbbf2b46eb827490f8658ba6e7",
+    "source_title": "Spyro™ Reignited Trilogy à -90% sur Steam",
+    "score": 75.5,
+    "idea": {
+      "source_id": "1ad36cdf81e15aa6c7224a821549d131556d20dbbf2b46eb827490f8658ba6e7",
+      "topic": "Promotion exceptionnelle de Spyro™ Reignited Trilogy",
+      "angle": "Offre limitée à -90% : le classique 3D platformer à prix mini",
+      "format": "deal_alert",
+      "hook": "⚡️ -90% sur Spyro™ Reignited Trilogy ! De 39,99 € à 3,99 € seulement sur Steam. Profitez-en avant la fin de la promo !",
+      "freshness": 9,
+      "click_potential": 9,
+      "curiosity": 6,
+      "shareability": 7,
+      "originality": 5,
+      "gamerquest_relevance": 10,
+      "total_score": 75.5
+    },
+    "carousel": {
+      "topic": "Promotion exceptionnelle de Spyro™ Reignited Trilogy",
+      "angle": "Offre limitée à -90% : le classique 3D platformer à prix mini",
+      "format": "deal_alert",
+      "hook": "⚡️ -90% sur Spyro™ Reignited Trilogy ! De 39,99 € à 3,99 € seulement sur Steam. Profitez-en avant la fin de la promo !",
+      "score": 75.5,
+      "slides": [
+        {
+          "title": "⚡️ -90 % sur Spyro !",
+          "body": "Le trio légendaire à prix mini : de 39,99 € à 3,99 €.",
+          "visual_prompt": "Spyro le dragon rouge sautant dans un décor coloré de plateformes 3D, style cartoon, ambiance rétro"
+        },
+        {
+          "title": "Prix choc sur Steam",
+          "body": "Spyro™ Reignited Trilogy bénéficie d’une réduction de 90 %, passant de 39,99 € à 3,99 € sur la boutique Steam.",
+          "visual_prompt": "Capture d’écran stylisée du magasin Steam montrant le prix réduit de 3,99 € pour Spyro™ Reignited Trilogy"
+        },
+        {
+          "title": "En savoir plus",
+          "body": "Pour plus de détails, rendez-vous sur GamerQuest.fr.",
+          "visual_prompt": "Icône de recherche ou loupe à côté du logo GamerQuest, invitant à cliquer"
+        }
+      ],
+      "caption": "Ne manquez pas le trio Spyro™ à -90 % ! 🎮💥",
+      "cta": "Lire la suite sur GamerQuest.fr",
+      "hashtags": [
+        "#GamerQuest"
+      ],
+      "website_url": "https://gamerquest.fr",
+      "brand": "GamerQuest",
+      "source_id": "1ad36cdf81e15aa6c7224a821549d131556d20dbbf2b46eb827490f8658ba6e7"
+    },
+    "caption": "Ne manquez pas le trio Spyro™ à -90 % ! 🎮💥",
+    "hashtags": [
+      "#GamerQuest"
+    ],
+    "cta": "Lire la suite sur GamerQuest.fr",
+    "repair_attempts": 1
+  }
+}

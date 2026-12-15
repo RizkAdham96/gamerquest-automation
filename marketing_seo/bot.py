@@ -74,35 +74,69 @@ def http_text(url: str) -> str:
 
 # ------------------------------------------------------------------ groq
 
-def groq(messages: list[dict], max_tokens: int = 3500, json_mode: bool = False) -> str:
-    payload = {"model": GROQ_MODEL, "messages": messages, "temperature": 0.4, "max_tokens": max_tokens,
-               "reasoning_effort": "medium"}
+# Groq's free plan gives each model its own 200k tokens a day. The video bot
+# and page monitor use gpt-oss-120b, so the articles write with the other
+# models and only borrow 120b for the expert review (where it matters most).
+# If a model's daily quota is used up, the next one in the chain takes over.
+CHAINS = {
+    "write": ["qwen/qwen3.8-27b", "openai/gpt-oss-20b", "openai/gpt-oss-120b"],
+    "light": ["openai/gpt-oss-20b", "qwen/qwen3.8-27b"],
+    "review": ["openai/gpt-oss-120b", "openai/gpt-oss-20b"],
+}
+EXHAUSTED: set[str] = set()
+USAGE: dict[str, int] = {}
+
+
+def _payload(model: str, messages, max_tokens: int, json_mode: bool, effort: str) -> dict:
+    p = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": max_tokens}
+    if model.startswith("openai/gpt-oss"):
+        p["reasoning_effort"] = effort
     if json_mode:
-        payload["response_format"] = {"type": "json_object"}
-    for attempt in range(6):
-        try:
-            res = http_json(GROQ_URL, payload, {"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"}, timeout=240)
-            return res["choices"][0]["message"]["content"] or ""
-        except HTTPError as exc:
-            detail = exc.read().decode(errors="replace")
-            if exc.code == 429:
-                if re.search(r"tokens per day|requests per day|TPD|RPD", detail, re.I):
-                    raise QuotaReached(detail[:200]) from exc
-                wait = float(exc.headers.get("retry-after") or 30)
-                print(f"groq per-minute limit, waiting {wait:.0f}s")
-                time.sleep(min(wait + 2, 90))
-                continue
-            if exc.code >= 500:
-                time.sleep(20)
-                continue
-            raise RuntimeError(f"groq {exc.code}: {detail[:300]}") from exc
-        except URLError:
-            time.sleep(15)
-    raise RuntimeError("groq kept failing")
+        p["response_format"] = {"type": "json_object"}
+    return p
 
 
-def groq_json(messages: list[dict], max_tokens: int = 3500) -> dict:
-    text = groq(messages, max_tokens, json_mode=True)
+def groq(messages: list[dict], max_tokens: int = 3500, json_mode: bool = False, step: str = "write",
+         effort: str = "low") -> str:
+    for model in CHAINS[step]:
+        if model in EXHAUSTED:
+            continue
+        payload = _payload(model, messages, max_tokens, json_mode, effort)
+        for attempt in range(6):
+            try:
+                res = http_json(GROQ_URL, payload, {"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"}, timeout=240)
+                USAGE[model] = USAGE.get(model, 0) + int((res.get("usage") or {}).get("total_tokens", 0))
+                text = res["choices"][0]["message"]["content"] or ""
+                return re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()
+            except HTTPError as exc:
+                detail = exc.read().decode(errors="replace")
+                if exc.code == 429 and re.search(r"tokens per day|requests per day|TPD|RPD", detail, re.I):
+                    print(f"{model}: daily limit reached, switching model")
+                    EXHAUSTED.add(model)
+                    break
+                if exc.code == 429:
+                    wait = float(exc.headers.get("retry-after") or 30)
+                    print(f"{model}: per-minute limit, waiting {wait:.0f}s")
+                    time.sleep(min(wait + 2, 90))
+                    continue
+                if exc.code == 400 and "json_validate_failed" in detail and payload.get("max_tokens", 0) < 7000:
+                    payload["max_tokens"] = int(payload["max_tokens"] * 1.8)
+                    continue
+                if exc.code in (400, 404) and "model" in detail.lower() and "not" in detail.lower():
+                    print(f"{model}: unavailable, switching model")
+                    EXHAUSTED.add(model)
+                    break
+                if exc.code >= 500:
+                    time.sleep(20)
+                    continue
+                raise RuntimeError(f"groq {model} {exc.code}: {detail[:300]}") from exc
+            except URLError:
+                time.sleep(15)
+    raise QuotaReached("every model in the chain is out of daily quota")
+
+
+def groq_json(messages: list[dict], max_tokens: int = 3500, step: str = "write", effort: str = "low") -> dict:
+    text = groq(messages, max_tokens, json_mode=True, step=step, effort=effort)
     try:
         return json.loads(text)
     except ValueError:
@@ -218,7 +252,7 @@ def relevant(topic: dict, facts: list[str], sources: list[dict]) -> tuple[str, l
         {"role": "user", "content": (
             f"Sujet de l'article : {brief(topic)[:800]}\n\nRésultats de recherche :\n" + "\n".join(f[:400] for f in facts)
             + "\n\nGarde seulement les résultats qui parlent directement du sujet et viennent d'une page officielle "
-              "fiable (documentation, aide, étude). {\"garder\": [numéros]}")}], 2500)
+              "fiable (documentation, aide, étude). {\"garder\": [numéros]}")}], 2500, step="light")
     keep = [n for n in data.get("garder", []) if isinstance(n, int) and 1 <= n <= len(sources)]
     kept_sources = [sources[n - 1] for n in keep]
     kept_facts = [re.sub(r"^\[\d+\]", f"[{i}]", facts[n - 1]) for i, n in enumerate(keep, 1)]
@@ -342,7 +376,7 @@ def review(body: str, topic: dict, facts: str) -> list[str]:
             "comme un fait sans venir du contenu ou des sources ; citation [n] placée après un chiffre qui n'est pas "
             "dans la source n ; hypothèses contradictoires entre deux sections ; conseil faux ou dépassé. "
             "Ignore le style. {\"erreurs\": [{\"extrait\": \"…\", \"probleme\": \"…\", \"correction\": \"…\"}]}")}],
-        2500)
+        3000, step="review", effort="medium")
     return [f"« {e.get('extrait', '')[:120]} » : {e.get('probleme', '')} → {e.get('correction', '')}"
             for e in data.get("erreurs") or []][:8]
 
@@ -545,7 +579,7 @@ def main() -> int:
         made += 1
     state["runs"] = state.get("runs", 0) + 1
     save_state(state)
-    print(f"articles this run: {made}")
+    print(f"articles this run: {made}; tokens used per model: {USAGE}")
     return 0
 
 

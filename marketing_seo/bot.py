@@ -322,7 +322,7 @@ def check(body: str, topic: dict, facts: str) -> list[str]:
     for m in re.finditer(r"(\d+(?:[.,]\d+)?)\s?%", plain):
         around = plain[max(0, m.start() - 120): m.end() + 40].lower()
         computed = re.search(r"(soit|=|÷|×|divis|multipli|marge de|représente)\s*[^.]{0,40}$", plain[max(0, m.start() - 50): m.start()], re.I)
-        if m.group(1) not in source_text and not computed and not re.search(r"exemple|ex\\.|hypoth|supposons|si votre|disons|prenons|calcul|visez|cible", around):
+        if m.group(1) not in source_text and not computed and not re.search(r"exemple|ex\.|hypoth|supposons|si votre|disons|prenons|calcul|visez|cible", around):
             problems.append(f"statistique non sourcée : « {plain[max(0, m.start() - 60): m.end()].strip()} »")
     return problems[:8]
 

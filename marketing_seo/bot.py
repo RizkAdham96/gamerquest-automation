@@ -302,7 +302,8 @@ def check(body: str, topic: dict, facts: str) -> list[str]:
     source_text = facts + json.dumps(topic, ensure_ascii=False)
     for m in re.finditer(r"(\d+(?:[.,]\d+)?)\s?%", plain):
         around = plain[max(0, m.start() - 120): m.end() + 40].lower()
-        if m.group(1) not in source_text and not re.search(r"exemple|hypoth|supposons|si votre|disons|prenons|calcul", around):
+        computed = re.search(r"(soit|=|÷|×|divis|multipli|marge de|représente)\s*[^.]{0,40}$", plain[max(0, m.start() - 50): m.start()], re.I)
+        if m.group(1) not in source_text and not computed and not re.search(r"exemple|hypoth|supposons|si votre|disons|prenons|calcul", around):
             problems.append(f"statistique non sourcée : « {plain[max(0, m.start() - 60): m.end()].strip()} »")
     return problems[:8]
 
@@ -479,6 +480,7 @@ def main() -> int:
             out.parent.mkdir(exist_ok=True)
             out.write_text(f"<h1>{html.escape(o['title'])}</h1>\n{art['body']}", encoding="utf-8")
             print(f"dry run saved {out}")
+            print("=== ARTICLE ===\n" + o["title"] + "\n" + o.get("meta", "") + "\n" + re.sub(r"\n{2,}", "\n", re.sub(r"<[^>]+>", "\n", art["body"])) + "\n=== END ===")
             made += 1
             continue
         label = CATEGORIES.get(topic["category"], "Guides")

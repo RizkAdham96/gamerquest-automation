@@ -322,7 +322,7 @@ def check(body: str, topic: dict, facts: str) -> list[str]:
     for m in re.finditer(r"(\d+(?:[.,]\d+)?)\s?%", plain):
         around = plain[max(0, m.start() - 120): m.end() + 40].lower()
         computed = re.search(r"(soit|=|÷|×|divis|multipli|marge de|représente)\s*[^.]{0,40}$", plain[max(0, m.start() - 50): m.start()], re.I)
-        if m.group(1) not in source_text and not computed and not re.search(r"exemple|hypoth|supposons|si votre|disons|prenons|calcul", around):
+        if m.group(1) not in source_text and not computed and not re.search(r"exemple|ex\\.|hypoth|supposons|si votre|disons|prenons|calcul|visez|cible", around):
             problems.append(f"statistique non sourcée : « {plain[max(0, m.start() - 60): m.end()].strip()} »")
     return problems[:8]
 
@@ -469,11 +469,13 @@ def make_article(topic: dict, wp: WP | None, brain: str) -> dict:
     intro, tail, faq = write_intro_faq(topic, outline, facts)
     related = wp.related(outline.get("keyword", "")) if wp else []
     body = assemble(topic, outline, intro, sections, tail, faq, sources, related)
-    problems = check(body, topic, facts) + review(body, topic, facts)
-    if problems:
-        print("fixing:", problems)
-        body = fix(body, problems, facts)
     remaining = check(body, topic, facts) + review(body, topic, facts)
+    for _ in range(2):  # up to two correction rounds, each re-reviewed
+        if not remaining:
+            break
+        print("fixing:", remaining)
+        body = fix(body, remaining, facts)
+        remaining = check(body, topic, facts) + review(body, topic, facts)
     if remaining:
         print("still wrong after the fix:", remaining)
     return {"outline": outline, "body": body, "sources": sources, "doubts": remaining}

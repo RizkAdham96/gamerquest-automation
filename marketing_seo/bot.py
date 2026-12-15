@@ -41,8 +41,8 @@ GROQ_MODEL = os.getenv("SEO_GROQ_MODEL", "openai/gpt-oss-120b")
 CATEGORIES = {"meta-ads": "Meta Ads", "google-ads": "Google Ads", "analytics": "Analytics",
               "content": "Création de contenu", "guide": "Guides", "case": "Cas pratiques"}
 OFFICIAL = ["facebook.com", "meta.com", "google.com", "support.google.com", "developers.google.com",
-            "thinkwithgoogle.com", "blog.google", "business.google.com", "instagram.com", "linkedin.com",
-            "insee.fr", "economie.gouv.fr", "cnil.fr", "bpifrance.fr", "service-public.fr", "entreprendre.service-public.fr"]
+            "thinkwithgoogle.com", "blog.google", "business.google.com", "instagram.com",
+            "insee.fr", "cnil.fr", "bpifrance.fr", "entreprendre.service-public.fr"]
 FORBIDDEN = [r"\btu\b", r"\bton\b", r"\bta\b", r"\btes\b", r"\btoi\b",
              r"dans le monde (?:d'aujourd'hui|actuel)", r"à l'ère du numérique", r"il est important de noter",
              r"en conclusion,", r"n'hésitez pas", r"plongeons", r"dans cet article, nous allons"]
@@ -206,7 +206,24 @@ def research(topic: dict) -> tuple[str, list[dict]]:
                 continue
             sources.append({"title": r.get("title", ""), "url": r["url"]})
             facts.append(f"[{len(sources)}] {r.get('title')} ({r['url']}) : {r.get('content', '')[:700]}")
-    return "\n".join(facts), sources
+    return relevant(topic, facts, sources)
+
+
+def relevant(topic: dict, facts: list[str], sources: list[dict]) -> tuple[str, list[dict]]:
+    """Keep only the sources that really are about the article's subject."""
+    if not sources:
+        return "", []
+    data = groq_json([
+        {"role": "system", "content": "Réponds uniquement en JSON."},
+        {"role": "user", "content": (
+            f"Sujet de l'article : {brief(topic)[:800]}\n\nRésultats de recherche :\n" + "\n".join(f[:400] for f in facts)
+            + "\n\nGarde seulement les résultats qui parlent directement du sujet et viennent d'une page officielle "
+              "fiable (documentation, aide, étude). {\"garder\": [numéros]}")}], 800)
+    keep = [n for n in data.get("garder", []) if isinstance(n, int) and 1 <= n <= len(sources)]
+    kept_sources = [sources[n - 1] for n in keep]
+    kept_facts = [re.sub(r"^\[\d+\]", f"[{i}]", facts[n - 1]) for i, n in enumerate(keep, 1)]
+    print(f"sources kept: {len(kept_sources)}/{len(sources)}")
+    return "\n".join(kept_facts), kept_sources
 
 
 # ------------------------------------------------------------------ writing
@@ -334,8 +351,9 @@ def fix(body: str, problems: list[str], facts: str) -> str:
     return groq([
         {"role": "system", "content": VOICE},
         {"role": "user", "content": (
-            "Corrige ce HTML d'article pour régler ces problèmes, sans changer le reste. Supprime ou reformule en "
-            "exemple toute statistique non sourcée.\nProblèmes :\n- " + "\n- ".join(problems)
+            "Corrige ce HTML d'article pour régler ces problèmes, sans changer le reste. Quand une affirmation ne "
+            "peut pas être prouvée par les sources, SUPPRIME-la (avec sa citation) plutôt que de la reformuler. "
+            "Supprime ou reformule en exemple toute statistique non sourcée.\nProblèmes :\n- " + "\n- ".join(problems)
             + f"\n\nSOURCES :\n{facts[:2500]}\n\nARTICLE :\n{body[:14000]}\n\nRends l'article HTML complet corrigé.")}],
         7000)
 

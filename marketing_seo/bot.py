@@ -262,7 +262,9 @@ def write_section(topic: dict, outline: dict, section: dict, facts: str, previou
             f"Écris uniquement la section « {section['h2']} » en HTML (commence par <h2>{html.escape(section['h2'])}</h2>), "
             f"220 à 380 mots. Points à couvrir : {json.dumps(section.get('points', []), ensure_ascii=False)}. "
             + ("Inclus un calcul pas à pas (tableau ou liste numérotée) avec un résultat clair. " if section.get("calcul") else "")
-            + "Quand tu utilises une source, ajoute son numéro entre crochets, ex. [2].")}], 2600)
+            + "Ajoute le numéro d'une source entre crochets, ex. [2], UNIQUEMENT après une phrase qui reprend un fait "
+            "écrit dans cette source ; jamais après un chiffre d'exemple ou un calcul. Reste cohérent avec les "
+            "hypothèses déjà posées dans la partie déjà écrite (mêmes chiffres, mêmes définitions).")}], 2600)
 
 
 def write_intro_faq(topic: dict, outline: dict, facts: str) -> tuple[str, str]:
@@ -306,6 +308,26 @@ def check(body: str, topic: dict, facts: str) -> list[str]:
         if m.group(1) not in source_text and not computed and not re.search(r"exemple|hypoth|supposons|si votre|disons|prenons|calcul", around):
             problems.append(f"statistique non sourcée : « {plain[max(0, m.start() - 60): m.end()].strip()} »")
     return problems[:8]
+
+
+def review(body: str, topic: dict, facts: str) -> list[str]:
+    """A second reader checks every calculation, the logic of each derived number,
+    the citations and the consistency between sections."""
+    data = groq_json([
+        {"role": "system", "content": "Tu es un relecteur expert en marketing et en mathématiques financières. "
+                                      "Tu es exigeant : un dirigeant va prendre des décisions avec ces chiffres. "
+                                      "Réponds uniquement en JSON."},
+        {"role": "user", "content": (
+            f"Contenu de référence : {brief(topic)}\n\nSOURCES :\n{facts[:2500] or '(aucune)'}\n\n"
+            f"ARTICLE (texte) :\n{text_of(body)[:11000]}\n\n"
+            "Liste les ERREURS BLOQUANTES seulement : calcul faux ; raisonnement faux (un indicateur dérivé qui "
+            "n'a pas de sens, une unité incohérente, une conclusion que le calcul ne permet pas) ; chiffre présenté "
+            "comme un fait sans venir du contenu ou des sources ; citation [n] placée après un chiffre qui n'est pas "
+            "dans la source n ; hypothèses contradictoires entre deux sections ; conseil faux ou dépassé. "
+            "Ignore le style. {\"erreurs\": [{\"extrait\": \"…\", \"probleme\": \"…\", \"correction\": \"…\"}]}")}],
+        2500)
+    return [f"« {e.get('extrait', '')[:120]} » : {e.get('probleme', '')} → {e.get('correction', '')}"
+            for e in data.get("erreurs") or []][:8]
 
 
 def fix(body: str, problems: list[str], facts: str) -> str:
@@ -429,14 +451,14 @@ def make_article(topic: dict, wp: WP | None, brain: str) -> dict:
     intro, tail, faq = write_intro_faq(topic, outline, facts)
     related = wp.related(outline.get("keyword", "")) if wp else []
     body = assemble(topic, outline, intro, sections, tail, faq, sources, related)
-    problems = check(body, topic, facts)
+    problems = check(body, topic, facts) + review(body, topic, facts)
     if problems:
         print("fixing:", problems)
         body = fix(body, problems, facts)
-        remaining = check(body, topic, facts)
-        if any(p.startswith(("trop court", "formulation", "le cas pratique")) for p in remaining):
-            raise RuntimeError("article rejected: " + "; ".join(remaining))
-    return {"outline": outline, "body": body, "sources": sources}
+    remaining = check(body, topic, facts) + review(body, topic, facts)
+    if remaining:
+        print("still wrong after the fix:", remaining)
+    return {"outline": outline, "body": body, "sources": sources, "doubts": remaining}
 
 
 def notify(text: str) -> None:
@@ -480,19 +502,23 @@ def main() -> int:
             out.parent.mkdir(exist_ok=True)
             out.write_text(f"<h1>{html.escape(o['title'])}</h1>\n{art['body']}", encoding="utf-8")
             print(f"dry run saved {out}")
+            print("DOUBTS:", art["doubts"])
             print("=== ARTICLE ===\n" + o["title"] + "\n" + o.get("meta", "") + "\n" + re.sub(r"\n{2,}", "\n", re.sub(r"<[^>]+>", "\n", art["body"])) + "\n=== END ===")
             made += 1
             continue
         label = CATEGORIES.get(topic["category"], "Guides")
         media_id = wp.media(cover(o["title"], label), f"{slug(o['title'])}.png", o["title"])
+        status = "draft" if art["doubts"] else "publish"
         post = wp.publish(title=o["title"], slug=slug(o.get("slug") or o["title"]), content=art["body"],
-                          excerpt=o.get("meta", ""), status="publish", featured_media=media_id,
+                          excerpt=o.get("meta", ""), status=status, featured_media=media_id,
                           categories=[wp.term("categories", label)],
                           tags=[wp.term("tags", t) for t in (o.get("tags") or [])[:5]])
-        state["done"][topic["id"]] = {"status": "published", "url": post.get("link"), "id": post.get("id"),
-                                      "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+        state["done"][topic["id"]] = {"status": "published" if status == "publish" else "draft", "url": post.get("link"),
+                                      "id": post.get("id"), "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         save_state(state)
-        notify(f"📝 Nouvel article publié sur adhamrizk.com\n\n{o['title']}\n{post.get('link')}\n\n"
+        head = ("📝 Nouvel article publié sur adhamrizk.com" if status == "publish" else
+                "⚠️ Article gardé en BROUILLON : le relecteur doute encore de ceci :\n- " + "\n- ".join(art["doubts"][:3]))
+        notify(f"{head}\n\n{o['title']}\n{post.get('link')}\n\n"
                f"Modifier ou dépublier : {os.environ.get('ADHAM_WP_URL', 'https://adhamrizk.com').rstrip('/')}"
                f"/wp-admin/post.php?post={post.get('id')}&action=edit")
         made += 1

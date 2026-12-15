@@ -154,7 +154,7 @@ def published_episodes() -> dict[str, dict]:
 
 def queue(state: dict) -> list[dict]:
     """Next articles to write, interleaved: companion, guide, case, guide, companion..."""
-    done = state["done"]
+    done = {k: v for k, v in state["done"].items() if v.get("status") != "failed" or v.get("tries", 1) >= 2}
     companions = []
     published = published_episodes()
     for s in series():
@@ -218,7 +218,7 @@ def relevant(topic: dict, facts: list[str], sources: list[dict]) -> tuple[str, l
         {"role": "user", "content": (
             f"Sujet de l'article : {brief(topic)[:800]}\n\nRésultats de recherche :\n" + "\n".join(f[:400] for f in facts)
             + "\n\nGarde seulement les résultats qui parlent directement du sujet et viennent d'une page officielle "
-              "fiable (documentation, aide, étude). {\"garder\": [numéros]}")}], 800)
+              "fiable (documentation, aide, étude). {\"garder\": [numéros]}")}], 2500)
     keep = [n for n in data.get("garder", []) if isinstance(n, int) and 1 <= n <= len(sources)]
     kept_sources = [sources[n - 1] for n in keep]
     kept_facts = [re.sub(r"^\[\d+\]", f"[{i}]", facts[n - 1]) for i, n in enumerate(keep, 1)]
@@ -511,8 +511,9 @@ def main() -> int:
             break
         except Exception as exc:  # one bad article must not stop the run
             print(f"skipped {topic['id']}: {exc}")
-            state["done"][topic["id"]] = {"status": "failed", "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                                          "error": str(exc)[:200]}
+            tries = state["done"].get(topic["id"], {}).get("tries", 0) + 1
+            state["done"][topic["id"]] = {"status": "failed", "tries": tries, "error": str(exc)[:200],
+                                          "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
             continue
         o = art["outline"]
         if args.dry_run:

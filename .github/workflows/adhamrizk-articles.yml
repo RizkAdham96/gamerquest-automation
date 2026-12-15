@@ -1,13 +1,14 @@
 name: adhamrizk.com — marketing articles
 
 # Writes marketing tutorials for French SMEs and publishes them on adhamrizk.com.
-# One article a day (~70k Groq tokens). Groq's free plan allows 200k tokens a day
-# per model and the video bot (~40k) and page monitor (~15k) use the same model,
-# so a second daily article would put tomorrow's video at risk. Stops by itself
-# when the daily limit is reached. Shares the video bot's brain.
+# Two articles a day. Each Groq model has its own free 200k tokens a day: the
+# articles write with qwen3.8-27b and gpt-oss-20b (~50k per article) and only
+# borrow gpt-oss-120b (the video bot's model) for a ~5-10k expert review, so the
+# morning video always has room. Stops by itself if every model is out of quota.
 on:
   schedule:
-    - cron: "53 12 * * *"   # ~13:53 Paris, after the morning video
+    - cron: "53 10 * * *"   # ~11:53 Paris
+    - cron: "37 15 * * *"   # ~16:37 Paris
   workflow_dispatch:
     inputs:
       dry_run:

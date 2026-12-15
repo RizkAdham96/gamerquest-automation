@@ -1,76 +1,76 @@
 {
-  "source_id": "1ad36cdf81e15aa6c7224a821549d131556d20dbbf2b46eb827490f8658ba6e7",
-  "carousel_version": "addfba5bc3b1268fa896eb13e576591d9486d31ac2c8fe0689da47539234e6ee",
+  "source_id": "2595dcb36587bbc3479faec8721a6381b90cf454cf6263839d379819cbea4212",
+  "carousel_version": "c942be3a4fac76974e569ad7d0cba931b6cff4bce0db2d3f07e60db12a2bf84a",
   "image_urls": [
-    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-1-slide-01-2.png",
-    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-2-slide-02-2.png",
-    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-3-slide-03-2.png"
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-1-slide-01-3.png",
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-2-slide-02-3.png",
+    "https://gamerquestfr.com/wp-content/uploads/2026/12/gamerquest-social-3-slide-03-3.png"
   ],
   "master_spec_version": "gamerquest-carousel-v3",
   "master_reference_post": "https://www.instagram.com/p/Dc9goyhFrV7/?img_index=1",
   "media_ids": [
-    1224,
-    1225,
-    1226
+    1227,
+    1228,
+    1229
   ],
-  "prepared_at_utc": "2026-12-14T02:40:16.884090Z",
+  "prepared_at_utc": "2026-12-15T08:56:31.279063Z",
   "social_output": {
     "status": "ready",
     "fact_checked": true,
-    "source_id": "1ad36cdf81e15aa6c7224a821549d131556d20dbbf2b46eb827490f8658ba6e7",
-    "source_title": "Spyro™ Reignited Trilogy à -90% sur Steam",
-    "score": 75.5,
+    "source_id": "2595dcb36587bbc3479faec8721a6381b90cf454cf6263839d379819cbea4212",
+    "source_title": "ASTRONEER à -90% sur Steam",
+    "score": 80.5,
     "idea": {
-      "source_id": "1ad36cdf81e15aa6c7224a821549d131556d20dbbf2b46eb827490f8658ba6e7",
-      "topic": "Promotion exceptionnelle de Spyro™ Reignited Trilogy",
-      "angle": "Offre limitée à -90% : le classique 3D platformer à prix mini",
-      "format": "deal_alert",
-      "hook": "⚡️ -90% sur Spyro™ Reignited Trilogy ! De 39,99 € à 3,99 € seulement sur Steam. Profitez-en avant la fin de la promo !",
+      "source_id": "2595dcb36587bbc3479faec8721a6381b90cf454cf6263839d379819cbea4212",
+      "topic": "Astroneer à prix cassé",
+      "angle": "Utilisez le côté « impossible à rater » de la remise pour créer un sentiment d’urgence.",
+      "format": "breaking_news",
+      "hook": "⚡️ FLASH ! Astroneer à -90 % sur Steam – Prix choc de 2,99 €, disponible dès maintenant !",
       "freshness": 9,
       "click_potential": 9,
-      "curiosity": 6,
-      "shareability": 7,
-      "originality": 5,
+      "curiosity": 7,
+      "shareability": 8,
+      "originality": 6,
       "gamerquest_relevance": 10,
-      "total_score": 75.5
+      "total_score": 80.5
     },
     "carousel": {
-      "topic": "Promotion exceptionnelle de Spyro™ Reignited Trilogy",
-      "angle": "Offre limitée à -90% : le classique 3D platformer à prix mini",
-      "format": "deal_alert",
-      "hook": "⚡️ -90% sur Spyro™ Reignited Trilogy ! De 39,99 € à 3,99 € seulement sur Steam. Profitez-en avant la fin de la promo !",
-      "score": 75.5,
+      "topic": "Astroneer à prix cassé",
+      "angle": "Utilisez le côté « impossible à rater » de la remise pour créer un sentiment d’urgence.",
+      "format": "breaking_news",
+      "hook": "⚡️ FLASH ! Astroneer à -90 % sur Steam – Prix choc de 2,99 €, disponible dès maintenant !",
+      "score": 80.5,
       "slides": [
         {
-          "title": "⚡️ -90 % sur Spyro !",
-          "body": "Le trio légendaire à prix mini : de 39,99 € à 3,99 €.",
-          "visual_prompt": "Spyro le dragon rouge sautant dans un décor coloré de plateformes 3D, style cartoon, ambiance rétro"
+          "title": "⚡️ FLASH ! Astroneer -90 %",
+          "body": "Astroneer bénéficie d'une réduction de 90 % sur Steam.",
+          "visual_prompt": "Plan rapproché d'une planète colorée du jeu Astroneer, avec des roches et un rover, ambiance spatiale"
         },
         {
-          "title": "Prix choc sur Steam",
-          "body": "Spyro™ Reignited Trilogy bénéficie d’une réduction de 90 %, passant de 39,99 € à 3,99 € sur la boutique Steam.",
-          "visual_prompt": "Capture d’écran stylisée du magasin Steam montrant le prix réduit de 3,99 € pour Spyro™ Reignited Trilogy"
+          "title": "Prix à 2,99 €",
+          "body": "Astroneer passe de 29,99 € à 2,99 € grâce à une réduction de 90 % sur Steam.",
+          "visual_prompt": "Vaisseau d'Astroneer atterrissant sur un paysage extraterrestre, mise en avant du décor du jeu"
         },
         {
-          "title": "En savoir plus",
-          "body": "Pour plus de détails, rendez-vous sur GamerQuest.fr.",
-          "visual_prompt": "Icône de recherche ou loupe à côté du logo GamerQuest, invitant à cliquer"
+          "title": "Disponible maintenant",
+          "body": "L'offre est active sur Steam dès aujourd'hui. Lire la suite sur GamerQuest.fr",
+          "visual_prompt": "Capture d'écran stylisée du magasin Steam montrant le bouton d'achat d'Astroneer à 2,99 €, sans texte ajouté"
         }
       ],
-      "caption": "Ne manquez pas le trio Spyro™ à -90 % ! 🎮💥",
-      "cta": "Lire la suite sur GamerQuest.fr",
+      "caption": "Ne manquez pas la remise exceptionnelle d'Astroneer ! 🚀",
+      "cta": "Profitez-en maintenant",
       "hashtags": [
         "#GamerQuest"
       ],
       "website_url": "https://gamerquest.fr",
       "brand": "GamerQuest",
-      "source_id": "1ad36cdf81e15aa6c7224a821549d131556d20dbbf2b46eb827490f8658ba6e7"
+      "source_id": "2595dcb36587bbc3479faec8721a6381b90cf454cf6263839d379819cbea4212"
     },
-    "caption": "Ne manquez pas le trio Spyro™ à -90 % ! 🎮💥",
+    "caption": "Ne manquez pas la remise exceptionnelle d'Astroneer ! 🚀",
     "hashtags": [
       "#GamerQuest"
     ],
-    "cta": "Lire la suite sur GamerQuest.fr",
+    "cta": "Profitez-en maintenant",
     "repair_attempts": 1
   }
 }

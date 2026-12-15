@@ -1,0 +1,60 @@
+name: adhamrizk.com — marketing articles
+
+# Writes marketing tutorials for French SMEs and publishes them on adhamrizk.com.
+# Twice a day, one article per run; stops by itself when Groq's free daily
+# limit is reached. Shares the video bot's brain (series, lessons, applied rules).
+on:
+  schedule:
+    - cron: "23 10 * * *"   # ~11:23 Paris
+    - cron: "53 14 * * *"   # ~15:53 Paris
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Write but do not publish (saved as an artifact)"
+        type: boolean
+        default: false
+      max:
+        description: "Articles in this run"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: adhamrizk-articles
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      ADHAM_WP_URL: https://adhamrizk.com
+      ADHAM_WP_USER: ${{ secrets.ADHAM_WP_USER }}
+      ADHAM_WP_APP_PASSWORD: ${{ secrets.ADHAM_WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -q Pillow
+      - name: Write and publish
+        run: python -m marketing_seo.bot --max "${{ inputs.max || 1 }}" ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Keep the dry-run drafts
+        if: ${{ inputs.dry_run }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: drafts
+          path: drafts/*.html
+      - name: Save state
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git add state/marketing_seo.json
+          git diff --cached --quiet && exit 0
+          git config user.name "adhamrizk-seo-bot[bot]"
+          git config user.email "adhamrizk-seo-bot[bot]@users.noreply.github.com"
+          git commit -qm "articles: state"
+          git pull -q --rebase origin main && git push -q origin HEAD:main

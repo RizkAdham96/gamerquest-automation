@@ -1,12 +1,13 @@
 name: adhamrizk.com — marketing articles
 
 # Writes marketing tutorials for French SMEs and publishes them on adhamrizk.com.
-# Twice a day, one article per run; stops by itself when Groq's free daily
-# limit is reached. Shares the video bot's brain (series, lessons, applied rules).
+# One article a day (~70k Groq tokens). Groq's free plan allows 200k tokens a day
+# per model and the video bot (~40k) and page monitor (~15k) use the same model,
+# so a second daily article would put tomorrow's video at risk. Stops by itself
+# when the daily limit is reached. Shares the video bot's brain.
 on:
   schedule:
-    - cron: "23 10 * * *"   # ~11:23 Paris
-    - cron: "53 14 * * *"   # ~15:53 Paris
+    - cron: "53 12 * * *"   # ~13:53 Paris, after the morning video
   workflow_dispatch:
     inputs:
       dry_run:

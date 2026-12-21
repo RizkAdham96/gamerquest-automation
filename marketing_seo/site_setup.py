@@ -114,6 +114,29 @@ def menu_off(wp):
     print("menu unassigned")
 
 
+def dump(wp):
+    """Print every draft as plain text, for a human (or Claude) review."""
+    import html as h
+    import re
+    for p in wp.call("posts?per_page=50&status=draft&context=edit"):
+        text = re.sub(r"<script.*?</script>", "", p["content"]["raw"], flags=re.S)
+        text = re.sub(r"</(p|h2|h3|li|tr)>", "\n", text)
+        text = h.unescape(re.sub(r"<[^>]+>", " ", text))
+        text = re.sub(r"[ \t]+", " ", re.sub(r"\n\s*\n+", "\n", text))
+        print(f"\n@@@@ POST {p['id']} | {h.unescape(p['title']['raw'])} | {p['slug']}\n{text.strip()}\n@@@@ END")
+
+
+def publish(wp, ids):
+    for i in ids.split(","):
+        p = wp.call(f"posts/{int(i)}", {"status": "publish"})
+        print("published", p["id"], p["link"])
+
+
 if __name__ == "__main__":
     wp = WP()
-    {"inspect": inspect, "html": html, "articles-page": articles_page, "menu-off": menu_off}[sys.argv[1] if len(sys.argv) > 1 else "inspect"](wp)
+    action = sys.argv[1] if len(sys.argv) > 1 else "inspect"
+    if action.startswith("publish:"):
+        publish(wp, action.split(":", 1)[1])
+    else:
+        {"inspect": inspect, "html": html, "articles-page": articles_page, "menu-off": menu_off,
+         "dump": dump}[action](wp)

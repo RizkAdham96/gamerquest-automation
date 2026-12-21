@@ -1,0 +1,23 @@
+name: adhamrizk.com — site setup (manual)
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "inspect | articles-page | publish-drafts"
+        default: inspect
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ADHAM_WP_URL: https://adhamrizk.com
+      ADHAM_WP_USER: ${{ secrets.ADHAM_WP_USER }}
+      ADHAM_WP_APP_PASSWORD: ${{ secrets.ADHAM_WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m marketing_seo.site_setup "${{ inputs.action }}"

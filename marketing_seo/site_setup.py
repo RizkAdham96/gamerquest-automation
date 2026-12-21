@@ -149,6 +149,16 @@ if __name__ == "__main__":
                     print("MISSING in", pid, ":", old[:70])
             wp.call(f"posts/{pid}", {"content": raw})
             print("edited", pid)
+    elif action == "raw":
+        import json
+        for p in wp.call("posts?per_page=50&status=draft&context=edit"):
+            print("RAWJSON " + json.dumps({"id": p["id"], "title": p["title"]["raw"], "content": p["content"]["raw"]}, ensure_ascii=False))
+    elif action == "setcontent":
+        from pathlib import Path
+        for f in sorted((Path(__file__).parent / "fixed").glob("*.html")):
+            pid = int(f.stem)
+            r = wp.call(f"posts/{pid}", {"content": f.read_text(encoding="utf-8"), "status": "publish"})
+            print("published", pid, r["link"])
     elif action.startswith("grep:"):
         _, pid, word = action.split(":", 2)
         raw = wp.call(f"posts/{pid}?context=edit")["content"]["raw"]

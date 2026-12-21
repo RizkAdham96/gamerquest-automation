@@ -142,6 +142,40 @@ def projects_page(wp):
     print("menu", [i["title"]["rendered"] for i in sorted(wp.call(f"menu-items?menus={menu['id']}&per_page=50"), key=lambda x: x["menu_order"])])
 
 
+def _images(wp, html, root):
+    from urllib.parse import urlencode
+    for img in sorted((root / "final").glob("*.jpg")):
+        if "{{" + img.name + "}}" not in html:
+            continue
+        found = wp.call("media?" + urlencode({"search": img.stem, "per_page": 5}))
+        hit = next((m for m in found if m.get("slug", "").startswith(img.stem)), None)
+        if hit is None:
+            hit = wp.call("media", img.read_bytes(), headers={"Content-Type": "image/jpeg",
+                          "Content-Disposition": f'attachment; filename="{img.name}"'})
+        html = html.replace("{{" + img.name + "}}", hit["source_url"])
+    return html
+
+
+def _page(wp, slug, title, html, excerpt, parent=0):
+    found = wp.call(f"pages?slug={slug}&status=publish,draft&context=edit" + (f"&parent={parent}" if parent else ""))
+    data = {"title": title, "slug": slug, "status": "publish", "content": html, "excerpt": excerpt, "parent": parent}
+    page = wp.call(f"pages/{found[0]['id']}", data) if found else wp.call("pages", data)
+    print("page", page["id"], page["link"])
+    return page
+
+
+def projects_v2(wp):
+    from pathlib import Path
+    root = Path(__file__).parent / "projects"
+    read = lambda n: _images(wp, (root / n).read_text(encoding="utf-8"), root)
+    index = _page(wp, "projets", "Projets", read("index.html"),
+                  "Projets d'Adham Rizk : le lancement marketing du restaurant Wingy et GamerQuest FR, un média automatisé.")
+    _page(wp, "wingy", "Wingy", read("wingy.html"),
+          "Étude de cas : le lancement marketing du restaurant Wingy à Abidjan.", parent=index["id"])
+    _page(wp, "gamerquest", "GamerQuest FR", read("gamerquest.html"),
+          "Projet GamerQuest FR : un média gaming automatisé, de la production de contenu à la diffusion.", parent=index["id"])
+
+
 def menu_off(wp):
     for m in wp.call("menus?per_page=20"):
         wp.call(f"menus/{m['id']}", {"locations": []})
@@ -211,4 +245,4 @@ if __name__ == "__main__":
         publish(wp, action.split(":", 1)[1])
     else:
         {"inspect": inspect, "html": html, "articles-page": articles_page, "menu-off": menu_off,
-         "dump": dump, "projects-page": projects_page}[action](wp)
+         "dump": dump, "projects-page": projects_page, "projects-v2": projects_v2}[action](wp)

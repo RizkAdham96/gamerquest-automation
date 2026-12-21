@@ -1,0 +1,141 @@
+<!-- wp:html --><style>
+.pj{--pj-acc:var(--turquoise-fonce)}
+.pj p{line-height:1.7}
+.pj-wide{width:min(1120px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}
+.pj-eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pj-acc);margin:0 0 .8rem}
+.pj-lead{font-size:1.28rem;line-height:1.55;color:var(--encre);margin:0 0 2.2rem;font-weight:500}
+.pj-facts{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--encre);border-bottom:1px solid var(--ligne);margin:0 0 2.6rem}
+.pj-facts div{padding:14px 12px 14px 0}
+.pj-facts dt{font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gris);margin:0 0 4px}
+.pj-facts dd{margin:0;font-size:.92rem;font-weight:600;line-height:1.35}
+.pj-hero{margin:0 0 3rem}
+.pj-hero img{width:100%;height:auto;display:block;border-radius:6px}
+.pj-hero figcaption{color:var(--gris);font-size:.85rem;margin-top:10px}
+.pj-stats{display:grid;grid-template-columns:repeat(4,1fr);margin:0 0 3.5rem;border-top:1px solid var(--ligne)}
+.pj-stats div{padding:20px 16px 0 0}
+.pj-stats b{display:block;font-size:2.1rem;font-weight:900;letter-spacing:-.03em;line-height:1;color:var(--encre)}
+.pj-stats small{display:block;color:var(--gris);font-size:.84rem;line-height:1.4;margin-top:8px}
+.pj h2{font-size:1.65rem;margin:3.4rem 0 1rem;display:flex;gap:14px;align-items:baseline}
+.pj-num{font-size:.8rem;font-weight:800;color:var(--pj-acc);letter-spacing:.08em;min-width:26px}
+.pj h3{margin:2rem 0 .6rem;font-size:1.12rem}
+.pj figure{margin:1.8rem 0 2.2rem}
+.pj figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--ligne)}
+.pj figcaption{color:var(--gris);font-size:.85rem;margin-top:10px;line-height:1.5}
+.pj-two{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:start}
+.pj-three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pj-three figure{margin:.4rem 0 1rem}
+.pj-three img{aspect-ratio:9/14;object-fit:cover}
+.pj-lesson{border-left:3px solid var(--pj-acc);padding:2px 0 2px 18px;margin:1.6rem 0}
+.pj table{width:100%;border-collapse:collapse;font-size:.94rem;margin:1.2rem 0}
+.pj th{font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gris);text-align:left;border-bottom:1px solid var(--encre);padding:10px 10px 10px 0}
+.pj td{border-bottom:1px solid var(--ligne);padding:12px 10px 12px 0;vertical-align:top}
+.pj-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 2.6rem}
+.pj-meta span{border:1px solid var(--ligne);border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:600;color:var(--gris)}
+.pj-end{margin-top:4rem;border-top:1px solid var(--encre);padding-top:1.6rem}
+.pj-end .pj-cta{font-size:1.15rem;font-weight:700;margin:0 0 1.6rem}
+.pj-nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-weight:700}
+.pj-nav a{text-decoration:none}
+.pj-cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:1rem 0 2rem}
+.pj-c{display:flex;flex-direction:column;text-decoration:none;color:var(--encre);border:1px solid var(--ligne);border-radius:8px;overflow:hidden;background:#fff;transition:box-shadow .25s,transform .25s}
+.pj-c:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(17,17,17,.10)}
+.pj-c img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--ligne)}
+.pj-c-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pj-c h2{font-size:1.4rem;margin:0;display:block;line-height:1.2}
+.pj-c p{margin:0;color:var(--gris);font-size:.95rem;line-height:1.55}
+.pj-c-figs{display:flex;gap:22px;margin-top:6px;padding-top:14px;border-top:1px solid var(--ligne)}
+.pj-c-figs b{display:block;font-size:1.25rem;font-weight:900}
+.pj-c-figs small{color:var(--gris);font-size:.75rem}
+.pj-c-more{margin-top:auto;padding-top:10px;font-weight:800;color:var(--pj-acc)}
+@media(max-width:800px){.pj-facts{grid-template-columns:repeat(2,1fr)}.pj-stats{grid-template-columns:repeat(2,1fr)}.pj-two{grid-template-columns:1fr}.pj-cards{grid-template-columns:1fr}.pj-three{grid-template-columns:1fr 1fr}.pj-lead{font-size:1.12rem}}
+</style><!-- /wp:html -->
+<!-- wp:html --><div class="pj">
+<p class="pj-eyebrow">Projet personnel · Automatisation marketing</p>
+<p class="pj-lead">Un média gaming dont la production de contenu, le SEO et la diffusion sur les réseaux étaient entièrement automatisés, sans équipe et sans budget. Un laboratoire grandeur nature, mené d'août à décembre 2026.</p>
+<dl class="pj-facts">
+<div><dt>Projet</dt><dd>GamerQuest FR</dd></div>
+<div><dt>Domaine</dt><dd>Média et contenu</dd></div>
+<div><dt>Période</dt><dd>Août – déc. 2026</dd></div>
+<div><dt>Statut</dt><dd>Terminé</dd></div>
+<div><dt>Mon rôle</dt><dd>Conception et pilotage</dd></div>
+</dl>
+<figure class="pj-hero pj-wide"><img src="{{gq-accueil.jpg}}" alt="Page d'accueil de GamerQuest FR"><figcaption>La page d'accueil de gamerquestfr.com : chaque article, image et carte ont été produits et publiés sans intervention manuelle.</figcaption></figure>
+<div class="pj-stats">
+<div><b>334</b><small>contenus publiés en 4 mois</small></div>
+<div><b>181</b><small>publications Instagram, Reels et carrousels</small></div>
+<div><b>~20</b><small>automatisations planifiées</small></div>
+<div><b>0 €</b><small>de coût de fonctionnement</small></div>
+</div>
+<div class="pj-meta"><span>Python</span><span>GitHub Actions</span><span>WordPress API REST</span><span>Groq</span><span>API Meta</span><span>SEO</span></div>
+<h2><span class="pj-num">01</span>Le point de départ</h2>
+<p>J'ai fixé trois contraintes dès le premier jour, les mêmes que celles d'une PME qui veut tester l'IA sans prendre de risque :</p>
+<ul>
+<li><strong>Zéro coût.</strong> Uniquement des outils gratuits ou en offre gratuite. Pas de serveur à louer, pas d'API payante.</li>
+<li><strong>Zéro intervention quotidienne.</strong> Le site doit publier, illustrer, diffuser et se réparer seul.</li>
+<li><strong>Zéro contenu inventé.</strong> Chaque article part de données réelles : sources d'actualité, prix publiés par les boutiques, avis réels des joueurs.</li>
+</ul>
+
+<h2><span class="pj-num">02</span>L'architecture</h2>
+<p>Le système fonctionne comme une petite rédaction automatisée, en quatre étapes. Les sources sont collectées, les sujets sont notés et dédoublonnés, l'IA rédige sous contrôle, puis tout est publié sur le site et sur les réseaux sociaux. L'ensemble tourne sur GitHub Actions : des tâches planifiées qui s'exécutent à heure fixe, sans serveur.</p>
+<figure><img src="{{gq-architecture.jpg}}" alt="Schéma de l'architecture du pipeline GamerQuest"><figcaption>Le pipeline complet : sources, sélection, production et diffusion.</figcaption></figure>
+
+<h2><span class="pj-num">03</span>Ce que j'ai construit, brique par brique</h2>
+
+<h3>1. Les actualités</h3>
+<p>Plusieurs fois par jour, le système lit des sources filtrées (éditeurs, plateformes, médias), choisit les sujets les plus frais et vérifie dans un historique de 1 000 sujets qu'ils n'ont pas déjà été traités. Il fait ensuite rédiger l'article par un modèle d'IA open source et cherche une illustration officielle du jeu concerné, avant de publier sur WordPress.</p>
+
+<h3>2. Les tests, sans faux tests</h3>
+<p>Un site automatisé ne peut pas jouer aux jeux, et je refusais de faire semblant. J'ai donc construit des fiches « avis joueurs » à partir des avis publics de Steam : le pourcentage d'avis positifs, le volume d'avis, un verdict calculé, et une mention claire qui précise que ce n'est pas un test éditorial. La fiche se met à jour automatiquement quand les avis évoluent.</p>
+<figure><img src="{{gq-test-avis-joueurs.jpg}}" alt="Fiche avis joueurs générée automatiquement"><figcaption>Une fiche « avis joueurs » : score calculé à partir de 694 avis Steam réels, données du jeu, et transparence sur la méthode.</figcaption></figure>
+
+<h3>3. Les bons plans</h3>
+<p>Six fois par jour, le système interroge Steam, l'Epic Games Store et CheapShark, et retient les vraies baisses de prix et les jeux offerts. Il génère ensuite l'article et un visuel avec le pourcentage de réduction. C'est le type de contenu le plus utile pour le lecteur, et le plus facile à automatiser proprement, car tout repose sur des données chiffrées.</p>
+<figure><img src="{{gq-bons-plans.jpg}}" alt="Rubrique bons plans de GamerQuest"><figcaption>La rubrique Bons plans, alimentée par les API des boutiques.</figcaption></figure>
+
+<h3>4. Le SEO « evergreen »</h3>
+<p>Chaque jour, un moteur dédié cherche les questions que les joueurs posent durablement sur Google (« jeu Steam qui ne se lance pas », « jeux gratuits à découvrir »). Il note chaque opportunité, refuse un sujet qui ferait concurrence à un article existant, rassemble des preuves avant d'écrire et ne publie qu'après des contrôles de qualité.</p>
+
+<h3>5. Les Reels et les carrousels Instagram et Facebook</h3>
+<p>Le compte Instagram publiait deux formats, sans montage à la main. Des <strong>Reels</strong>, montés automatiquement à partir d'extraits de jeux, avec le texte à l'écran. Et des <strong>carrousels</strong>, construits selon la méthode ci-dessous.</p>
+<p>Pour les réseaux sociaux, l'IA ne fait pas tout. Elle propose plusieurs idées à partir des contenus du site, et chaque idée reçoit une note sur six critères : fraîcheur, potentiel de clic, curiosité, partage, originalité, pertinence. La meilleure est rédigée en carrousel, puis vérifiée. Le texte est ensuite posé sur l'image par du code (Pillow), jamais dessiné par l'IA, pour éviter les fautes et les lettres déformées. Le carrousel est publié via l'API officielle de Meta.</p>
+<figure><img src="{{gq-carrousel-instagram.jpg}}" alt="Carrousel Instagram généré automatiquement"><figcaption>Un carrousel de 3 slides au format 1080 × 1350, généré et publié automatiquement à partir d'un bon plan détecté le matin même.</figcaption></figure>
+<figure><img src="{{gq-instagram-feed.jpg}}" alt="Feed Instagram de @gamerquestfr"><figcaption>Le feed Instagram de @gamerquestfr : 181 publications, Reels et carrousels, toutes produites et publiées par le système, sans montage à la main.</figcaption></figure>
+
+<div class="pj-two">
+<div>
+<h3>6. Les garde-fous</h3>
+<p>C'est la partie la moins visible et la plus importante. Un système qui publie seul doit savoir s'arrêter.</p>
+<ul>
+<li><strong>Budget d'IA partagé :</strong> chaque automatisation réserve sa part du quota gratuit quotidien et s'arrête avant de le dépasser.</li>
+<li><strong>Quota de recherche plafonné</strong> à 900 requêtes par mois, sous la limite gratuite.</li>
+<li><strong>Contrôle de santé du site</strong> toutes les 6 heures, avec réparation automatique des images manquantes.</li>
+<li><strong>Tests automatisés</strong> qui bloquent une modification avant qu'elle n'arrive en production.</li>
+<li><strong>Rejet plutôt qu'erreur :</strong> un contenu qui ne passe pas les contrôles part dans un dossier de rejets au lieu d'être publié.</li>
+</ul>
+</div>
+<figure><img src="{{gq-mobile.jpg}}" alt="GamerQuest sur mobile"><figcaption>Le site sur mobile, où se fait l'essentiel du trafic gaming.</figcaption></figure>
+</div>
+
+<h2><span class="pj-num">04</span>Ma méthode de travail</h2>
+<p>J'ai mené ce projet comme un chef de produit, en utilisant l'IA comme une équipe de développement. Chaque nouvelle brique commençait par un cahier des charges écrit (objectif, contraintes, ce qu'il ne faut surtout pas casser), puis un plan découpé en tâches et des tests. Ensuite seulement venait le code. Quand une automatisation tombait en panne en production, je suivais la même discipline : trouver la cause vérifiée, appliquer la plus petite correction possible, puis vérifier en conditions réelles.</p>
+
+<h2><span class="pj-num">05</span>Résultats : ce qui a marché, ce qui n'a pas marché</h2>
+<table>
+<thead><tr><th>Ce qui a marché</th><th>Ce qui n'a pas marché</th></tr></thead>
+<tbody>
+<tr><td>Un volume de production régulier : 334 contenus en 4 mois, sans équipe et sans budget.</td><td>L'audience. Un nouveau domaine met du temps à être pris au sérieux par Google, et le volume seul ne crée pas de lecteurs fidèles.</td></tr>
+<tr><td>Les contenus basés sur des données (prix, avis joueurs) : fiables et automatisables à 100 %.</td><td>Les actualités rédigées par l'IA : des erreurs factuelles passaient encore (une date, une confusion entre deux entités). Chaque erreur m'a conduit à renforcer les contrôles.</td></tr>
+<tr><td>Le fonctionnement à 0 €, tenu de bout en bout grâce aux garde-fous de quotas.</td><td>Un média généraliste sans voix ni point de vue n'a pas de raison d'être préféré à un média humain.</td></tr>
+</tbody>
+</table>
+
+<div class="pj-lesson"><p><strong>La leçon principale :</strong> l'IA est excellente pour industrialiser ce qui repose sur des données et des règles. Elle ne remplace ni un point de vue, ni une relecture exigeante. Le travail le plus rentable n'est pas de faire écrire l'IA, mais de construire le système de contrôle autour d'elle.</p></div>
+
+<h2><span class="pj-num">06</span>Et après ?</h2>
+<p>GamerQuest est un projet terminé : je l'ai arrêté en décembre 2026, une fois ses objectifs d'apprentissage atteints. Il m'a laissé une méthode éprouvée : cadrer chaque automatisation par écrit, la tester, plafonner ses coûts et construire les contrôles avant d'augmenter le volume.</p>
+<p>Pour une PME, ce projet se traduit en services concrets : automatiser la production de fiches, d'articles et de visuels à partir de vos propres données, publier sur votre site et vos réseaux avec validation humaine, et garder les coûts d'outils au plus bas.</p>
+
+<div class="pj-end">
+<p class="pj-cta">Un projet d'automatisation en tête ? <a href="https://adhamrizk.com/#contact">Parlons-en →</a></p>
+<div class="pj-nav"><a href="https://adhamrizk.com/projets/">← Tous les projets</a><a href="https://adhamrizk.com/projets/wingy/">Projet suivant : Wingy →</a></div>
+</div>
+</div><!-- /wp:html -->

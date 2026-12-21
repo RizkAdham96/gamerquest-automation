@@ -4,7 +4,8 @@
    "status": "draft",
    "url": "https://adhamrizk.com/?p=68",
    "id": 68,
-   "at": "2026-12-16T20:14:50+00:00"
+   "at": "2026-12-16T20:14:50+00:00",
+   "rescues": 1
   },
   "case:restaurant-de-40-couverts-a-villejuif-remplir-les-mardis": {
    "status": "draft",
@@ -59,7 +60,13 @@
    "url": "https://adhamrizk.com/?p=95",
    "id": 95,
    "at": "2026-12-20T19:39:54+00:00"
+  },
+  "guide:obtenir-plus-d-avis-google-restaurant": {
+   "status": "draft",
+   "url": "https://adhamrizk.com/?p=105",
+   "id": 105,
+   "at": "2026-12-21T09:13:02+00:00"
   }
  },
- "runs": 11
+ "runs": 12
 }

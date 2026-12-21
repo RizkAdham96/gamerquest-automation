@@ -147,6 +147,11 @@ if __name__ == "__main__":
                     print("MISSING in", pid, ":", old[:70])
             wp.call(f"posts/{pid}", {"content": raw})
             print("edited", pid)
+    elif action.startswith("grep:"):
+        _, pid, word = action.split(":", 2)
+        raw = wp.call(f"posts/{pid}?context=edit")["content"]["raw"]
+        i = raw.find(word)
+        print(repr(raw[max(0, i - 200): i + 300]) if i >= 0 else "not found")
     elif action.startswith("publish:"):
         publish(wp, action.split(":", 1)[1])
     else:

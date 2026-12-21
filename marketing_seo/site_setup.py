@@ -29,9 +29,9 @@ def inspect(wp):
 
 def html(wp):
     import re
-    import requests
+    import urllib.request
     for url in ("https://adhamrizk.com/", "https://adhamrizk.com/mentions-legales/", "https://adhamrizk.com/?s=meta"):
-        t = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"}).text
+        t = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read().decode("utf-8", "replace")
         print("=====", url, len(t))
         for m in re.finditer(r"<(header|nav)[^>]*>.*?</\1>", t, re.S):
             print(m.group(0)[:2500])

@@ -1,7 +1,7 @@
 name: adhamrizk.com — project screenshots (manual)
 on: workflow_dispatch
 permissions:
-  contents: read
+  contents: write
 jobs:
   shots:
     runs-on: ubuntu-latest
@@ -12,8 +12,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install playwright pillow && python -m playwright install --with-deps chromium
-      - run: python marketing_seo/projects/shots.py shots
-      - uses: actions/upload-artifact@v7
-        with:
-          name: shots
-          path: shots/
+      - run: python marketing_seo/projects/shots.py marketing_seo/projects/shots
+      - name: Save screenshots to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add marketing_seo/projects/shots
+          git commit -m "Projets page: gamerquestfr.com screenshots" || exit 0
+          git pull --rebase && git push

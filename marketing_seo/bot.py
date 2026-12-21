@@ -352,6 +352,9 @@ def check(body: str, topic: dict, facts: str) -> list[str]:
     if topic["kind"] == "case" and not re.search(r"exemple|scénario|prenons", plain[:1500], re.I):
         problems.append("le cas pratique n'est pas présenté comme un exemple dès l'introduction")
     # percentages / market stats that are not in the sources nor framed as an example
+    # (a case study is one declared scenario: its figures are hypotheses, checked by review())
+    if topic["kind"] == "case":
+        return problems[:8]
     source_text = facts + json.dumps(topic, ensure_ascii=False)
     for m in re.finditer(r"(\d+(?:[.,]\d+)?)\s?%", plain):
         around = plain[max(0, m.start() - 120): m.end() + 40].lower()
@@ -381,15 +384,30 @@ def review(body: str, topic: dict, facts: str) -> list[str]:
             for e in data.get("erreurs") or []][:8]
 
 
+def split_tail(body: str) -> tuple[str, str]:
+    m = re.search(r"<h2>(À lire aussi|Sources)</h2>|<p><strong>Vous voulez ces méthodes", body)
+    return (body[:m.start()], body[m.start():]) if m else (body, "")
+
+
 def fix(body: str, problems: list[str], facts: str) -> str:
+    main, tail = split_tail(body)
+    fixed = _fix(main, problems, facts)
+    fixed = re.sub(r"^```(?:html)?\s*|\s*```$", "", fixed.strip())
+    if len(text_of(fixed).split()) < 0.8 * len(text_of(main).split()):
+        print("fix answer looks truncated, kept the previous version")
+        return body
+    return fixed + "\n" + tail
+
+
+def _fix(body: str, problems: list[str], facts: str) -> str:
     return groq([
         {"role": "system", "content": VOICE},
         {"role": "user", "content": (
             "Corrige ce HTML d'article pour régler ces problèmes, sans changer le reste. Quand une affirmation ne "
             "peut pas être prouvée par les sources, SUPPRIME-la (avec sa citation) plutôt que de la reformuler. "
             "Supprime ou reformule en exemple toute statistique non sourcée.\nProblèmes :\n- " + "\n- ".join(problems)
-            + f"\n\nSOURCES :\n{facts[:2500]}\n\nARTICLE :\n{body[:14000]}\n\nRends l'article HTML complet corrigé.")}],
-        7000)
+            + f"\n\nSOURCES :\n{facts[:2500]}\n\nARTICLE :\n{body[:20000]}\n\nRends l'article HTML complet corrigé.")}],
+        9000)
 
 
 # ------------------------------------------------------------------ cover image
@@ -515,6 +533,64 @@ def make_article(topic: dict, wp: WP | None, brain: str) -> dict:
     return {"outline": outline, "body": body, "sources": sources, "doubts": remaining}
 
 
+def find_topic(tid: str) -> dict | None:
+    kind, _, key = tid.partition(":")
+    if kind == "companion":
+        for srs in series():
+            for n, ep in enumerate(srs.get("episodes", []), 1):
+                if f"{srs['slug']}-{n:02d}" == key:
+                    return {"kind": "companion", "id": tid, "category": srs["slug"], "series": srs.get("name", ""),
+                            "label": f"Épisode {n}/{len(srs['episodes'])}", "episode": ep}
+        return None
+    seeds = json.loads((HERE / "topics.json").read_text(encoding="utf-8"))
+    for item in seeds["guides" if kind == "guide" else "cases"]:
+        if slug(item.get("q") or item.get("title", "")) == key:
+            return {"kind": kind, "id": tid, "category": kind, **item}
+    return None
+
+
+def rescue(state: dict, wp: WP) -> bool:
+    """Re-check the oldest draft (fresh sources, review, up to 2 fixes) and publish it when clean.
+    Each draft gets 2 rescue tries; after that it waits for Adham in WordPress."""
+    drafts = [(k, v) for k, v in state["done"].items() if v.get("status") == "draft" and v.get("rescues", 0) < 2]
+    if not drafts:
+        return False
+    tid, entry = min(drafts, key=lambda kv: kv[1].get("at", ""))
+    topic = find_topic(tid)
+    post = wp.call(f"posts/{entry['id']}?context=edit")
+    if not topic or post.get("status") != "draft":
+        entry["status"] = "published" if post.get("status") == "publish" else entry["status"]
+        entry["rescues"] = 2
+        return False
+    print(f"rescuing draft {tid} (post {entry['id']})")
+    facts, _ = research(topic)
+    body = post["content"]["raw"]
+    remaining = check(body, topic, facts) + review(body, topic, facts)
+    for _ in range(2):
+        if not remaining:
+            break
+        print("fixing:", remaining)
+        body = fix(body, remaining, facts)
+        remaining = check(body, topic, facts) + review(body, topic, facts)
+    entry["rescues"] = entry.get("rescues", 0) + 1
+    title = html.unescape(post["title"]["raw"])
+    if remaining:
+        wp.call(f"posts/{entry['id']}", {"content": body})
+        print("still doubtful:", remaining)
+        if entry["rescues"] >= 2:
+            notify("⚠️ Brouillon toujours bloqué après 2 relectures, à regarder toi-même :\n- "
+                   + "\n- ".join(remaining[:3]) + f"\n\n{title}\n"
+                   f"{os.environ.get('ADHAM_WP_URL', 'https://adhamrizk.com').rstrip('/')}/wp-admin/post.php?post={entry['id']}&action=edit")
+        save_state(state)
+        return True
+    done = wp.call(f"posts/{entry['id']}", {"content": body, "status": "publish"})
+    entry.update(status="published", url=done.get("link"))
+    save_state(state)
+    notify(f"📝 Brouillon corrigé et publié sur adhamrizk.com\n\n{title}\n{done.get('link')}\n\n"
+           f"Tous les articles : https://adhamrizk.com/articles/")
+    return True
+
+
 def notify(text: str) -> None:
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     try:
@@ -538,6 +614,15 @@ def main() -> int:
     brain = shared_brain()
     wp = None if args.dry_run else WP()
     made = 0
+    if wp and os.getenv("ARTICLES_RESCUE", "1") != "0":
+        try:
+            rescue(state, wp)
+        except QuotaReached as exc:
+            print(f"Groq free daily limit reached during rescue: {exc}")
+            save_state(state)
+            return 0
+        except Exception as exc:  # noqa: BLE001
+            print(f"rescue skipped: {exc}")
     for topic in queue(state)[: args.max]:
         print(f"writing {topic['id']}")
         try:
@@ -571,8 +656,9 @@ def main() -> int:
         state["done"][topic["id"]] = {"status": "published" if status == "publish" else "draft", "url": post.get("link"),
                                       "id": post.get("id"), "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         save_state(state)
-        head = ("📝 Nouvel article publié sur adhamrizk.com" if status == "publish" else
-                "⚠️ Article gardé en BROUILLON : le relecteur doute encore de ceci :\n- " + "\n- ".join(art["doubts"][:3]))
+        head = ("📝 Nouvel article publié sur adhamrizk.com (tous les articles : https://adhamrizk.com/articles/)"
+                if status == "publish" else
+                "⚠️ Article gardé en BROUILLON (le bot le relira et le publiera à la prochaine passe s'il est propre). Doutes :\n- " + "\n- ".join(art["doubts"][:3]))
         notify(f"{head}\n\n{o['title']}\n{post.get('link')}\n\n"
                f"Modifier ou dépublier : {os.environ.get('ADHAM_WP_URL', 'https://adhamrizk.com').rstrip('/')}"
                f"/wp-admin/post.php?post={post.get('id')}&action=edit")

@@ -199,6 +199,9 @@ if __name__ == "__main__":
                 data["title"] = titles[str(pid)]
             r = wp.call(f"posts/{pid}", data)
             print("published", pid, r["link"])
+    elif action == "pages":
+        for pg in wp.call("pages?per_page=50&status=publish,draft,trash,private&context=edit"):
+            print("PAGE", pg["id"], pg["slug"], pg["status"], pg["link"], pg["modified"])
     elif action.startswith("grep:"):
         _, pid, word = action.split(":", 2)
         raw = wp.call(f"posts/{pid}?context=edit")["content"]["raw"]

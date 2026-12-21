@@ -43,7 +43,7 @@ CATEGORIES = {"meta-ads": "Meta Ads", "google-ads": "Google Ads", "analytics": "
 OFFICIAL = ["facebook.com", "meta.com", "google.com", "support.google.com", "developers.google.com",
             "thinkwithgoogle.com", "blog.google", "business.google.com", "instagram.com",
             "insee.fr", "cnil.fr", "bpifrance.fr", "entreprendre.service-public.fr"]
-FORBIDDEN = [r"\btu\b", r"\bton\b", r"\bta\b", r"\btes\b", r"\btoi\b",
+FORBIDDEN = [r"\btu\b", r"(?<!le |un |du |au |ce )\bton\b(?! (?:de|à|et|plus|direct|neutre|calme)\b)", r"\bta\b", r"\btes\b", r"\btoi\b",
              r"dans le monde (?:d'aujourd'hui|actuel)", r"à l'ère du numérique", r"il est important de noter",
              r"en conclusion,", r"n'hésitez pas", r"plongeons", r"dans cet article, nous allons"]
 
@@ -188,7 +188,9 @@ def published_episodes() -> dict[str, dict]:
 
 def queue(state: dict) -> list[dict]:
     """Next articles to write, interleaved: companion, guide, case, guide, companion..."""
-    done = {k: v for k, v in state["done"].items() if v.get("status") != "failed" or v.get("tries", 1) >= 2}
+    done = {k: v for k, v in state["done"].items()
+            if v.get("status") not in ("failed", "rewrite") or (v.get("status") == "failed" and v.get("tries", 1) >= 2)}
+    rewrites = [t for t in (find_topic(k) for k, v in state["done"].items() if v.get("status") == "rewrite") if t]
     companions = []
     published = published_episodes()
     for s in series():
@@ -205,7 +207,10 @@ def queue(state: dict) -> list[dict]:
              for c in seeds["cases"] if f"case:{slug(c['title'])}" not in done]
     pattern = ["companion", "guide", "case", "guide"]
     pools = {"companion": companions, "guide": guides, "case": cases}
-    out, i = [], state.get("runs", 0)
+    out, i = rewrites[:], state.get("runs", 0)
+    taken = {t["id"] for t in out}
+    for pool in pools.values():
+        pool[:] = [t for t in pool if t["id"] not in taken]
     while any(pools.values()) and len(out) < 10:
         kind = pattern[i % len(pattern)]
         i += 1
@@ -562,6 +567,11 @@ def rescue(state: dict, wp: WP) -> bool:
         entry["status"] = "published" if post.get("status") == "publish" else entry["status"]
         entry["rescues"] = 2
         return False
+    if "<h2>Sources</h2>" not in post["content"]["raw"]:
+        print(f"draft {tid} was cut short, queued for a full rewrite")
+        entry["status"] = "rewrite"
+        save_state(state)
+        return False
     print(f"rescuing draft {tid} (post {entry['id']})")
     facts, _ = research(topic)
     body = post["content"]["raw"]
@@ -649,10 +659,12 @@ def main() -> int:
         label = CATEGORIES.get(topic["category"], "Guides")
         media_id = wp.media(cover(o["title"], label), f"{slug(o['title'])}.png", o["title"])
         status = "draft" if art["doubts"] else "publish"
-        post = wp.publish(title=o["title"], slug=slug(o.get("slug") or o["title"]), content=art["body"],
+        old = state["done"].get(topic["id"], {})
+        target = f"posts/{old['id']}" if old.get("status") == "rewrite" and old.get("id") else "posts"
+        post = wp.call(target, dict(title=o["title"], slug=slug(o.get("slug") or o["title"]), content=art["body"],
                           excerpt=o.get("meta", ""), status=status, featured_media=media_id,
                           categories=[wp.term("categories", label)],
-                          tags=[wp.term("tags", t) for t in (o.get("tags") or [])[:5]])
+                          tags=[wp.term("tags", t) for t in (o.get("tags") or [])[:5]]))
         state["done"][topic["id"]] = {"status": "published" if status == "publish" else "draft", "url": post.get("link"),
                                       "id": post.get("id"), "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         save_state(state)

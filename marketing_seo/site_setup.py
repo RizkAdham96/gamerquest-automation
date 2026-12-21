@@ -135,7 +135,19 @@ def publish(wp, ids):
 if __name__ == "__main__":
     wp = WP()
     action = sys.argv[1] if len(sys.argv) > 1 else "inspect"
-    if action.startswith("publish:"):
+    if action == "edits":
+        import json
+        from pathlib import Path
+        for pid, pairs in json.loads((Path(__file__).parent / "edits.json").read_text(encoding="utf-8")).items():
+            raw = wp.call(f"posts/{pid}?context=edit")["content"]["raw"]
+            for old, new in pairs:
+                if old in raw:
+                    raw = raw.replace(old, new)
+                else:
+                    print("MISSING in", pid, ":", old[:70])
+            wp.call(f"posts/{pid}", {"content": raw})
+            print("edited", pid)
+    elif action.startswith("publish:"):
         publish(wp, action.split(":", 1)[1])
     else:
         {"inspect": inspect, "html": html, "articles-page": articles_page, "menu-off": menu_off,

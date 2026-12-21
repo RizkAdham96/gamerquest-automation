@@ -125,7 +125,7 @@ def projects_page(wp):
         print("image", img.name, hit["source_url"])
     found = wp.call("pages?slug=projets&status=publish,draft&context=edit")
     data = {"title": "Projets", "slug": "projets", "status": "publish", "content": html,
-            "excerpt": "Projets d'Adham Rizk : GamerQuest FR, un média gaming automatisé par l'IA à 0 € par mois."}
+            "excerpt": "Projets d'Adham Rizk : le lancement marketing du restaurant Wingy à Abidjan, et GamerQuest FR, un média gaming automatisé."}
     page = wp.call(f"pages/{found[0]['id']}", data) if found else wp.call("pages", data)
     print("page", page["id"], page["link"])
     menu = next(m for m in wp.call("menus?per_page=20") if m["name"] == "Menu principal")

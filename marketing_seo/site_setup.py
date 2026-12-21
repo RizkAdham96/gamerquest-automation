@@ -155,9 +155,15 @@ if __name__ == "__main__":
             print("RAWJSON " + json.dumps({"id": p["id"], "title": p["title"]["raw"], "content": p["content"]["raw"]}, ensure_ascii=False))
     elif action == "setcontent":
         from pathlib import Path
+        import json
+        tf = Path(__file__).parent / "fixed" / "titles.json"
+        titles = json.loads(tf.read_text(encoding="utf-8")) if tf.exists() else {}
         for f in sorted((Path(__file__).parent / "fixed").glob("*.html")):
             pid = int(f.stem)
-            r = wp.call(f"posts/{pid}", {"content": f.read_text(encoding="utf-8"), "status": "publish"})
+            data = {"content": f.read_text(encoding="utf-8"), "status": "publish"}
+            if str(pid) in titles:
+                data["title"] = titles[str(pid)]
+            r = wp.call(f"posts/{pid}", data)
             print("published", pid, r["link"])
     elif action.startswith("grep:"):
         _, pid, word = action.split(":", 2)

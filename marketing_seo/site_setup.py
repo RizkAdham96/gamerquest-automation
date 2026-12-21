@@ -141,6 +141,8 @@ if __name__ == "__main__":
         for pid, pairs in json.loads((Path(__file__).parent / "edits.json").read_text(encoding="utf-8")).items():
             raw = wp.call(f"posts/{pid}?context=edit")["content"]["raw"]
             for old, new in pairs:
+                if old not in raw and old.replace("'", "&#x27;") in raw:
+                    old, new = old.replace("'", "&#x27;"), new.replace("'", "&#x27;")
                 if old in raw:
                     raw = raw.replace(old, new)
                 else:

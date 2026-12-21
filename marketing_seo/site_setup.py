@@ -108,6 +108,40 @@ def articles_page(wp):
     print("menu", menu["id"], wp.call("menu-locations")["primary"]["menu"])
 
 
+def projects_page(wp):
+    import json
+    from pathlib import Path
+    from urllib.parse import urlencode
+    root = Path(__file__).parent / "projects"
+    html = (root / "page.html").read_text(encoding="utf-8")
+    for img in sorted((root / "final").glob("*.jpg")):
+        found = wp.call("media?" + urlencode({"search": img.stem, "per_page": 5}))
+        hit = next((m for m in found if m.get("slug", "").startswith(img.stem)), None)
+        if hit is None:
+            hit = wp.call("media", img.read_bytes(), headers={"Content-Type": "image/jpeg",
+                          "Content-Disposition": f'attachment; filename="{img.name}"'})
+            wp.call(f"media/{hit['id']}", {"alt_text": img.stem.replace("-", " ")})
+        html = html.replace("{{" + img.name + "}}", hit["source_url"])
+        print("image", img.name, hit["source_url"])
+    found = wp.call("pages?slug=projets&status=publish,draft&context=edit")
+    data = {"title": "Projets", "slug": "projets", "status": "publish", "content": html,
+            "excerpt": "Projets d'Adham Rizk : GamerQuest FR, un média gaming automatisé par l'IA à 0 € par mois."}
+    page = wp.call(f"pages/{found[0]['id']}", data) if found else wp.call("pages", data)
+    print("page", page["id"], page["link"])
+    menu = next(m for m in wp.call("menus?per_page=20") if m["name"] == "Menu principal")
+    items = wp.call(f"menu-items?menus={menu['id']}&per_page=50")
+    order = ["Compétences", "Réalisations", "Projets", "Articles", "À propos", "Contact"]
+    if not any(i["title"]["rendered"] == "Projets" for i in items):
+        wp.call("menu-items", {"title": "Projets", "url": "https://adhamrizk.com/projets/", "menus": menu["id"],
+                               "status": "publish", "type": "custom", "menu_order": 3})
+        items = wp.call(f"menu-items?menus={menu['id']}&per_page=50")
+    for it in items:
+        t = it["title"]["rendered"].replace("&#8217;", "'")
+        if t in order:
+            wp.call(f"menu-items/{it['id']}", {"menu_order": order.index(t) + 1})
+    print("menu", [i["title"]["rendered"] for i in sorted(wp.call(f"menu-items?menus={menu['id']}&per_page=50"), key=lambda x: x["menu_order"])])
+
+
 def menu_off(wp):
     for m in wp.call("menus?per_page=20"):
         wp.call(f"menus/{m['id']}", {"locations": []})
@@ -174,4 +208,4 @@ if __name__ == "__main__":
         publish(wp, action.split(":", 1)[1])
     else:
         {"inspect": inspect, "html": html, "articles-page": articles_page, "menu-off": menu_off,
-         "dump": dump}[action](wp)
+         "dump": dump, "projects-page": projects_page}[action](wp)

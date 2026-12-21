@@ -27,6 +27,20 @@ def inspect(wp):
     print(json.dumps(info, ensure_ascii=False, indent=1))
 
 
+def html(wp):
+    import re
+    import requests
+    for url in ("https://adhamrizk.com/", "https://adhamrizk.com/mentions-legales/", "https://adhamrizk.com/?s=meta"):
+        t = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"}).text
+        print("=====", url, len(t))
+        for m in re.finditer(r"<(header|nav)[^>]*>.*?</\1>", t, re.S):
+            print(m.group(0)[:2500])
+        m = re.search(r"<main.*?</main>", t, re.S)
+        print("MAIN:", (m.group(0) if m else t[-3000:])[:2500])
+        print("CSS:", re.findall(r"<link[^>]+stylesheet[^>]+>", t)[:8])
+        print("BODYCLASS:", re.findall(r"<body[^>]*>", t))
+
+
 if __name__ == "__main__":
     wp = WP()
-    {"inspect": inspect}[sys.argv[1] if len(sys.argv) > 1 else "inspect"](wp)
+    {"inspect": inspect, "html": html}[sys.argv[1] if len(sys.argv) > 1 else "inspect"](wp)

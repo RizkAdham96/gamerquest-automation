@@ -1,0 +1,19 @@
+name: adhamrizk.com — project screenshots (manual)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install playwright pillow && python -m playwright install --with-deps chromium
+      - run: python marketing_seo/projects/shots.py shots
+      - uses: actions/upload-artifact@v7
+        with:
+          name: shots
+          path: shots/

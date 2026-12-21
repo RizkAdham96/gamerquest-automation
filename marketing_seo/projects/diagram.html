@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1600px;height:700px;background:#111;font-family:Inter,sans-serif;color:#fff;padding:56px 64px}
+h1{font-size:40px;font-weight:900;letter-spacing:-.02em}
+h1 span{color:#00A7C8}
+.sub{color:#9aa4ad;font-size:20px;margin:10px 0 44px}
+.row{display:flex;gap:22px;align-items:stretch}
+.col{flex:1;display:flex;flex-direction:column;gap:14px}
+.head{font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#00A7C8;margin-bottom:4px}
+.box{background:#1c1f23;border:1px solid #2b3036;border-radius:14px;padding:16px 18px;font-size:19px;font-weight:700;line-height:1.25}
+.box small{display:block;font-weight:500;color:#9aa4ad;font-size:15px;margin-top:5px}
+.hl{background:#00A7C8;color:#111;border-color:#00A7C8}
+.hl small{color:#0b3a44}
+.arrow{display:flex;align-items:center;color:#00A7C8;font-size:44px;font-weight:900;padding-top:30px}
+.foot{position:absolute;left:64px;right:64px;bottom:48px;display:flex;gap:18px}
+.chip{border:1px solid #2b3036;border-radius:999px;padding:10px 18px;font-size:16px;color:#cfd6dc}
+.chip b{color:#00A7C8}
+</style></head><body>
+<h1>GamerQuest FR · <span>architecture du pipeline</span></h1>
+<div class="sub">Tout tourne seul sur GitHub Actions, sans serveur et à 0 € par mois</div>
+<div class="row">
+ <div class="col"><div class="head">1 · Sources</div>
+  <div class="box">Flux d'actualité<small>sites éditeurs et médias filtrés</small></div>
+  <div class="box">Steam · Epic · CheapShark<small>prix, promos, jeux offerts, avis joueurs</small></div>
+  <div class="box">Recherche web Tavily<small>preuves et sources officielles</small></div></div>
+ <div class="arrow">→</div>
+ <div class="col"><div class="head">2 · Sélection</div>
+  <div class="box">Scoring des sujets<small>fraîcheur, intention de recherche, potentiel de clic</small></div>
+  <div class="box">Anti-doublon<small>historique de 1 000 sujets, anti-cannibalisation SEO</small></div></div>
+ <div class="arrow">→</div>
+ <div class="col"><div class="head">3 · Production</div>
+  <div class="box hl">Rédaction IA (Groq)<small>modèles open source, budget de tokens partagé</small></div>
+  <div class="box">Images<small>visuels officiels, rendu Pillow, réparation auto</small></div>
+  <div class="box">Contrôles qualité<small>règles, tests, rejet si doute</small></div></div>
+ <div class="arrow">→</div>
+ <div class="col"><div class="head">4 · Diffusion</div>
+  <div class="box">WordPress (API REST)<small>actus, tests, bons plans, guides SEO</small></div>
+  <div class="box">Carrousels Instagram et Facebook<small>API Meta, 1080 × 1350</small></div>
+  <div class="box">Santé du site<small>contrôles toutes les 6 h</small></div></div>
+</div>
+<div class="foot"><div class="chip"><b>Python</b> 3.12</div><div class="chip"><b>GitHub Actions</b> ~20 workflows</div><div class="chip"><b>WordPress</b> REST API</div><div class="chip"><b>Groq</b> LLM</div><div class="chip"><b>Meta</b> Graph API</div><div class="chip"><b>Pillow</b> rendu d'images</div></div>
+</body></html>

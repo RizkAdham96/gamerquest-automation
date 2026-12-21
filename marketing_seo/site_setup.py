@@ -41,6 +41,79 @@ def html(wp):
         print("BODYCLASS:", re.findall(r"<body[^>]*>", t))
 
 
+STYLE = """<style>
+.ar-intro{color:var(--gris);font-size:1.05rem;margin:0 0 2rem}
+.ar-grid .wp-block-post-template{gap:28px}
+.ar-grid .wp-block-post{border:1px solid var(--ligne);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.ar-grid .wp-block-post:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(17,17,17,.08)}
+.ar-grid .wp-block-post-featured-image{margin:0}
+.ar-grid .wp-block-post-featured-image img{aspect-ratio:16/9;object-fit:cover;width:100%;display:block}
+.ar-grid .ar-body{padding:18px 20px 22px}
+.ar-grid .wp-block-post-terms{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--turquoise-fonce);margin:0 0 6px}
+.ar-grid .wp-block-post-terms a{text-decoration:none}
+.ar-grid .wp-block-post-title{font-size:1.15rem;line-height:1.25;margin:0 0 8px}
+.ar-grid .wp-block-post-title a{color:var(--encre);text-decoration:none}
+.ar-grid .wp-block-post-excerpt{color:var(--gris);font-size:.95rem;margin:0}
+.ar-grid .wp-block-post-excerpt__more-text{margin:8px 0 0}
+.ar-grid .wp-block-post-excerpt__more-link{font-weight:700;text-decoration:none}
+.ar-grid .wp-block-post-date{font-size:.8rem;color:var(--gris);margin-top:10px}
+.ar-grid .wp-block-query-pagination{margin-top:2rem;font-weight:700}
+@media(max-width:700px){.ar-grid .wp-block-post-template{grid-template-columns:1fr!important}}
+</style>"""
+
+ARTICLES = (
+    "<!-- wp:html -->" + STYLE + "<!-- /wp:html -->\n"
+    '<!-- wp:paragraph {"className":"ar-intro"} --><p class="ar-intro">Guides pratiques, '
+    "calculs concrets et études de cas pour les commerces et artisans : Meta Ads, Google Ads, "
+    "Google Business Profile, analytics et contenu.</p><!-- /wp:paragraph -->\n"
+    '<!-- wp:query {"queryId":1,"query":{"perPage":12,"pages":0,"offset":0,"postType":"post",'
+    '"order":"desc","orderBy":"date","inherit":false},"className":"ar-grid"} -->'
+    '<div class="wp-block-query ar-grid">'
+    '<!-- wp:post-template {"layout":{"type":"grid","columnCount":2}} -->'
+    '<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9"} /-->'
+    '<!-- wp:group {"className":"ar-body"} --><div class="wp-block-group ar-body">'
+    '<!-- wp:post-terms {"term":"category"} /-->'
+    '<!-- wp:post-title {"level":2,"isLink":true} /-->'
+    '<!-- wp:post-excerpt {"moreText":"Lire l\'article →","excerptLength":24} /-->'
+    '<!-- wp:post-date /-->'
+    "</div><!-- /wp:group -->"
+    "<!-- /wp:post-template -->"
+    '<!-- wp:query-pagination --><!-- wp:query-pagination-previous {"label":"← Plus récents"} /-->'
+    '<!-- wp:query-pagination-next {"label":"Plus anciens →"} /--><!-- /wp:query-pagination -->'
+    "<!-- wp:query-no-results --><!-- wp:paragraph --><p>Les premiers articles arrivent très bientôt.</p>"
+    "<!-- /wp:paragraph --><!-- /wp:query-no-results -->"
+    "</div><!-- /wp:query -->"
+)
+
+MENU = [("Compétences", "/#services"), ("Réalisations", "/#realisations"), ("Articles", "/articles/"),
+        ("À propos", "/#a-propos"), ("Contact", "/#contact")]
+
+
+def articles_page(wp):
+    site = "https://adhamrizk.com"
+    found = wp.call("pages?slug=articles&status=publish,draft&context=edit")
+    data = {"title": "Articles", "slug": "articles", "status": "publish", "content": ARTICLES,
+            "excerpt": "Guides marketing pratiques pour commerces et artisans : Meta Ads, Google Ads, Google Business Profile."}
+    page = wp.call(f"pages/{found[0]['id']}", data) if found else wp.call("pages", data)
+    print("page", page["id"], page["link"])
+    menus = wp.call("menus?per_page=20")
+    menu = next((m for m in menus if m["name"] == "Menu principal"), None)
+    if menu is None:
+        menu = wp.call("menus", {"name": "Menu principal", "locations": ["primary"]})
+        for i, (title, path) in enumerate(MENU, 1):
+            wp.call("menu-items", {"title": title, "url": site + path, "menus": menu["id"],
+                                   "menu_order": i, "status": "publish", "type": "custom"})
+    else:
+        wp.call(f"menus/{menu['id']}", {"locations": ["primary"]})
+    print("menu", menu["id"], wp.call("menu-locations")["primary"]["menu"])
+
+
+def menu_off(wp):
+    for m in wp.call("menus?per_page=20"):
+        wp.call(f"menus/{m['id']}", {"locations": []})
+    print("menu unassigned")
+
+
 if __name__ == "__main__":
     wp = WP()
-    {"inspect": inspect, "html": html}[sys.argv[1] if len(sys.argv) > 1 else "inspect"](wp)
+    {"inspect": inspect, "html": html, "articles-page": articles_page, "menu-off": menu_off}[sys.argv[1] if len(sys.argv) > 1 else "inspect"](wp)

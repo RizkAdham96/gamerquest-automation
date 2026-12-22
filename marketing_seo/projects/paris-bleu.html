@@ -1,0 +1,130 @@
+<!-- wp:html --><style>
+.pj{--pj-acc:var(--turquoise-fonce)}
+.pj p{line-height:1.7}
+.pj-wide{width:min(1120px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}
+.pj-eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pj-acc);margin:0 0 .8rem}
+.pj-lead{font-size:1.28rem;line-height:1.55;color:var(--encre);margin:0 0 2.2rem;font-weight:500}
+.pj-facts{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--encre);border-bottom:1px solid var(--ligne);margin:0 0 2.6rem}
+.pj-facts div{padding:14px 12px 14px 0}
+.pj-facts dt{font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gris);margin:0 0 4px}
+.pj-facts dd{margin:0;font-size:.92rem;font-weight:600;line-height:1.35}
+.pj-hero{margin:0 0 3rem}
+.pj-hero img{width:100%;height:auto;display:block;border-radius:6px}
+.pj-hero figcaption{color:var(--gris);font-size:.85rem;margin-top:10px}
+.pj-stats{display:grid;grid-template-columns:repeat(4,1fr);margin:0 0 3.5rem;border-top:1px solid var(--ligne)}
+.pj-stats div{padding:20px 16px 0 0}
+.pj-stats b{display:block;font-size:2.1rem;font-weight:900;letter-spacing:-.03em;line-height:1;color:var(--encre)}
+.pj-stats small{display:block;color:var(--gris);font-size:.84rem;line-height:1.4;margin-top:8px}
+.pj h2{font-size:1.65rem;margin:3.4rem 0 1rem;display:flex;gap:14px;align-items:baseline}
+.pj-num{font-size:.8rem;font-weight:800;color:var(--pj-acc);letter-spacing:.08em;min-width:26px}
+.pj h3{margin:2rem 0 .6rem;font-size:1.12rem}
+.pj figure{margin:1.8rem 0 2.2rem}
+.pj figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--ligne)}
+.pj figcaption{color:var(--gris);font-size:.85rem;margin-top:10px;line-height:1.5}
+.pj-two{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:start}
+.pj-three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pj-three figure{margin:.4rem 0 1rem}
+.pj-three img{aspect-ratio:9/14;object-fit:cover}
+.pj-lesson{border-left:3px solid var(--pj-acc);padding:2px 0 2px 18px;margin:1.6rem 0}
+.pj table{width:100%;border-collapse:collapse;font-size:.94rem;margin:1.2rem 0}
+.pj th{font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gris);text-align:left;border-bottom:1px solid var(--encre);padding:10px 10px 10px 0}
+.pj td{border-bottom:1px solid var(--ligne);padding:12px 10px 12px 0;vertical-align:top}
+.pj-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 2.6rem}
+.pj-meta span{border:1px solid var(--ligne);border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:600;color:var(--gris)}
+.pj-end{margin-top:4rem;border-top:1px solid var(--encre);padding-top:1.6rem}
+.pj-end .pj-cta{font-size:1.15rem;font-weight:700;margin:0 0 1.6rem}
+.pj-nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-weight:700}
+.pj-nav a{text-decoration:none}
+.pj-cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:1rem 0 2rem}
+.pj-c{display:flex;flex-direction:column;text-decoration:none;color:var(--encre);border:1px solid var(--ligne);border-radius:8px;overflow:hidden;background:#fff;transition:box-shadow .25s,transform .25s}
+.pj-c:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(17,17,17,.10)}
+.pj-c img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--ligne)}
+.pj-c-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pj-c h2{font-size:1.4rem;margin:0;display:block;line-height:1.2}
+.pj-c p{margin:0;color:var(--gris);font-size:.95rem;line-height:1.55}
+.pj-c-figs{display:flex;gap:22px;margin-top:6px;padding-top:14px;border-top:1px solid var(--ligne)}
+.pj-c-figs b{display:block;font-size:1.25rem;font-weight:900}
+.pj-c-figs small{color:var(--gris);font-size:.75rem}
+.pj-c-more{margin-top:auto;padding-top:10px;font-weight:800;color:var(--pj-acc)}
+@media(max-width:800px){.pj-facts{grid-template-columns:repeat(2,1fr)}.pj-stats{grid-template-columns:repeat(2,1fr)}.pj-two{grid-template-columns:1fr}.pj-cards{grid-template-columns:1fr}.pj-three{grid-template-columns:1fr 1fr}.pj-lead{font-size:1.12rem}}
+.pj-duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}.pj-duo figure{margin:.4rem 0 1rem}.pj-duo img{aspect-ratio:2.5;object-fit:cover;object-position:top}
+@media(max-width:800px){.pj-duo{grid-template-columns:1fr}}
+</style><!-- /wp:html -->
+<!-- wp:html --><div class="pj">
+<p class="pj-eyebrow">Étude de cas · Parfumerie et e-commerce</p>
+<p class="pj-lead">Deux ans et demi à la tête du marketing d'une marque de parfums française : créer le département, relancer la boutique en ligne, faire connaître la marque en Roumanie et ouvrir son premier magasin à Paris.</p>
+<dl class="pj-facts">
+<div><dt>Marque</dt><dd>Paris Bleu Parfums (SPPC)</dd></div>
+<div><dt>Secteur</dt><dd>Parfums et cosmétiques</dd></div>
+<div><dt>Marchés</dt><dd>France, Roumanie, international</dd></div>
+<div><dt>Période</dt><dd>Mars 2024 – oct. 2026</dd></div>
+<div><dt>Mon rôle</dt><dd>Responsable Marketing et Opérations</dd></div>
+</dl>
+<figure class="pj-hero pj-wide"><img src="{{pb-site-france.jpg}}" alt="Page Notre histoire du site Paris Bleu Parfums"><figcaption>Le site français de Paris Bleu Parfums, maison fondée à Paris en 1989. Capture de décembre 2026.</figcaption></figure>
+<div class="pj-stats">
+<div><b>~5&nbsp;/&nbsp;jour</b><small>commandes en ligne, contre environ 1 par semaine au départ</small></div>
+<div><b>50&nbsp;000&nbsp;€</b><small>de chiffre d'affaires dépassés en 3 mois par la première boutique</small></div>
+<div><b>40&nbsp;000&nbsp;€</b><small>économisés par an grâce au studio de contenu interne</small></div>
+<div><b>−50&nbsp;%</b><small>de temps de traitement des commandes</small></div>
+</div>
+<div class="pj-meta"><span>Shopify</span><span>Meta Ads</span><span>TikTok Ads</span><span>Google Ads</span><span>Merchant Center</span><span>Klaviyo</span><span>GA4</span><span>Hotjar</span><span>n8n</span></div>
+
+<h2><span class="pj-num">—</span>Le contexte</h2>
+<p>Paris Bleu Parfums est une marque de la Société Parisienne de Parfums et Cosmétiques (SPPC). Ses parfums sont fabriqués en Normandie et vendus dans plus de 95 pays. La marque était donc bien installée à l'export, mais peu active en ligne : le site Shopify existait sans être actif, et il n'y avait pas de département marketing.</p>
+<p>Je l'ai créé : choix des agences et des outils, recrutement des alternants, puis pilotage de l'ensemble, de la publicité à la boutique.</p>
+
+<h2><span class="pj-num">01</span>Relancer une boutique en ligne inactive</h2>
+<p>La marque vend en France, en Roumanie et à l'international, avec des langues, des prix et des offres différents. J'ai pris en charge l'e-commerce sur ces trois marchés :</p>
+<ul>
+<li><strong>Le parcours d'achat :</strong> pages produits, pages d'atterrissage, avis clients avec Judge.me, suivi du comportement des visiteurs avec GA4 et Hotjar.</li>
+<li><strong>Les contenus en trois langues :</strong> français, anglais et roumain.</li>
+<li><strong>La logistique :</strong> les commandes B2C, B2B et internationales étaient ressaisies à la main dans l'ERP. L'automatisation des flux avec Shopify a divisé le temps de traitement par deux.</li>
+</ul>
+<div class="pj-duo">
+<figure><img src="{{pb-site-roumanie.jpg}}" alt="Site roumain de Paris Bleu Parfums"><figcaption>parisbleu.ro, la version roumaine.</figcaption></figure>
+<figure><img src="{{pb-site-international.jpg}}" alt="Site international de Paris Bleu Parfums"><figcaption>La version internationale, en anglais.</figcaption></figure>
+</div>
+
+<h2><span class="pj-num">02</span>Débloquer Google Shopping</h2>
+<p>Pendant longtemps, Google Merchant Center a bloqué les produits pour « déclaration trompeuse ». La cause n'était pas dans les produits, mais dans l'identité de l'entreprise : le site parlait de Paris Bleu, les documents légaux parlaient de SPPC, et rien n'expliquait clairement à Google le lien entre les deux.</p>
+<p>J'ai rendu ce lien explicite et identique sur le site et dans Merchant Center. Le blocage a été levé, et les campagnes Shopping et Performance Max ont pu reprendre.</p>
+<figure><img src="{{pb-pied-de-page-sppc.jpg}}" alt="Pied de page du site avec la mention de la société SPPC"><figcaption>La correction se voit encore en bas de chaque page : « Paris Bleu Parfums est une marque de la Société Parisienne de Parfums et Cosmétiques (S.P.P.C.) ».</figcaption></figure>
+<div class="pj-lesson"><p><strong>À retenir :</strong> quand la marque et la société n'ont pas le même nom, il faut l'écrire partout, avec les mêmes mots. Google compare le site, les mentions légales et le compte marchand.</p></div>
+
+<h2><span class="pj-num">03</span>Plus de 50 créateurs pour faire connaître la marque en Roumanie</h2>
+<p>En Roumanie, les parfums sont vendus dans les magasins dm. L'objectif n'était donc pas seulement le clic, mais aussi la visite en magasin. J'ai rédigé le brief de la campagne UGC :</p>
+<ul>
+<li><strong>Trois parfums mis en avant,</strong> Tobacco Club, Author et Château Noir, au lieu de tout le catalogue.</li>
+<li><strong>Trois formats :</strong> l'avis face caméra, la découverte du colis et la routine.</li>
+<li><strong>80 % des contenus en langue locale,</strong> 20 % en anglais.</li>
+<li><strong>Des parfums offerts</strong> plutôt qu'une rémunération, une à deux vidéos par créateur, et une validation avant publication.</li>
+</ul>
+<figure class="pj-wide"><img src="{{pb-ugc-roumanie.jpg}}" alt="Vidéos de créateurs roumains sur le compte Instagram de Paris Bleu Parfums"><figcaption>Le compte @parisbleu_parfums en mars 2026. Entre février et mars, plus de 50 créateurs ont publié avec la marque.</figcaption></figure>
+
+<h2><span class="pj-num">04</span>Produire le contenu en interne</h2>
+<p>Les photos et les vidéos étaient confiées à des prestataires. J'ai créé un studio interne pour produire les visuels produits, les vidéos et les contenus des réseaux sociaux. Résultat : 40 000 € économisés par an, et une image plus cohérente d'un support à l'autre.</p>
+<figure><img src="{{pb-contenu-produit.jpg}}" alt="Visuels produits sur le compte Instagram de Paris Bleu Parfums"><figcaption>Visuels produits publiés sur Instagram au printemps 2026.</figcaption></figure>
+
+<h2><span class="pj-num">05</span>Publicité, e-mail et mesure</h2>
+<ul>
+<li><strong>Meta et TikTok Ads :</strong> stratégie, calendrier de campagnes, textes publicitaires en trois langues et suivi de l'agence.</li>
+<li><strong>Google Ads :</strong> campagnes Search, Shopping et Performance Max.</li>
+<li><strong>Klaviyo :</strong> segmentation, newsletters et scénarios automatisés pour les clients particuliers, professionnels et internationaux.</li>
+<li><strong>Reporting :</strong> des automatisations n8n rassemblent les résultats Meta Ads et Instagram dans un seul tableau et envoient un bilan sur 7 et 30 jours.</li>
+<li><strong>Un outil pour les commerciaux :</strong> ils saisissent des noms de parfums et reçoivent un PDF avec les bonnes pages du catalogue, sans passer par le marketing.</li>
+</ul>
+
+<h2><span class="pj-num">06</span>Ouvrir la première boutique, à Châtelet</h2>
+<p>J'ai piloté l'ouverture du premier magasin de la marque, dans le pôle d'échange de Châtelet–Les Halles, face aux RER A et B, jusqu'à la soirée de lancement. La boutique a dépassé 50 000 € de chiffre d'affaires en trois mois.</p>
+<figure class="pj-wide"><img src="{{pb-boutique-film.jpg}}" alt="Quatre images du film de la boutique Paris Bleu à Châtelet"><figcaption>Quatre images du film de la boutique, publié en février 2026 : du métro au magasin.</figcaption></figure>
+<p>En parallèle : des campagnes d'échantillonnage en France et en Roumanie, des événements d'entreprise et des salons professionnels, dont Cosmoprof.</p>
+
+<h2><span class="pj-num">—</span>Ce que ce projet montre</h2>
+<p>La croissance ne dépend pas seulement du budget publicitaire. Ici, une grande partie du travail a consisté à lever des blocages, un par un : un site inactif, un compte Google bloqué, des commandes ressaisies à la main, des contenus achetés trop cher.</p>
+<p>Tout n'a pas abouti : le reporting automatique de TikTok Ads était prêt, mais il est resté en attente de l'accès à l'API de TikTok. La leçon : demander ce type d'accès dès le premier jour d'un projet.</p>
+
+<div class="pj-end">
+<p class="pj-cta">Vous avez une marque à développer en ligne ou en boutique ? <a href="https://adhamrizk.com/#contact">Parlons-en →</a></p>
+<div class="pj-nav"><a href="https://adhamrizk.com/projets/">← Tous les projets</a><a href="https://adhamrizk.com/projets/wingy/">Projet suivant : Wingy →</a></div>
+</div>
+</div><!-- /wp:html -->

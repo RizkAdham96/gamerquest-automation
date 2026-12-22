@@ -169,7 +169,9 @@ def projects_v2(wp):
     root = Path(__file__).parent / "projects"
     read = lambda n: _images(wp, (root / n).read_text(encoding="utf-8"), root)
     index = _page(wp, "projets", "Projets", read("index.html"),
-                  "Projets d'Adham Rizk : le lancement marketing du restaurant Wingy et GamerQuest FR, un média automatisé.")
+                  "Projets d'Adham Rizk : Paris Bleu Parfums, le restaurant Wingy et GamerQuest FR, un média automatisé.")
+    _page(wp, "paris-bleu", "Paris Bleu Parfums", read("paris-bleu.html"),
+          "Étude de cas : le marketing de Paris Bleu Parfums, de la boutique en ligne au premier magasin à Châtelet.", parent=index["id"])
     _page(wp, "wingy", "Wingy", read("wingy.html"),
           "Étude de cas : le lancement marketing du restaurant Wingy à Abidjan.", parent=index["id"])
     _page(wp, "gamerquest", "GamerQuest FR", read("gamerquest.html"),

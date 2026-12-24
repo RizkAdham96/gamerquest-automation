@@ -84,14 +84,21 @@
    "status": "draft",
    "url": "https://adhamrizk.com/?p=186",
    "id": 186,
-   "at": "2026-12-23T17:48:29+00:00"
+   "at": "2026-12-23T17:48:29+00:00",
+   "rescues": 1
   },
   "guide:ciblage-meta-ads-rayon-local-restaurant": {
    "status": "draft",
    "url": "https://adhamrizk.com/?p=190",
    "id": 190,
    "at": "2026-12-23T21:05:16+00:00"
+  },
+  "case:brasserie-lancer-une-offre-dejeuner-pour-les-bureaux": {
+   "status": "draft",
+   "url": "https://adhamrizk.com/?p=194",
+   "id": 194,
+   "at": "2026-12-24T17:41:09+00:00"
   }
  },
- "runs": 18
+ "runs": 19
 }

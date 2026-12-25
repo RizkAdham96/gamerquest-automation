@@ -91,7 +91,8 @@
    "status": "draft",
    "url": "https://adhamrizk.com/?p=190",
    "id": 190,
-   "at": "2026-12-23T21:05:16+00:00"
+   "at": "2026-12-23T21:05:16+00:00",
+   "rescues": 1
   },
   "case:brasserie-lancer-une-offre-dejeuner-pour-les-bureaux": {
    "status": "draft",
@@ -104,7 +105,13 @@
    "url": "https://adhamrizk.com/advantage-campagnes-pme-quand-utiliser/",
    "id": 198,
    "at": "2026-12-24T21:01:08+00:00"
+  },
+  "guide:structure-campagne-google-ads-entreprise-renovation": {
+   "status": "published",
+   "url": "https://adhamrizk.com/structure-campagne-google-ads-renovation/",
+   "id": 202,
+   "at": "2026-12-25T17:38:17+00:00"
   }
  },
- "runs": 20
+ "runs": 21
 }

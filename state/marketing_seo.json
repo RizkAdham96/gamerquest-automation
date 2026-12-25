@@ -88,11 +88,11 @@
    "rescues": 2
   },
   "guide:ciblage-meta-ads-rayon-local-restaurant": {
-   "status": "draft",
-   "url": "https://adhamrizk.com/?p=190",
+   "status": "published",
+   "url": "https://adhamrizk.com/ciblage-meta-ads-rayon-local-restaurant/",
    "id": 190,
    "at": "2026-12-23T21:05:16+00:00",
-   "rescues": 1
+   "rescues": 2
   },
   "case:brasserie-lancer-une-offre-dejeuner-pour-les-bureaux": {
    "status": "draft",
@@ -111,7 +111,13 @@
    "url": "https://adhamrizk.com/structure-campagne-google-ads-renovation/",
    "id": 202,
    "at": "2026-12-25T17:38:17+00:00"
+  },
+  "guide:mots-cles-negatifs-google-ads-artisan": {
+   "status": "draft",
+   "url": "https://adhamrizk.com/?p=205",
+   "id": 205,
+   "at": "2026-12-25T20:58:09+00:00"
   }
  },
- "runs": 21
+ "runs": 22
 }
